@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:08:10.262Z",
+  "generatedAt": "2026-11-28T17:00:03.666Z",
   "count": 7,
   "listings": [
     {
@@ -769,7 +769,7 @@
       "subdivision": "Benson Hill",
       "threeQuarterBaths": 1,
       "totalBaths": 3,
-      "viewCount": 4,
+      "viewCount": 5,
       "vtCount": 1,
       "yearBuilt": 2026,
       "zipcode": "98055",
@@ -2557,7 +2557,7 @@
       "subdivision": "Gatewood",
       "threeQuarterBaths": 1,
       "totalBaths": 2,
-      "viewCount": 27,
+      "viewCount": 28,
       "vtCount": 0,
       "yearBuilt": 1924,
       "zipcode": "98126",
@@ -2957,7 +2957,7 @@
       "subdivision": "Gatewood",
       "threeQuarterBaths": 1,
       "totalBaths": 2,
-      "viewCount": 31,
+      "viewCount": 32,
       "vtCount": 0,
       "yearBuilt": 1924,
       "zipcode": "98126",
