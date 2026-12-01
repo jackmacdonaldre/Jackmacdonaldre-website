@@ -870,7 +870,9 @@
       "topic": "Best Neighborhoods in Kirkland for Families",
       "city": "Kirkland",
       "type": "neighborhood_guide",
-      "status": "queued"
+      "status": "published",
+      "published_slug": "best-neighborhoods-in-kirkland-for-families",
+      "published_date": "2026-12-01"
     },
     {
       "topic": "Selling an Inherited Home in Snohomish County: Everett to Bothell",
