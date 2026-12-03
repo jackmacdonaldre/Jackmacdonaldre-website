@@ -1,7 +1,260 @@
 {
-  "generatedAt": "2026-12-02T21:45:56.295Z",
-  "count": 119,
+  "generatedAt": "2026-12-03T21:38:01.226Z",
+  "count": 120,
   "listings": [
+    {
+      "acres": "0.094",
+      "address": "6215 38th Avenue NE",
+      "advanced": {
+        "roof": [
+          "Composition"
+        ],
+        "sewer": [
+          "Sewer Connected"
+        ],
+        "levels": [
+          "One"
+        ],
+        "offers": "Seller intends to review offers upon receipt",
+        "cooling": [
+          "None"
+        ],
+        "country": [
+          "US"
+        ],
+        "heating": [
+          "Wall Furnace"
+        ],
+        "taxYear": 2026,
+        "basement": [
+          "Daylight",
+          "Finished"
+        ],
+        "flooring": [
+          "Engineered Hardwood",
+          "Marble",
+          "Stone"
+        ],
+        "saleType": "MLS",
+        "bathrooms": "2",
+        "styleCode": "16 - 1 Story w/Bsmnt.",
+        "appliances": [
+          "Dishwasher",
+          "Dryer",
+          "Refrigerator",
+          "Stove(s)/Range(s)",
+          "Washer"
+        ],
+        "highSchool": [
+          "Buyer To Verify"
+        ],
+        "inclusions": [
+          "Dishwasher(s)",
+          "Dryer(s)",
+          "Refrigerator(s)",
+          "Stove(s)/Range(s)",
+          "Washer(s)"
+        ],
+        "livingArea": 1350,
+        "possession": [
+          "Closing"
+        ],
+        "lotFeatures": [
+          "Alley",
+          "Curbs",
+          "Paved",
+          "Sidewalk"
+        ],
+        "waterSource": [
+          "Public"
+        ],
+        "listingTerms": [
+          "Cash",
+          "Conventional"
+        ],
+        "lotSizeUnits": [
+          "Square Feet"
+        ],
+        "mlsAreaMajor": "710 - North Seattle",
+        "onMarketDate": "2026-09-17T00:00:00+00:00",
+        "parkingTotal": 1,
+        "powerCompany": "Seattle City Light",
+        "sewerCompany": "Seattle Public Utilities",
+        "titleCompany": "Stewart Title",
+        "waterCompany": "Seattle Public Utilities",
+        "waterfrontYN": "no",
+        "bathsFullMain": "1",
+        "bathsHalfMain": "0",
+        "bedroomsLower": "1",
+        "bedroomsUpper": "2",
+        "coveredSpaces": 1,
+        "entryLocation": "Main",
+        "structureType": [
+          "House"
+        ],
+        "associationFee": 0,
+        "bathsFullLower": "1",
+        "bathsFullUpper": "0",
+        "bathsHalfLower": "0",
+        "bathsHalfUpper": "0",
+        "elevationUnits": [
+          "Feet"
+        ],
+        "listAgentEmail": "jack.macdonald@compass.com",
+        "standardStatus": "Closed",
+        "bathsFullGarage": "0",
+        "bathsHalfGarage": "0",
+        "fireplacesTotal": 0,
+        "listOfficeEmail": "contractsseattle@compass.com",
+        "numberOfShowers": "2",
+        "parkingFeatures": [
+          "Detached Garage"
+        ],
+        "seniorExemption": "no",
+        "taxAnnualAmount": 9847.58,
+        "waterHeaterType": "Electric",
+        "attachedGarageYN": "no",
+        "elementarySchool": [
+          "Buyer To Verify"
+        ],
+        "exteriorFeatures": [
+          "Wood"
+        ],
+        "interiorFeatures": [
+          "Bath Off Primary",
+          "Dbl Pane/Storm Window",
+          "Dining Room",
+          "Water Heater"
+        ],
+        "mlsLotSizeSource": "Realist",
+        "numberOfBathtubs": "2",
+        "sellerDisclosure": "Provided",
+        "buildingAreaTotal": 1350,
+        "buildingAreaUnits": [
+          "Square Feet"
+        ],
+        "foundationDetails": [
+          "Poured Concrete"
+        ],
+        "lotSizeSquareFeet": 4100,
+        "mainLevelBedrooms": 0,
+        "appliancesIncluded": [
+          "Dishwasher(s)",
+          "Dryer(s)",
+          "Refrigerator(s)",
+          "Stove(s)/Range(s)",
+          "Washer(s)"
+        ],
+        "highSchoolDistrict": [
+          "Seattle"
+        ],
+        "zoningJurisdiction": "City",
+        "buildingInformation": [
+          "Built On Lot"
+        ],
+        "powerProductionType": [
+          "Electric"
+        ],
+        "waterHeaterLocation": "Basement",
+        "allowedUseCaseGroups": [
+          "IDX"
+        ],
+        "middleOrJuniorSchool": [
+          "Buyer To Verify"
+        ],
+        "bathsThreeQuarterMain": "0",
+        "bathsThreeQuarterLower": "0",
+        "bathsThreeQuarterUpper": "0",
+        "garbageServiceProvider": "Seattle Public Utilities",
+        "mlsSquareFootageSource": "Matrix",
+        "bathsThreeQuarterGarage": "0",
+        "calculatedSquareFootage": "1350",
+        "listAgentPreferredPhone": "425-941-6998",
+        "preliminaryTitleOrdered": "yes",
+        "squareFootageUnfinished": "0",
+        "specialListingConditions": [
+          "None"
+        ],
+        "commonInterestCommunityYN": "no"
+      },
+      "bedrooms": 3,
+      "cityID": 41973,
+      "cityName": "Seattle",
+      "coListingAgentID": "1186410",
+      "coListingOfficeID": "91866779",
+      "countyID": 406,
+      "countyName": "King",
+      "dateAdded": "2026-09-18T00:47:37+00:00",
+      "dateModified": "2026-12-03T17:44:10+00:00",
+      "detailsURL": "b045/2571716",
+      "detailsUrlSlug": "6215-38th-Avenue-NE-Seattle-98115",
+      "displayAddress": "y",
+      "featured": "y",
+      "fullBaths": 2,
+      "fullDetailsURL": "https://jackmacdonaldre.idxbroker.com/idx/details/listing/b045/2571716/6215-38th-Avenue-NE-Seattle-98115",
+      "halfBaths": 0,
+      "idxID": "b045",
+      "idxPropType": "Residential",
+      "idxStatus": "sold",
+      "image": {
+        "0": {
+          "url": "https://s3.amazonaws.com/mlsphotos.idxbroker.com/photos/e67b/b76e74e86cf967b626fde99ff94e782d/b045",
+          "sizes": [],
+          "caption": ""
+        },
+        "totalCount": 1
+      },
+      "latitude": 47.674438,
+      "listingAgentID": "121277198",
+      "listingID": "2571716",
+      "listingOfficeID": "91866779",
+      "listingPrice": "$1,049,500",
+      "longitude": -122.287246,
+      "mediaData": [],
+      "mlsPhotoCount": 39,
+      "mlsPtID": 1,
+      "ohCount": 0,
+      "parentPtID": 1,
+      "partialBaths": 0,
+      "price": 1049500,
+      "priceBeforeReduction": 1095000,
+      "priceData": {
+        "value": {
+          "raw": 1020000,
+          "formatted": "$1,020,000"
+        },
+        "type": "sold",
+        "label": "Sold For",
+        "field": "soldPrice"
+      },
+      "priceReductionDate": "2026-10-01T01:19:52+00:00",
+      "propStatus": "Sold",
+      "propSubType": "Single Family Residence",
+      "propType": "Residential",
+      "remarksConcat": "Beautifully updated Bryant home offering privacy, high end improvements, and exceptional outdoor living. Originally a farmhouse, the home is set back from the street and surrounded by an established garden with perennial raised beds, mature fruit trees, and colorful seasonal plantings. Enjoy unobstructed Mt. Rainier views from the kitchen, dining room, and a bedroom. A sunny foyer welcomes you into the home, highlighted by a gorgeous wood accent ceiling that creates an instant wow factor. The light filled kitchen, living room, two bedrooms and first full bath complete the upstairs. Above the stairs, an insulated attic provides extensive additional storage space. Downstairs, the ensuite primary bedroom sits across from a flexible bonus room ideal for a nursery, office, den, guest room, or media space. A dedicated laundry room and mudroom round out the lower level. Extensive updates between 2020 and 2022 include a studs out remodel and new roof in 2020, wide plank French Oak hardwood floors and matching stairs, Miele appliances, LG ThinQ washer and dryer, and a 200 amp electrical service with new panel. Enjoy multiple outdoor spaces including low maintenance turf, a sunny deck, and rooftop terrace perfect for entertaining or relaxing. A detached garage with a modern automatic door adds even more functionality. All of this just blocks from PCC and Bryant Park and minutes from Metropolitan Market, the Burke Gilman Trail, Seattle Children’s Hospital, and University Village.",
+      "rntLse": "neither",
+      "rntLsePrice": 1049500,
+      "sellingAgentID": "1208043",
+      "sellingOfficeID": "1000705",
+      "soldDate": "2026-12-02T00:00:00+00:00",
+      "soldPrice": 1020000,
+      "sqFt": "1,350",
+      "state": "Washington",
+      "streetName": "38th Avenue NE",
+      "streetNumber": "6215",
+      "subdivision": "Bryant",
+      "threeQuarterBaths": 0,
+      "totalBaths": 2,
+      "viewCount": 29,
+      "vtCount": 0,
+      "yearBuilt": 1928,
+      "zipcode": "98115",
+      "attribution": {
+        "firm": "Compass",
+        "agentName": "Jack Macdonald, Licensed Broker",
+        "agentPhone": "425.941.6998"
+      }
+    },
     {
       "acres": "0.236",
       "address": "3204 72nd Avenue SE",
@@ -1727,7 +1980,7 @@
       "subdivision": "Bellevue",
       "threeQuarterBaths": 1,
       "totalBaths": 4,
-      "viewCount": 74,
+      "viewCount": 76,
       "vtCount": 0,
       "yearBuilt": 1991,
       "zipcode": "98006",
@@ -2543,7 +2796,7 @@
       "subdivision": "Renton",
       "threeQuarterBaths": 0,
       "totalBaths": 2,
-      "viewCount": 76,
+      "viewCount": 77,
       "vtCount": 0,
       "yearBuilt": 1969,
       "zipcode": "98059",
@@ -2841,7 +3094,7 @@
       "subdivision": "Benson Hill",
       "threeQuarterBaths": 1,
       "totalBaths": 3,
-      "viewCount": 74,
+      "viewCount": 75,
       "vtCount": 0,
       "yearBuilt": 2025,
       "zipcode": "98055",
@@ -3074,7 +3327,7 @@
       "subdivision": "West Hill",
       "threeQuarterBaths": 1,
       "totalBaths": 2,
-      "viewCount": 16,
+      "viewCount": 17,
       "vtCount": 0,
       "yearBuilt": 1964,
       "zip4": "2223",
@@ -7749,7 +8002,7 @@
       "threeQuarterBaths": 1,
       "totalBaths": 2,
       "unitNumber": "G132",
-      "viewCount": 13,
+      "viewCount": 14,
       "vtCount": 0,
       "yearBuilt": 1997,
       "zip4": "9037",
@@ -8060,7 +8313,7 @@
       "subdivision": "Inglewood/Inglemoor",
       "threeQuarterBaths": 3,
       "totalBaths": 3,
-      "viewCount": 23,
+      "viewCount": 24,
       "vtCount": 0,
       "yearBuilt": 1980,
       "zip4": "4213",
@@ -10477,7 +10730,7 @@
       "subdivision": "Gunshy Ridge",
       "threeQuarterBaths": 2,
       "totalBaths": 6,
-      "viewCount": 60,
+      "viewCount": 61,
       "vtCount": 0,
       "yearBuilt": 1990,
       "zip4": "4728",
@@ -13700,7 +13953,7 @@
       "threeQuarterBaths": 0,
       "totalBaths": 1,
       "unitNumber": "A",
-      "viewCount": 16,
+      "viewCount": 17,
       "vtCount": 0,
       "yearBuilt": 1919,
       "zip4": "5812",
@@ -13985,7 +14238,7 @@
       "subdivision": "Issaquah",
       "threeQuarterBaths": 0,
       "totalBaths": 3,
-      "viewCount": 10,
+      "viewCount": 11,
       "vtCount": 0,
       "yearBuilt": 1967,
       "zip4": "4811",
@@ -17100,7 +17353,7 @@
       "threeQuarterBaths": 0,
       "totalBaths": 2,
       "unitNumber": "8B",
-      "viewCount": 12,
+      "viewCount": 13,
       "vtCount": 0,
       "yearBuilt": 2025,
       "zipcode": "98146",
@@ -18158,7 +18411,7 @@
       "threeQuarterBaths": 0,
       "totalBaths": 2,
       "unitNumber": "C",
-      "viewCount": 17,
+      "viewCount": 18,
       "vtCount": 0,
       "yearBuilt": 2025,
       "zip4": "5812",
@@ -22952,7 +23205,7 @@
       "subdivision": "Kent",
       "threeQuarterBaths": 0,
       "totalBaths": 3,
-      "viewCount": 23,
+      "viewCount": 24,
       "vtCount": 0,
       "yearBuilt": 2006,
       "zipcode": "98032",
@@ -26548,7 +26801,7 @@
       "streetNumber": "22333",
       "subdivision": "Union Hill",
       "totalBaths": 0,
-      "viewCount": 3,
+      "viewCount": 4,
       "vtCount": 0,
       "zipcode": "98053",
       "attribution": {
@@ -26853,7 +27106,7 @@
       "subdivision": "Woodinville",
       "threeQuarterBaths": 1,
       "totalBaths": 5,
-      "viewCount": 69,
+      "viewCount": 70,
       "vtCount": 0,
       "yearBuilt": 1992,
       "zipcode": "98052",
@@ -30951,7 +31204,7 @@
       "subdivision": "Sammamish",
       "threeQuarterBaths": 1,
       "totalBaths": 4,
-      "viewCount": 25,
+      "viewCount": 26,
       "vtCount": 0,
       "yearBuilt": 1990,
       "zipcode": "98074",
@@ -31233,7 +31486,7 @@
       "threeQuarterBaths": 1,
       "totalBaths": 4,
       "unitNumber": "2",
-      "viewCount": 11,
+      "viewCount": 12,
       "vtCount": 0,
       "yearBuilt": 2023,
       "zipcode": "98166",
@@ -32208,7 +32461,7 @@
       "subdivision": "Glen Acres",
       "threeQuarterBaths": 1,
       "totalBaths": 3,
-      "viewCount": 5,
+      "viewCount": 6,
       "vtCount": 0,
       "yearBuilt": 2023,
       "zipcode": "98168",
