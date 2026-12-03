@@ -908,8 +908,10 @@
       "topic": "What Is My Home Worth in Newcastle WA? How Eastside Homes Get Priced",
       "city": "Newcastle",
       "type": "seller_guide",
-      "status": "queued",
-      "added": "2026-11-20"
+      "status": "published",
+      "added": "2026-11-20",
+      "published_slug": "what-is-my-home-worth-in-newcastle-wa-how-eastside-homes-get-priced",
+      "published_date": "2026-12-03"
     },
     {
       "topic": "Newcastle vs Renton Highlands: Comparing Two South Eastside Neighbors",
