@@ -917,8 +917,10 @@
       "topic": "Newcastle vs Renton Highlands: Comparing Two South Eastside Neighbors",
       "city": "Newcastle",
       "type": "comparison",
-      "status": "queued",
-      "added": "2026-11-20"
+      "status": "published",
+      "added": "2026-11-20",
+      "published_slug": "newcastle-vs-renton-highlands-comparing-two-south-eastside-neighbors",
+      "published_date": "2026-12-04"
     },
     {
       "topic": "Kenmore Home Values: What Drives Price on the North End of Lake Washington",
