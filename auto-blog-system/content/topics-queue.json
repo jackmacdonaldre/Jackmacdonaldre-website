@@ -926,8 +926,10 @@
       "topic": "Kenmore Home Values: What Drives Price on the North End of Lake Washington",
       "city": "Kenmore",
       "type": "seller_guide",
-      "status": "queued",
-      "added": "2026-11-20"
+      "status": "published",
+      "added": "2026-11-20",
+      "published_slug": "kenmore-home-values-what-drives-price-on-the-north-end-of-lake-washington",
+      "published_date": "2026-12-05"
     },
     {
       "topic": "Selling a Home in Sammamish: What Buyers Pay More For",
