@@ -935,8 +935,10 @@
       "topic": "Selling a Home in Sammamish: What Buyers Pay More For",
       "city": "Sammamish",
       "type": "seller_guide",
-      "status": "queued",
-      "added": "2026-11-20"
+      "status": "published",
+      "added": "2026-11-20",
+      "published_slug": "selling-a-home-in-sammamish-what-buyers-pay-more-for",
+      "published_date": "2026-12-08"
     },
     {
       "topic": "Renton Home Values: What Sellers in the Highlands and Kennydale Should Know",
