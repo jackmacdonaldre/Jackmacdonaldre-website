@@ -944,8 +944,10 @@
       "topic": "Renton Home Values: What Sellers in the Highlands and Kennydale Should Know",
       "city": "Renton",
       "type": "seller_guide",
-      "status": "queued",
-      "added": "2026-11-20"
+      "status": "published",
+      "added": "2026-11-20",
+      "published_slug": "renton-home-values-what-sellers-in-the-highlands-and-kennydale-should-know",
+      "published_date": "2026-12-10"
     },
     {
       "topic": "An Executor's First 30 Days: Getting a Washington House Ready to Sell",
