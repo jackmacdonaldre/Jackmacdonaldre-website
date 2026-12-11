@@ -29,28 +29,28 @@ Area guide: https://jackmacdonaldre.com/areas/bellevue/
 
 * * *
 
-# Bellevue Home Values & Market Report | Updated November 2026
+# Bellevue Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/bellevue/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Bellevue single family homes sold at a median price of $1.72 million over the August through October 2026 period, down 2.9% from $1.77 million the same stretch last year. Fewer homes traded hands too, 253 sales compared to 314 a year ago, a drop of 19.4%. Supply has grown to 3.0 months and the median time on market has stretched to 27 days, up from 8 days a year ago.
+Bellevue single family homes sold at a median price of $1.69 million over the September to November 2026 window, down 4.7% from $1.77 million the same period last year. Homes are sitting on the market for a median of 30 days, compared to 12 days a year ago, and the 211 homes sold represents a 23.8% drop in volume. Supply has grown to 2.9 months, up from 1.4 months last year, which tells you the balance of power between buyers and sellers has shifted.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,724,017 | $1,830,000 | $1,775,000 | Down 2.9% |
-| Homes sold | 253 | 263 | 314 | Down 19.4% |
-| Median days on market | 27 days | 20 days | 8 days | Up 19 days |
-| Average sale to list price | 96.9% | 97.4% | 98.8% | Down 1.9 pts |
-| Months of supply | 3.0 | 3.2 | 1.7 | Up 1.3 |
+| Median sale price | $1,691,492 | $1,725,000 | $1,775,000 | Down 4.7% |
+| Homes sold | 211 | 249 | 277 | Down 23.8% |
+| Median days on market | 30 days | 29 days | 12 days | Up 18 days |
+| Average sale to list price | 96.4% | 96.8% | 98.4% | Down 2.0 pts |
+| Months of supply | 2.9 | 3.0 | 1.4 | Up 1.5 |
 
 ## What this means if you're selling
 
-The days of a home going under contract in a week are largely behind us for now, with 27 median days on market telling you that buyers are taking their time. At 96.9% of list price on average, sellers are still getting close to asking, but pricing accurately from the start matters more than it did when supply was at 1.7 months. With 3.0 months of supply, buyers have real choices, so a home that is priced or presented poorly will sit while better positioned listings move.
+Sellers are still closing deals, but the days of homes flying off the shelf in under two weeks are behind us for now. At 96.4% of list price on average, buyers are negotiating some but not dramatically, so pricing your home accurately from the start matters more than it did a year ago. With 2.9 months of supply and fewer buyers competing for each listing, you should expect to wait longer and plan for a more deliberate sale process.
 
 ## What this means if you're buying
 
-Three months of supply gives you something you did not have a year ago: room to think. The median sale price of $1.72 million and an average sale to list ratio of 96.9% suggest that modest negotiation is possible, though sellers are not giving things away. With 27 median days on market, the urgency to write an offer the same afternoon you tour is largely gone, and that is a meaningful shift from the 8 day pace of a year ago.
+Thirty days on market and 2.9 months of supply means you generally have time to think and ask questions before making an offer, which was not the case a year ago at 12 days and 1.4 months of supply. At 96.4% of list price on average, some negotiation is happening, though sellers are not giving homes away. With 211 sales over this 3 month window, there is real activity here, so well priced homes are still moving.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
 
@@ -1605,28 +1605,28 @@ Area guide: https://jackmacdonaldre.com/areas/redmond/
 
 * * *
 
-# Redmond Home Values & Market Report | Updated November 2026
+# Redmond Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/redmond/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Redmond single family homes sold at a median price of $1.52 million over the August to October 2026 period, down 10.3% from $1.70 million in the same 3 month window last year. Volume fell too, with 91 homes sold compared to 113 a year ago. Supply has grown to 3.0 months and the median days on market stretched to 28 days, up from 20 last year.
+Redmond single family home sales from September through November 2026 show a median sale price of $1.54 million, down 10.4% from the same 3 month window last year when the median was $1.72 million. 72 homes sold over that stretch, compared to 101 a year ago, and the typical home sat on the market for 33 days versus 20 days the prior year. Supply has grown too, with 2.9 months of inventory now against 1.2 months a year ago.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,524,131 | $1,542,500 | $1,700,000 | Down 10.3% |
-| Homes sold | 91 | 92 | 113 | Down 19.5% |
-| Median days on market | 28 days | 28 days | 20 days | Up 8 days |
-| Average sale to list price | 97.3% | 97.8% | 98.2% | Down 0.9 pts |
-| Months of supply | 3.0 | 3.1 | 1.7 | Up 1.3 |
+| Median sale price | $1,544,080 | $1,512,500 | $1,722,500 | Down 10.4% |
+| Homes sold | 72 | 90 | 101 | Down 28.7% |
+| Median days on market | 33 days | 29 days | 20 days | Up 13 days |
+| Average sale to list price | 96.4% | 97.2% | 98.0% | Down 1.6 pts |
+| Months of supply | 2.9 | 2.9 | 1.2 | Up 1.7 |
 
 ## What this means if you're selling
 
-A year ago Redmond sellers had 1.7 months of supply working in their favor; now there is 3.0 months of inventory, which means buyers have more choices and less urgency. Homes are still selling, but the average sale came in at 97.3% of list price, so aggressive pricing tends to leave money on the table rather than spark a bidding war. With 28 days as the median time to an accepted offer, sellers should expect to be patient and price carefully from day one.
+Sellers in Redmond are working in a slower environment than they were a year ago. Fewer buyers are transacting, homes are taking longer to move, and prices have come down meaningfully. The average home is closing at 96.4% of list price, so there is some room for negotiation on the buyer side, and pricing precisely from the start matters more than it did when supply was tight. Realistic expectations on both price and timeline will serve you better than holding out for last year's numbers.
 
 ## What this means if you're buying
 
-More supply and a 10.3% drop in median price compared to last year means Redmond is a more workable market for buyers than it was in 2025. At 3.0 months of supply you are not in a rush the way you would have been at 1.7 months, and the typical home is selling at 97.3% of list, so there is some room to negotiate. Twenty eight days on market as a median tells you most homes are not flying off in a weekend, which gives you time to do proper due diligence.
+With 2.9 months of supply and 33 median days on the market, buyers in Redmond have more room to breathe than they did a year ago. The 96.4% sale to list ratio means homes are generally selling a bit below asking, which gives you a real opportunity to negotiate. Prices are down 10.4% from a year ago, so the entry point is more accessible than it recently has been. This is a window where being deliberate and patient tends to work in your favor.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
 
@@ -2505,28 +2505,28 @@ Area guide: https://jackmacdonaldre.com/areas/kirkland/
 
 * * *
 
-# Kirkland Home Values & Market Report | Updated November 2026
+# Kirkland Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/kirkland/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Kirkland single family home sales over the August to October 2026 period show a median sale price of $1.27 million, down 19.3% from the same 3 month window last year when the median was $1.57 million. Volume picked up, with 252 homes sold compared to 227 a year ago. Homes are sitting longer too, a median of 27 days on market versus 13 days last year, and supply has grown to 2.9 months from 2.0 months.
+Kirkland single family home sales from September through November 2026 show a median sale price of $1.30 million, down 16.8% from the same 3 month window last year when the median was $1.56 million. Volume held steady, with 222 homes sold compared to 216 a year ago. Homes are sitting longer too, a median of 27 days on market versus 20 days last year, and supply has grown to 2.8 months from 1.6 months.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,271,775 | $1,375,000 | $1,575,000 | Down 19.3% |
-| Homes sold | 252 | 250 | 227 | Up 11.0% |
-| Median days on market | 27 days | 23 days | 13 days | Up 14 days |
-| Average sale to list price | 97.5% | 97.8% | 98.6% | Down 1.1 pts |
-| Months of supply | 2.9 | 3.2 | 2.0 | Up 0.9 |
+| Median sale price | $1,299,126 | $1,275,000 | $1,562,000 | Down 16.8% |
+| Homes sold | 222 | 249 | 216 | Up 2.8% |
+| Median days on market | 27 days | 27 days | 20 days | Up 7 days |
+| Average sale to list price | 97.4% | 97.5% | 98.5% | Down 1.1 pts |
+| Months of supply | 2.8 | 2.9 | 1.6 | Up 1.2 |
 
 ## What this means if you're selling
 
-Sellers are working with a meaningfully lower price point than a year ago, so pricing honestly from the start matters more than ever. The good news is that buyers are out there, 252 sales over this 3 month stretch is real activity. Homes closing at 97.5% of list price tells you the market is still transacting, but there is not much room to test a high number and wait. At 27 median days on market, well priced homes are moving, but sellers should expect a longer process than the sprint conditions of a year ago.
+Sellers are working with a meaningfully lower price ceiling than they had a year ago, so pricing accurately from the start matters more than it did. At 97.4% of list price on average, buyers are not paying over ask the way they once were, which means an aggressive list price is likely to cost you time rather than earn you money. The good news is that volume is actually up slightly, so buyers are still active and 222 homes did close in this window.
 
 ## What this means if you're buying
 
-With 2.9 months of supply and homes averaging 97.5% of list price, Kirkland is not a one sided market right now, but it is not wide open either. You have more time to think than buyers did a year ago when the median was 13 days on market. The median sale price of $1.27 million reflects real transactions across 252 sales, so it is a reasonably solid benchmark to anchor your offer strategy. A little patience and a grounded offer are both more viable tools than they were during the same stretch last year.
+With 2.8 months of supply and homes averaging 27 days on market, you have more room to think than buyers did a year ago when supply was just 1.6 months. The median sale price landing at $1.30 million, and sellers receiving about 97.4% of list on average, tells you there is some negotiating room but sellers are not giving homes away. This is a reasonable window to be deliberate, get inspections, and avoid the pressure that defined this market not long ago.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
 
@@ -3607,28 +3607,28 @@ Area guide: https://jackmacdonaldre.com/areas/issaquah/
 
 * * *
 
-# Issaquah Home Values & Market Report | Updated November 2026
+# Issaquah Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/issaquah/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Issaquah single family homes sold at a median price of $1.62 million over the August through October 2026 window, up 8.8% from the same stretch last year when the median was $1.49 million. Fifty four homes sold, a modest dip from 58 the year before, and the typical home found a buyer in 14 days. Supply has loosened a bit, with months of supply now at 3.1 compared to 2.0 a year ago.
+Issaquah single family homes sold for a median of $1.62 million over the September to November 2026 window, up 9.2% from $1.49 million the same time last year. Forty seven homes sold and sat on the market a median of 19 days, four days less than the year before. Supply sits at 2.3 months, up from 1.7 months last year, though sellers are still getting 97.5% of their asking price on average.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,619,076 | $1,642,500 | $1,487,725 | Up 8.8% |
-| Homes sold | 54 | 61 | 58 | Down 6.9% |
-| Median days on market | 14 days | 14 days | 15 days | Down 1 day |
-| Average sale to list price | 98.3% | 97.9% | 98.8% | Down 0.5 pts |
-| Months of supply | 3.1 | 2.9 | 2.0 | Up 1.1 |
+| Median sale price | $1,624,033 | $1,610,000 | $1,487,725 | Up 9.2% |
+| Homes sold | 47 | 54 | 48 | Down 2.1% |
+| Median days on market | 19 days | 13 days | 23 days | Down 4 days |
+| Average sale to list price | 97.5% | 98.5% | 98.0% | Down 0.5 pts |
+| Months of supply | 2.3 | 3.1 | 1.7 | Up 0.6 |
 
 ## What this means if you're selling
 
-Sellers are still getting strong prices here, with homes closing at an average of 98.3% of list price, which means buyers are not paying much above ask but sellers are not leaving much on the table either. Fourteen days to a sale is fast enough that well priced homes are not sitting. The uptick in supply to 3.1 months does give buyers a little more room to breathe than they had last year, so pricing carefully from the start matters more than it did in 2025.
+Prices in Issaquah are meaningfully higher than they were a year ago, so if you have been thinking about timing a sale, the numbers are working in your favor. Homes are moving in under three weeks on average, which tells you there is still real demand out there. That said, 2.3 months of supply means buyers have a bit more to choose from than they did last year, so pricing the home accurately from day one matters more than it did.
 
 ## What this means if you're buying
 
-With 3.1 months of supply on the market, Issaquah is not as tight as it was a year ago when supply sat at 2.0 months, and that extra inventory gives you more options and a bit more negotiating room. That said, homes are still moving in a median of 14 days, so you cannot take a slow approach if something fits. The median sale price of $1.62 million reflects where this market is sitting right now, and homes are generally closing very close to list, so lowball offers are unlikely to land.
+With 2.3 months of supply and homes selling at 97.5% of list price, Issaquah is not a market where you have a lot of room to lowball. Nineteen days on market is short, so when something fits your criteria you will want to be ready to move. The slight increase in supply compared to last year does mean you are less likely to be one of ten buyers competing for the same house, which is a real change from where things stood twelve months ago.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
 
@@ -4082,28 +4082,28 @@ Area guide: https://jackmacdonaldre.com/areas/sammamish/
 
 * * *
 
-# Sammamish Home Values & Market Report | Updated November 2026
+# Sammamish Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/sammamish/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Sammamish single family home sales from August through October 2026 show a median sale price of $1.48 million, down 10.2% from the same 3 month window last year when the median was $1.65 million. 155 homes sold over the period, compared to 173 a year ago. Supply has grown notably, with months of supply at 2.9 versus 1.3 last year, and homes are sitting about a month before selling.
+Sammamish single family home sales from September through November 2026 show a median sale price of $1.52 million across 143 sales, down 9.5% from the same 3 month window last year when the median was $1.68 million. Homes are sitting on the market a median of 36 days, up from 29 days a year ago, and supply has grown to 2.1 months compared to 1.0 month last year. Sellers are landing about 96.3% of their list price on average.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,481,655 | $1,600,000 | $1,650,000 | Down 10.2% |
-| Homes sold | 155 | 158 | 173 | Down 10.4% |
-| Median days on market | 32 days | 25 days | 31 days | Up 1 day |
-| Average sale to list price | 96.7% | 96.6% | 97.5% | Down 0.8 pts |
-| Months of supply | 2.9 | 3.7 | 1.3 | Up 1.6 |
+| Median sale price | $1,516,597 | $1,472,500 | $1,675,000 | Down 9.5% |
+| Homes sold | 143 | 153 | 143 | No change |
+| Median days on market | 36 days | 32 days | 29 days | Up 7 days |
+| Average sale to list price | 96.3% | 96.7% | 97.8% | Down 1.6 pts |
+| Months of supply | 2.1 | 2.8 | 1.0 | Up 1.1 |
 
 ## What this means if you're selling
 
-Sellers in Sammamish are working with less leverage than they had a year ago. The average home is selling at 96.7% of list price, so pricing accurately from the start matters more than it used to. With 32 median days on market and more competition from other listings, a home that is overpriced will sit and go stale before buyers come back around.
+Pricing carefully matters more than it did a year ago. With 2.1 months of supply and a median of 36 days on market, buyers have more options and more time to think, which shows up in that 96.3% sale to list ratio. A home priced to reflect where the market actually is today, not where it was in 2025, will draw more serious attention. Chasing the 2025 numbers is likely to cost you more time on market than the gap is worth.
 
 ## What this means if you're buying
 
-Buyers have more room to work with here than they did a year ago. Supply at 2.9 months is still not a lot, but it is more than double what it was in the same period last year, which means you are less likely to be rushed into a decision. Homes are generally closing near 96.7% of list price, so there is some negotiating room, though well priced properties are still moving within about a month.
+Sammamish has shifted noticeably in your favor over the past year. Supply has doubled from 1.0 to 2.1 months and the median price is down 9.5% from a year ago, which means you have more homes to consider and less pressure to act before you are ready. At 96.3% sale to list, some sellers are accepting less than asking, though not dramatically so. With 143 sales in the period, there is enough activity that well priced homes are still moving.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
 
@@ -4587,28 +4587,28 @@ Area guide: https://jackmacdonaldre.com/areas/woodinville/
 
 * * *
 
-# Woodinville Home Values & Market Report | Updated November 2026
+# Woodinville Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/woodinville/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Woodinville single family homes sold at a median price of $1.27 million from August through October 2026, up 2.4% from the same 3 month window last year. Only 20 homes sold compared to 28 a year ago, and supply rose to 3.9 months from 2.6. With a market this size, any one month can move the numbers around, so take these figures as a snapshot rather than a firm direction.
+In Woodinville, the median sale price for single family homes was $1.22 million over the September to November 2026 window, down from $1.30 million in the same period last year. Twenty three homes sold, compared to 28 a year ago, and supply sits at 3.3 months versus 2.3 months last year. With only 23 sales across a 3 month window, any of these numbers can swing considerably from one period to the next.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,274,273 | $1,450,000 | $1,244,000 | Up 2.4% |
-| Homes sold | 20 | 18 | 28 | Down 28.6% |
-| Median days on market | 18 days | 14 days | 12 days | Up 6 days |
-| Average sale to list price | 98.8% | 99.1% | 99.0% | Down 0.2 pts |
-| Months of supply | 3.9 | 4.3 | 2.6 | Up 1.3 |
+| Median sale price | $1,216,775 | $1,250,000 | $1,300,000 | Down 6.4% |
+| Homes sold | 23 | 21 | 28 | Down 17.9% |
+| Median days on market | 19 days | 18 days | 15 days | Up 4 days |
+| Average sale to list price | 98.4% | 98.9% | 98.6% | Down 0.2 pts |
+| Months of supply | 3.3 | 3.7 | 2.3 | Up 1.0 |
 
 ## What this means if you're selling
 
-Homes that sold closed at 98.8% of list price on average, which means pricing accurately still matters. The median days on market was 18, up from 12 a year ago, so sellers should expect a little more patience from buyers before getting to the table. With only 20 sales over the 3 month window, one or two outlier sales can shift the median noticeably, so your specific street and condition will carry a lot of weight in how your home gets priced.
+Homes that sold closed at 98.4% of list price on average, so buyers are not paying full ask as a rule right now. The median days on market was 19, up from 15 a year ago, meaning sellers should expect to wait a bit longer than they would have. Pricing carefully from the start matters more when supply has grown to 3.3 months and buyers have more to choose from.
 
 ## What this means if you're buying
 
-At 3.9 months of supply there is more inventory relative to demand than a year ago, which gives buyers a bit more room to breathe than they had in the same period last year. Homes are still closing near asking at 98.8%, so well priced homes are not sitting and waiting for lowball offers. The pool of recent sales is small at 20 homes, so comparable sales can be thin and appraisals and negotiations may feel less clear cut than in a higher volume market.
+More inventory and a median price of $1.22 million, down from $1.30 million a year ago, give buyers a little more breathing room than they had in the same window last year. At 3.3 months of supply there is still not an abundance of homes to choose from, but you are less likely to be in a crowd of competing offers than you would have been twelve months ago. That said, with only 23 sales in this window, conditions can shift quickly and these figures may not hold from one month to the next.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
 
@@ -4710,28 +4710,28 @@ Area guide: https://jackmacdonaldre.com/areas/bothell/
 
 * * *
 
-# Bothell Home Values & Market Report | Updated November 2026
+# Bothell Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/bothell/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Bothell single family home sales from August through October 2026 show a median sale price of $1.13 million, essentially flat from $1.14 million over the same 3 month stretch last year. Eighty one homes sold, nearly identical to the 82 sold a year ago, and homes averaged 33 days on market compared to 29 days last year. The bigger shift is in supply: months of supply has grown from 2.1 to 4.5, giving buyers noticeably more room than they had twelve months ago.
+Bothell single family homes sold at a median price of $1.05 million over the September to November 2026 window, down 2.8% from $1.08 million a year ago. 65 homes sold compared to 85 in the same stretch last year, and the median days on market stretched from 28 to 34. Supply has grown considerably, with 4.4 months on hand versus 1.9 months this time last year.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,129,356 | $1,120,000 | $1,144,500 | Down 1.3% |
-| Homes sold | 81 | 96 | 82 | Down 1.2% |
-| Median days on market | 33 days | 28 days | 29 days | Up 4 days |
-| Average sale to list price | 98.8% | 98.6% | 98.7% | Up 0.1 pts |
-| Months of supply | 4.5 | 4.0 | 2.1 | Up 2.4 |
+| Median sale price | $1,049,375 | $1,130,000 | $1,080,000 | Down 2.8% |
+| Homes sold | 65 | 79 | 85 | Down 23.5% |
+| Median days on market | 34 days | 33 days | 28 days | Up 6 days |
+| Average sale to list price | 98.3% | 98.8% | 97.8% | Up 0.5 pts |
+| Months of supply | 4.4 | 4.5 | 1.9 | Up 2.5 |
 
 ## What this means if you're selling
 
-With homes selling at 98.8% of list price, serious buyers are still showing up, but they are taking longer to decide. Thirty three days on market versus 29 last year is not dramatic, but it reflects a more patient pool of buyers. Pricing accurately from the start matters more now than it did a year ago, when supply was much tighter.
+With 4.4 months of supply and homes averaging 34 days on market, buyers have more options than they did a year ago, which means pricing needs to be honest from day one. The average sale came in at 98.3% of list price, so there is not much room to test the market with an inflated ask. The 23.5% drop in closed sales tells you the pool of active buyers has thinned, and the ones who are out there know it.
 
 ## What this means if you're buying
 
-Four and a half months of supply means you have real choices in Bothell right now, which is a different situation than the 2.1 months available a year ago. Sellers are landing about 98.8% of their asking price on average, so well priced homes are still moving, but you have more time to think and compare. Median prices have held steady around $1.13 million, so the market has not softened dramatically, it has just become more balanced.
+This is a meaningfully different environment than Bothell was a year ago. With 4.4 months of supply and homes sitting for a median of 34 days, you have time to look carefully and negotiate without the pressure that defined this area in prior years. Sellers are generally getting close to their asking price at 98.3%, so sellers are not panicking, but you are not in a position where you have to wave every contingency to compete either.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
 
@@ -4849,28 +4849,28 @@ Area guide: https://jackmacdonaldre.com/areas/kenmore/
 
 * * *
 
-# Kenmore Home Values & Market Report | Updated November 2026
+# Kenmore Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/kenmore/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Kenmore single family homes sold at a median price of $1.09 million over the August to October 2026 period, down from $1.17 million during the same 3 month window last year. Forty three homes changed hands, compared to 59 a year ago, and supply has grown to 3.6 months from 2.3 months. Homes are still moving in a median of 20 days, and sellers are getting 98.2% of their list price on average.
+Kenmore single family homes sold at a median price of $1.14 million from September through November 2026, essentially flat compared to $1.15 million over the same 3 month stretch last year. 43 homes changed hands, up slightly from 42, and sellers received an average of 97.6% of their list price. Homes sat on the market a median of 36 days, up from 24 days a year ago, with supply holding at 2.6 months.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,089,379 | $1,027,500 | $1,169,000 | Down 6.8% |
-| Homes sold | 43 | 52 | 59 | Down 27.1% |
-| Median days on market | 20 days | 18 days | 23 days | Down 3 days |
-| Average sale to list price | 98.2% | 98.6% | 98.5% | Down 0.3 pts |
-| Months of supply | 3.6 | 3.1 | 2.3 | Up 1.3 |
+| Median sale price | $1,140,820 | $1,090,000 | $1,150,000 | Down 0.8% |
+| Homes sold | 43 | 42 | 42 | Up 2.4% |
+| Median days on market | 36 days | 20 days | 24 days | Up 12 days |
+| Average sale to list price | 97.6% | 98.2% | 98.9% | Down 1.3 pts |
+| Months of supply | 2.6 | 3.7 | 2.5 | Up 0.1 |
 
 ## What this means if you're selling
 
-Prices in Kenmore are off about 6.8% from where they were a year ago, so setting the right list price matters more than it did. Buyers have more choices now, with 3.6 months of supply versus 2.3 months last fall, which means overpriced listings are easier to overlook. The good news is that homes priced well are still selling in around 20 days and landing close to full asking at 98.2% of list.
+Prices in Kenmore have held their ground year over year, which is a reasonable place to be. The bigger shift is time on market: 36 days now versus 24 days a year ago, so sellers should expect a longer process and price carefully from the start. At 97.6% of list price on average, buyers are negotiating some but not dramatically. Setting realistic expectations upfront will matter more than it did a year ago.
 
 ## What this means if you're buying
 
-More supply and softer prices give buyers in Kenmore a bit more room than they had a year ago. With 3.6 months of inventory, you are less likely to face the same urgency that defined this area in prior years. That said, well priced homes are still going under contract in about 20 days, so being prepared to move is still important.
+With 2.6 months of supply and 43 homes sold over the last 3 months, Kenmore is not flooded with inventory but it is giving buyers more breathing room than a year ago. Homes are sitting longer at a median of 36 days, which creates more space to do your due diligence without immediately losing out. Sellers are still getting close to their asking price at 97.6% on average, so significant discounts are not the norm, but the window for a thoughtful offer has widened.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
 
@@ -4968,28 +4968,28 @@ Area guide: https://jackmacdonaldre.com/areas/newcastle/
 
 * * *
 
-# Newcastle Home Values & Market Report | Updated November 2026
+# Newcastle Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/newcastle/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Newcastle single family home sales ran 27 transactions over the August through October 2026 period, down from 54 in the same 3 month window last year. The median sale price came in at $1.55 million, about 2.7% below the $1.59 million recorded a year ago. Homes averaged 35 days on market, and months of supply has grown to 3.1, up from 1.6 last year.
+Newcastle single family home sales ran 29 transactions over the September through November 2026 window, with a median sale price of $1.51 million, down 4.8% from the same 3 month period last year when 55 homes sold at a median of $1.58 million. Homes are sitting longer too, a median of 76 days on market compared to 38 days a year ago. Supply has grown to 2.5 months, up from 1.4 months last year.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,549,114 | $1,782,500 | $1,592,500 | Down 2.7% |
-| Homes sold | 27 | 40 | 54 | Down 50.0% |
-| Median days on market | 35 days | 29 days | 38 days | Down 3 days |
-| Average sale to list price | 98.7% | 97.7% | 97.9% | Up 0.8 pts |
-| Months of supply | 3.1 | 2.8 | 1.6 | Up 1.5 |
+| Median sale price | $1,509,099 | $1,600,000 | $1,585,000 | Down 4.8% |
+| Homes sold | 29 | 27 | 55 | Down 47.3% |
+| Median days on market | 76 days | 36 days | 38 days | Up 38 days |
+| Average sale to list price | 98.0% | 98.7% | 98.4% | Down 0.4 pts |
+| Months of supply | 2.5 | 3.2 | 1.4 | Up 1.1 |
 
 ## What this means if you're selling
 
-With twice the inventory relative to demand compared to a year ago, buyers have more options and less urgency, which shows up in that modest price dip. Homes are still selling close to list at 98.7%, so realistic pricing is getting rewarded. If you price to where the market actually is rather than where it was in 2025, you can still move a home in roughly 35 days.
+With 76 median days on market and only 29 sales over the last 3 months, buyers are taking their time and there are fewer of them than there were a year ago. Homes are still closing close to asking, at 98.0% of list price on average, so realistic pricing still gets you there. The price softness of 4.8% year over year tells you that if you overprice, buyers will simply wait.
 
 ## What this means if you're buying
 
-Newcastle has shifted meaningfully toward buyers over this 3 month period, with 3.1 months of supply giving you more room to be selective than the 1.6 months buyers faced a year ago. Sellers are landing at 98.7% of list on average, so deep discounts are not the norm, but you are not fighting the same competition either. This is a good window to take your time and negotiate thoughtfully.
+At 2.5 months of supply and 76 median days on market, you have more room to think than buyers did a year ago when supply sat at 1.4 months. The median sale price of $1.51 million is down 4.8% from a year ago, which is a real shift in a market at this price point. That said, homes are still selling at 98.0% of list, so sellers are not in distress, they are just pricing more carefully now.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
 
@@ -5174,28 +5174,28 @@ Area guide: https://jackmacdonaldre.com/areas/renton/
 
 * * *
 
-# Renton Home Values & Market Report | Updated November 2026
+# Renton Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/renton/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Over the August to October 2026 period, 160 single family homes sold in Renton at a median price of $716,000, down 5.2% from $755,000 during the same 3 month window last year. Homes are sitting on the market longer too, with the median days on market at 34 compared to 17 a year ago. Supply has grown to 2.8 months, up from 1.8 months last year, and the number of sales dropped 12.1%.
+In Renton, the median sale price for single family homes was $715,000 over the September to November 2026 period, down 6.0% from $760,000 a year ago. 141 homes sold, compared to 156 in the same 3 month window last year. Homes are sitting longer too, with a median of 31 days on market versus 18 days a year ago, and supply has grown from 1.7 months to 2.6 months.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $715,842 | $730,000 | $755,000 | Down 5.2% |
-| Homes sold | 160 | 159 | 182 | Down 12.1% |
-| Median days on market | 34 days | 26 days | 17 days | Up 17 days |
-| Average sale to list price | 97.9% | 98.2% | 98.5% | Down 0.6 pts |
-| Months of supply | 2.8 | 3.1 | 1.8 | Up 1.0 |
+| Median sale price | $714,574 | $716,250 | $760,000 | Down 6.0% |
+| Homes sold | 141 | 156 | 156 | Down 9.6% |
+| Median days on market | 31 days | 34 days | 18 days | Up 13 days |
+| Average sale to list price | 97.7% | 97.9% | 98.1% | Down 0.4 pts |
+| Months of supply | 2.6 | 2.8 | 1.7 | Up 0.9 |
 
 ## What this means if you're selling
 
-Sellers in Renton are getting 97.9% of their list price on average, so well priced homes are still closing close to asking. That said, the days on market have doubled year over year, which means buyers are taking more time to decide. With 2.8 months of supply and fewer sales than last year, pricing carefully from day one matters more than it did a year ago.
+Sellers are getting 97.7% of list price on average, so realistic pricing still moves homes, but the days of quick sales at or above ask are less common than they were a year ago. With 2.6 months of supply and buyers taking longer to decide, overpricing is a real risk. Setting the right price from day one matters more in this environment than it did in 2025.
 
 ## What this means if you're buying
 
-Buyers have more room to breathe here than they did a year ago. Supply is up to 2.8 months and homes are averaging 34 days on market, so there is less pressure to decide in a weekend. Prices have come down 5.2% year over year to a median of $716,000, and sellers are still closing at 97.9% of list, so lowball offers are not really the story, but the leverage has shifted a bit toward buyers.
+Buyers have more room to work with here than they did a year ago. Supply at 2.6 months and a median of 31 days on market means you are not competing against a wall of offers the way you might have been in the same window last year. Homes are still closing near list at 97.7%, so sellers are not giving things away, but the pace has shifted enough that you have time to be deliberate about what you offer.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
 
@@ -5291,28 +5291,28 @@ Area guide: https://jackmacdonaldre.com/areas/north-bend/
 
 * * *
 
-# North Bend Home Values & Market Report | Updated November 2026
+# North Bend Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/north-bend/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-In North Bend, the median sale price for single family homes was $1.20 million over the August to October 2026 window, down from $1.32 million in the same 3 month period last year. 36 homes sold, the same count as a year ago, and homes spent a median of 22 days on market compared to 30 days last year. With only 36 sales in this window, the numbers can swing a lot from month to month, so take any single figure as a snapshot rather than a firm direction.
+In North Bend, the median sale price for single family homes was $1.19 million over the September to November 2026 window, down 8.1% from $1.30 million in the same period last year. The number of homes sold held steady at 31, and the median days on market dropped from 41 to 35. With only 31 sales over 3 months, the numbers can swing a lot from window to window, so take these figures as a general read rather than a firm trend.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,199,316 | $1,300,000 | $1,319,998 | Down 9.1% |
-| Homes sold | 36 | 33 | 36 | No change |
-| Median days on market | 22 days | 22 days | 30 days | Down 8 days |
-| Average sale to list price | 98.4% | 98.2% | 99.5% | Down 1.1 pts |
-| Months of supply | 1.7 | 1.8 | 1.4 | Up 0.3 |
+| Median sale price | $1,194,286 | $1,200,000 | $1,300,000 | Down 8.1% |
+| Homes sold | 31 | 35 | 31 | No change |
+| Median days on market | 35 days | 22 days | 41 days | Down 6 days |
+| Average sale to list price | 98.4% | 98.4% | 99.5% | Down 1.1 pts |
+| Months of supply | 1.5 | 1.7 | 1.5 | No change |
 
 ## What this means if you're selling
 
-Homes that sold closed at 98.4% of list price on average, which means pricing accurately matters more than ever. The median price is running below where it was a year ago, so sellers who anchor to 2025 comps may find themselves sitting longer than the 22 day median suggests. Supply sits at 1.7 months, which is still a relatively thin inventory, but buyers here are clearly paying attention to value. Because this is a small market, one or two outlier sales can move the median noticeably in either direction.
+Homes that sold closed at 98.4% of list price on average, which means pricing accurately up front still matters more than leaving room to negotiate down. At 1.5 months of supply, there is not much competition between sellers, but that did not stop buyers from moving reasonably fast at a median 35 days on market. The median price is lower than a year ago, so sellers who bought or last tracked values in 2025 may want to reset their expectations before listing.
 
 ## What this means if you're buying
 
-At 1.7 months of supply, there is not a lot of inventory to choose from in North Bend, so when a well priced home shows up it tends to move, as the 22 day median days on market reflects. Homes are closing at 98.4% of list on average, meaning significant discounts are uncommon but not impossible depending on the property. The median price of $1.20 million is down from $1.32 million in the same window last year, which is worth noting, though with only 36 sales the numbers can swing a lot and that gap may not hold as more data comes in.
+Supply sits at 1.5 months, which is tight and means well priced homes are not sitting around waiting. Buyers are generally landing close to asking, with the average sale coming in at 98.4% of list price. The median sale price of $1.19 million is a meaningful step down from $1.30 million a year ago, though with only 31 sales in the 3 month window, one or two outlier transactions can move that figure noticeably in either direction.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
 
@@ -5513,28 +5513,28 @@ Area guide: https://jackmacdonaldre.com/areas/fall-city/
 
 * * *
 
-# Fall City Home Values & Market Report | Updated November 2026
+# Fall City Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/fall-city/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Six single family homes sold in Fall City over the August to October 2026 window, with a median sale price of $924,000 and a median of 63 days on market. That median price is down 10.0% from the same 3 month window last year, when the median was $1.03 million across just 4 sales. With only 6 homes in the sample, any one sale can move these numbers considerably, so treat them as a snapshot rather than a firm signal.
+In Fall City, 4 single family homes sold over the September to November 2026 window, with a median sale price of $969,000 and a median of 70 days on market. Sellers accepted an average of 96.7% of list price, and supply sat at 1.6 months. With only 4 sales in the window, any one deal can move these numbers quite a bit, so take them as a rough read rather than a firm pattern.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $924,473 | $732,500 | $1,027,500 | Down 10.0% |
-| Homes sold | 6 | 6 | 4 | Up 50.0% |
-| Median days on market | 63 days | 22 days | 76 days | Down 13 days |
-| Average sale to list price | 97.2% | 96.6% | 98.1% | Down 1.0 pts |
-| Months of supply | 2.7 | 2.6 | 5.4 | Down 2.7 |
+| Median sale price | $969,423 | $925,000 | $1,270,000 | Down 23.7% |
+| Homes sold | 4 | 6 | 4 | No change |
+| Median days on market | 70 days | 63 days | 104 days | Down 34 days |
+| Average sale to list price | 96.7% | 97.2% | 96.3% | Up 0.4 pts |
+| Months of supply | 1.6 | 2.6 | 4.5 | Down 2.9 |
 
 ## What this means if you're selling
 
-Homes that sold closed at 97.2% of list price on average, which means most sellers gave up a little ground but not a lot. The months of supply sits at 2.7, down from 5.4 a year ago, so there is less competition among listings than there was then. That said, 63 days on market is a real stretch of time, and the median price is notably lower than last year. Pricing carefully from the start will matter more than it might in a busier part of the county.
+The median sale price of $969,000 is down from $1.27 million in the same window last year, though with just 4 sales on each side of that comparison, a single outlier can account for a gap like that. Homes are spending 70 days on market compared to 104 days a year ago, which at least suggests buyers are making decisions faster. At 96.7% of list price on average, pricing carefully from the start still matters.
 
 ## What this means if you're buying
 
-Supply has tightened considerably compared to a year ago, dropping from 5.4 months to 2.7 months, so you have fewer homes to choose from. At the same time, the median sale price of $924,000 is down 10.0% from a year ago, which suggests sellers have been adjusting. Homes are still sitting for about 63 days on average, so you generally have time to think rather than feeling forced to decide overnight. Because only 6 homes sold in this window, one or two unusual sales can skew everything, so look at each property on its own merits.
+Supply is at 1.6 months, which is thin even for a small town like Fall City, so there is not a lot to choose from. Sellers are getting 96.7% of list price on average, meaning most deals are closing reasonably close to asking. With only 4 sales in the 3 month window, the numbers here can swing a lot and do not tell a clean story about where things are headed.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
 
@@ -5646,28 +5646,28 @@ Area guide: https://jackmacdonaldre.com/areas/carnation/
 
 * * *
 
-# Carnation Home Values & Market Report | Updated November 2026
+# Carnation Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/carnation/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Carnation saw 17 single family homes sell over the August through October 2026 window, with a median sale price of $1.09 million, down from $1.20 million in the same 3 month window last year. Homes averaged 32 days on market and sold at 98.7% of list price, with 2.3 months of supply available. That said, with a small pool of sales like this, one or two outlier transactions can move the numbers considerably, so take any year over year comparison with some caution.
+In Carnation, 8 single family homes sold over the September to November 2026 period at a median sale price of $1.03 million, with homes averaging 227 days on market before going under contract. That compares to 9 sales at a median of $1.07 million in the same 3 month window last year. With only 8 sales in the dataset, any one transaction can move these numbers considerably, so treat them as a snapshot rather than a firm signal.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,094,376 | $1,148,000 | $1,199,995 | Down 8.8% |
-| Homes sold | 17 | 15 | 11 | Up 54.5% |
-| Median days on market | 32 days | 32 days | 29 days | Up 3 days |
-| Average sale to list price | 98.7% | 98.9% | 100.3% | Down 1.5 pts |
-| Months of supply | 2.3 | 2.2 | 4.2 | Down 1.9 |
+| Median sale price | $1,030,881 | $1,095,000 | $1,070,995 | Down 3.7% |
+| Homes sold | 8 | 17 | 9 | Down 11.1% |
+| Median days on market | 227 days | 32 days | 10 days | Up 217 days |
+| Average sale to list price | 99.3% | 98.7% | 99.4% | No change |
+| Months of supply | 3.6 | 2.2 | 5.4 | Down 1.8 |
 
 ## What this means if you're selling
 
-Sellers got 98.7% of list price on average, which means pricing accurately matters more than ever here. At 32 days on market, homes are not flying off the shelf, so patience and realistic expectations are part of the picture. The median sale price of $1.09 million is running below where it was a year ago, so sellers who anchor their price to older comps may find themselves sitting longer than they want.
+Homes that did sell went for 99.3% of list price on average, which means pricing accurately still matters a great deal. The bigger story is time: a median of 227 days on market tells you that most sellers here are waiting a while. With just 8 sales in the period, there is not enough volume to call this a pattern, but if you are selling, patience and a realistic list price are your two main tools.
 
 ## What this means if you're buying
 
-With 2.3 months of supply and homes selling close to list at 98.7%, there is not a lot of room to lowball, but you are also not in a situation where everything is gone the first weekend. At 32 days on market on average, you generally have a little time to do your homework before making a move. Volume picked up meaningfully compared to last year, with 17 sales versus 11, so more activity is happening, though in a market this size that can reflect just a handful more transactions rather than a broad shift.
+Supply sits at 3.6 months, and the median sale price came in at $1.03 million, down from $1.07 million in the same period last year. Sellers are generally getting close to their asking price at 99.3% of list, so there is not a lot of room to lowball. Because only 8 homes sold in this 3 month window, one or two outlier sales can skew every number here, so look at individual properties carefully rather than leaning too hard on the aggregates.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
 
@@ -5682,28 +5682,28 @@ Area guide: https://jackmacdonaldre.com/areas/shoreline/
 
 * * *
 
-# Shoreline Home Values & Market Report | Updated November 2026
+# Shoreline Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/shoreline/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Over the August through October 2026 window, 84 single family homes sold in Shoreline at a median price of $805,000, down 8.1% from $875,000 during the same stretch last year. Homes are sitting on the market a little longer too, with a median of 14 days compared to 17 a year ago, and supply has grown from 1.7 months to 3.6 months. Fewer homes are changing hands overall, with sales volume down 22.2% from the 108 that sold in the same 3 month window last year.
+Shoreline's median single family sale price was $775,000 for September to November 2026, down 7.9% from the same months last year. 79 single family homes sold (26.9% fewer than a year ago), and the median home spent 23 days on the market.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $804,541 | $850,000 | $875,000 | Down 8.1% |
-| Homes sold | 84 | 100 | 108 | Down 22.2% |
-| Median days on market | 14 days | 9 days | 17 days | Down 3 days |
-| Average sale to list price | 98.8% | 99.6% | 100.2% | Down 1.4 pts |
-| Months of supply | 3.6 | 3.1 | 1.7 | Up 1.9 |
+| Median sale price | $774,539 | $805,000 | $841,000 | Down 7.9% |
+| Homes sold | 79 | 82 | 108 | Down 26.9% |
+| Median days on market | 23 days | 14 days | 23 days | No change |
+| Average sale to list price | 98.1% | 98.8% | 99.9% | Down 1.8 pts |
+| Months of supply | 2.9 | 3.6 | 1.3 | Up 1.6 |
 
 ## What this means if you're selling
 
-Prices are softer than they were a year ago, so sellers who bought on the assumption that last year's numbers would hold may need to recalibrate their expectations. At 3.6 months of supply, buyers have more options than they did at this time last year, which puts a little more weight on the buyer's side of the table. That said, homes that are priced right are still selling, and the 98.8% average sale to list ratio shows that well positioned listings are not giving away a lot at the negotiating stage.
+At 2.9 months of supply, buyers have some choice but not a lot. Homes that are prepared and priced right still move; homes priced on hope tend to sit. Sellers averaged 98.1% of list price. Most homes are selling close to asking, which tells me the pricing, not the market, decides the result.
 
 ## What this means if you're buying
 
-With 3.6 months of supply and a median sale price of $805,000, Shoreline is a more balanced place to buy single family homes than it was a year ago when supply sat at just 1.7 months. Sellers are getting 98.8% of their list price on average, so there is not a lot of room to lowball, but you are also not in a situation where every offer needs to be significantly over asking. Homes are moving in a median of 14 days, so you still want to be prepared to act without dragging your feet.
+At 2.9 months of supply you have some room to look. That's more choice than a year ago, but well priced homes in the best locations draw competition. Homes averaged 98.1% of list price, so there is usually a little room to negotiate, but not much on the best homes. Prices are softer than a year ago, which is worth knowing when you write an offer.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
 
@@ -5725,6 +5725,257 @@ Area: Eastside, Washington
 Web page: https://jackmacdonaldre.com/blog/welcome-to-the-blog/
 
 This is where you'll find neighborhood guides, market updates, and local insight for buyers and sellers across Bellevue, Kirkland, Redmond, Sammamish, Issaquah, Woodinville, and Bothell. New posts are added automatically, check back often.
+
+About the author: Jack Macdonald grew up in Bellevue and helps buyers and sellers across Bellevue, Kirkland, Redmond, Sammamish, Issaquah, Woodinville, and Bothell with Macdonald Group of Compass. Phone 425.941.6998. Website https://jackmacdonaldre.com/
+
+
+* * *
+
+# Eastside Market Update: December 2026
+
+> Eastside housing market for September to November 2026: median sale price, homes sold and days on market in Bellevue, Redmond, Kirkland, Issaquah, Sammamish, Woodinville, Bothell, Kenmore, Newcastle, Renton, North Bend, Fall City, Carnation, Shoreline, with links to each city's full report.
+
+Author: Jack Macdonald, REALTOR, Macdonald Group of Compass, Bellevue WA
+Published: December 11, 2026
+Topic: Market reports
+Area: Eastside, Bellevue, Redmond, Kirkland, Issaquah, Sammamish, Woodinville, Bothell, Kenmore, Newcastle, Renton, North Bend, Fall City, Carnation, Shoreline, Washington
+Web page: https://jackmacdonaldre.com/blog/eastside-market-update-december-2026/
+
+Here's where the Bellevue, Redmond, Kirkland, Issaquah, Sammamish, Woodinville, Bothell, Kenmore, Newcastle, Renton, North Bend, Fall City, Carnation and Shoreline housing markets stand for September to November 2026. Every number below is for single family homes over a rolling 3 month window, from the Redfin Data Center.
+
+## Bellevue
+
+Bellevue single family homes sold at a median price of $1.69 million over the September to November 2026 window, down 4.7% from $1.77 million the same period last year. Homes are sitting on the market for a median of 30 days, compared to 12 days a year ago, and the 211 homes sold represents a 23.8% drop in volume. Supply has grown to 2.9 months, up from 1.4 months last year, which tells you the balance of power between buyers and sellers has shifted.
+
+* Median sale price: $1,691,492 (same months last year: $1,775,000)
+
+* Homes sold: 211 (last year: 277)
+
+* Median days on market: 30
+
+* Average sale to list price: 96.4%
+
+* Months of supply: 2.9
+
+[Full Bellevue market report](https://jackmacdonaldre.com/market-reports/bellevue/), with the trend chart and what it means if you're buying or selling.
+
+## Redmond
+
+Redmond single family home sales from September through November 2026 show a median sale price of $1.54 million, down 10.4% from the same 3 month window last year when the median was $1.72 million. 72 homes sold over that stretch, compared to 101 a year ago, and the typical home sat on the market for 33 days versus 20 days the prior year. Supply has grown too, with 2.9 months of inventory now against 1.2 months a year ago.
+
+* Median sale price: $1,544,080 (same months last year: $1,722,500)
+
+* Homes sold: 72 (last year: 101)
+
+* Median days on market: 33
+
+* Average sale to list price: 96.4%
+
+* Months of supply: 2.9
+
+[Full Redmond market report](https://jackmacdonaldre.com/market-reports/redmond/), with the trend chart and what it means if you're buying or selling.
+
+## Kirkland
+
+Kirkland single family home sales from September through November 2026 show a median sale price of $1.30 million, down 16.8% from the same 3 month window last year when the median was $1.56 million. Volume held steady, with 222 homes sold compared to 216 a year ago. Homes are sitting longer too, a median of 27 days on market versus 20 days last year, and supply has grown to 2.8 months from 1.6 months.
+
+* Median sale price: $1,299,126 (same months last year: $1,562,000)
+
+* Homes sold: 222 (last year: 216)
+
+* Median days on market: 27
+
+* Average sale to list price: 97.4%
+
+* Months of supply: 2.8
+
+[Full Kirkland market report](https://jackmacdonaldre.com/market-reports/kirkland/), with the trend chart and what it means if you're buying or selling.
+
+## Issaquah
+
+Issaquah single family homes sold for a median of $1.62 million over the September to November 2026 window, up 9.2% from $1.49 million the same time last year. Forty seven homes sold and sat on the market a median of 19 days, four days less than the year before. Supply sits at 2.3 months, up from 1.7 months last year, though sellers are still getting 97.5% of their asking price on average.
+
+* Median sale price: $1,624,033 (same months last year: $1,487,725)
+
+* Homes sold: 47 (last year: 48)
+
+* Median days on market: 19
+
+* Average sale to list price: 97.5%
+
+* Months of supply: 2.3
+
+[Full Issaquah market report](https://jackmacdonaldre.com/market-reports/issaquah/), with the trend chart and what it means if you're buying or selling.
+
+## Sammamish
+
+Sammamish single family home sales from September through November 2026 show a median sale price of $1.52 million across 143 sales, down 9.5% from the same 3 month window last year when the median was $1.68 million. Homes are sitting on the market a median of 36 days, up from 29 days a year ago, and supply has grown to 2.1 months compared to 1.0 month last year. Sellers are landing about 96.3% of their list price on average.
+
+* Median sale price: $1,516,597 (same months last year: $1,675,000)
+
+* Homes sold: 143 (last year: 143)
+
+* Median days on market: 36
+
+* Average sale to list price: 96.3%
+
+* Months of supply: 2.1
+
+[Full Sammamish market report](https://jackmacdonaldre.com/market-reports/sammamish/), with the trend chart and what it means if you're buying or selling.
+
+## Woodinville
+
+In Woodinville, the median sale price for single family homes was $1.22 million over the September to November 2026 window, down from $1.30 million in the same period last year. Twenty three homes sold, compared to 28 a year ago, and supply sits at 3.3 months versus 2.3 months last year. With only 23 sales across a 3 month window, any of these numbers can swing considerably from one period to the next.
+
+* Median sale price: $1,216,775 (same months last year: $1,300,000)
+
+* Homes sold: 23 (last year: 28)
+
+* Median days on market: 19
+
+* Average sale to list price: 98.4%
+
+* Months of supply: 3.3
+
+[Full Woodinville market report](https://jackmacdonaldre.com/market-reports/woodinville/), with the trend chart and what it means if you're buying or selling.
+
+## Bothell
+
+Bothell single family homes sold at a median price of $1.05 million over the September to November 2026 window, down 2.8% from $1.08 million a year ago. 65 homes sold compared to 85 in the same stretch last year, and the median days on market stretched from 28 to 34. Supply has grown considerably, with 4.4 months on hand versus 1.9 months this time last year.
+
+* Median sale price: $1,049,375 (same months last year: $1,080,000)
+
+* Homes sold: 65 (last year: 85)
+
+* Median days on market: 34
+
+* Average sale to list price: 98.3%
+
+* Months of supply: 4.4
+
+[Full Bothell market report](https://jackmacdonaldre.com/market-reports/bothell/), with the trend chart and what it means if you're buying or selling.
+
+## Kenmore
+
+Kenmore single family homes sold at a median price of $1.14 million from September through November 2026, essentially flat compared to $1.15 million over the same 3 month stretch last year. 43 homes changed hands, up slightly from 42, and sellers received an average of 97.6% of their list price. Homes sat on the market a median of 36 days, up from 24 days a year ago, with supply holding at 2.6 months.
+
+* Median sale price: $1,140,820 (same months last year: $1,150,000)
+
+* Homes sold: 43 (last year: 42)
+
+* Median days on market: 36
+
+* Average sale to list price: 97.6%
+
+* Months of supply: 2.6
+
+[Full Kenmore market report](https://jackmacdonaldre.com/market-reports/kenmore/), with the trend chart and what it means if you're buying or selling.
+
+## Newcastle
+
+Newcastle single family home sales ran 29 transactions over the September through November 2026 window, with a median sale price of $1.51 million, down 4.8% from the same 3 month period last year when 55 homes sold at a median of $1.58 million. Homes are sitting longer too, a median of 76 days on market compared to 38 days a year ago. Supply has grown to 2.5 months, up from 1.4 months last year.
+
+* Median sale price: $1,509,099 (same months last year: $1,585,000)
+
+* Homes sold: 29 (last year: 55)
+
+* Median days on market: 76
+
+* Average sale to list price: 98.0%
+
+* Months of supply: 2.5
+
+[Full Newcastle market report](https://jackmacdonaldre.com/market-reports/newcastle/), with the trend chart and what it means if you're buying or selling.
+
+## Renton
+
+In Renton, the median sale price for single family homes was $715,000 over the September to November 2026 period, down 6.0% from $760,000 a year ago. 141 homes sold, compared to 156 in the same 3 month window last year. Homes are sitting longer too, with a median of 31 days on market versus 18 days a year ago, and supply has grown from 1.7 months to 2.6 months.
+
+* Median sale price: $714,574 (same months last year: $760,000)
+
+* Homes sold: 141 (last year: 156)
+
+* Median days on market: 31
+
+* Average sale to list price: 97.7%
+
+* Months of supply: 2.6
+
+[Full Renton market report](https://jackmacdonaldre.com/market-reports/renton/), with the trend chart and what it means if you're buying or selling.
+
+## North Bend
+
+In North Bend, the median sale price for single family homes was $1.19 million over the September to November 2026 window, down 8.1% from $1.30 million in the same period last year. The number of homes sold held steady at 31, and the median days on market dropped from 41 to 35. With only 31 sales over 3 months, the numbers can swing a lot from window to window, so take these figures as a general read rather than a firm trend.
+
+* Median sale price: $1,194,286 (same months last year: $1,300,000)
+
+* Homes sold: 31 (last year: 31)
+
+* Median days on market: 35
+
+* Average sale to list price: 98.4%
+
+* Months of supply: 1.5
+
+[Full North Bend market report](https://jackmacdonaldre.com/market-reports/north-bend/), with the trend chart and what it means if you're buying or selling.
+
+## Fall City
+
+In Fall City, 4 single family homes sold over the September to November 2026 window, with a median sale price of $969,000 and a median of 70 days on market. Sellers accepted an average of 96.7% of list price, and supply sat at 1.6 months. With only 4 sales in the window, any one deal can move these numbers quite a bit, so take them as a rough read rather than a firm pattern.
+
+* Median sale price: $969,423 (same months last year: $1,270,000)
+
+* Homes sold: 4 (last year: 4)
+
+* Median days on market: 70
+
+* Average sale to list price: 96.7%
+
+* Months of supply: 1.6
+
+[Full Fall City market report](https://jackmacdonaldre.com/market-reports/fall-city/), with the trend chart and what it means if you're buying or selling.
+
+## Carnation
+
+In Carnation, 8 single family homes sold over the September to November 2026 period at a median sale price of $1.03 million, with homes averaging 227 days on market before going under contract. That compares to 9 sales at a median of $1.07 million in the same 3 month window last year. With only 8 sales in the dataset, any one transaction can move these numbers considerably, so treat them as a snapshot rather than a firm signal.
+
+* Median sale price: $1,030,881 (same months last year: $1,070,995)
+
+* Homes sold: 8 (last year: 9)
+
+* Median days on market: 227
+
+* Average sale to list price: 99.3%
+
+* Months of supply: 3.6
+
+[Full Carnation market report](https://jackmacdonaldre.com/market-reports/carnation/), with the trend chart and what it means if you're buying or selling.
+
+## Shoreline
+
+Shoreline's median single family sale price was $775,000 for September to November 2026, down 7.9% from the same months last year. 79 single family homes sold (26.9% fewer than a year ago), and the median home spent 23 days on the market.
+
+* Median sale price: $774,539 (same months last year: $841,000)
+
+* Homes sold: 79 (last year: 108)
+
+* Median days on market: 23
+
+* Average sale to list price: 98.1%
+
+* Months of supply: 2.9
+
+[Full Shoreline market report](https://jackmacdonaldre.com/market-reports/shoreline/), with the trend chart and what it means if you're buying or selling.
+
+## Common Questions
+
+### What are median home prices on the Eastside right now?
+
+For single family homes sold September to November 2026, according to Redfin Data Center figures: Bellevue $1,691,492; Redmond $1,544,080; Kirkland $1,299,126; Issaquah $1,624,033; Sammamish $1,516,597; Woodinville $1,216,775; Bothell $1,049,375; Kenmore $1,140,820; Newcastle $1,509,099; Renton $714,574; North Bend $1,194,286; Fall City $969,423; Carnation $1,030,881; Shoreline $774,539.
+
+### Is the Eastside a buyer's or seller's market?
+
+It depends on the city. Months of supply for September to November 2026: Bellevue 2.9; Redmond 2.9; Kirkland 2.8; Issaquah 2.3; Sammamish 2.1; Woodinville 3.3; Bothell 4.4; Kenmore 2.6; Newcastle 2.5; Renton 2.6; North Bend 1.5; Fall City 1.6; Carnation 3.6; Shoreline 2.9. Under about 4 months still leans toward sellers, but pricing and condition decide how any one home does.
 
 About the author: Jack Macdonald grew up in Bellevue and helps buyers and sellers across Bellevue, Kirkland, Redmond, Sammamish, Issaquah, Woodinville, and Bothell with Macdonald Group of Compass. Phone 425.941.6998. Website https://jackmacdonaldre.com/
 

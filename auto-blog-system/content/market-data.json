@@ -2,8 +2,8 @@
  "source": "Redfin Data Center",
  "sourceUrl": "https://www.redfin.com/news/data-center/",
  "downloadUrl": "https://redfin-public-data.s3.us-west-2.amazonaws.com/redfin_data_center/property_types/monthly/all_cities.csv",
- "redfinLastUpdated": "2026-11-03",
- "fetchedAt": "2026-12-04T08:43:38.531Z",
+ "redfinLastUpdated": "2026-12-03",
+ "fetchedAt": "2026-12-11T07:33:08.947Z",
  "areas": {
   "bellevue": {
    "name": "Bellevue",
@@ -11,19 +11,6 @@
    "frequency": "Rolling 3 Months",
    "series": {
     "sfr": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 259,
-      "medianSalePrice": 1760000,
-      "medianDom": 6,
-      "saleToList": 100.94,
-      "soldAboveList": 36.68,
-      "monthsOfSupply": 1.3,
-      "newListings": 318,
-      "inventory": 114,
-      "medianPpsf": 645.83
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -111,48 +98,48 @@
       "saleToList": 100.22,
       "soldAboveList": 30.72,
       "monthsOfSupply": 1.3,
-      "newListings": 155,
+      "newListings": 154,
       "inventory": 65,
       "medianPpsf": 679.01
      },
      {
       "begin": "2024-01-01",
       "end": "2024-03-31",
-      "homesSold": 172,
-      "medianSalePrice": 1850000,
+      "homesSold": 171,
+      "medianSalePrice": 1849500,
       "medianDom": 5,
-      "saleToList": 102.46,
-      "soldAboveList": 41.28,
+      "saleToList": 102.48,
+      "soldAboveList": 41.52,
       "monthsOfSupply": 1.3,
-      "newListings": 248,
+      "newListings": 247,
       "inventory": 72,
-      "medianPpsf": 740.26
+      "medianPpsf": 737.78
      },
      {
       "begin": "2024-02-01",
       "end": "2024-04-30",
-      "homesSold": 234,
-      "medianSalePrice": 1890000,
+      "homesSold": 233,
+      "medianSalePrice": 1885000,
       "medianDom": 5,
-      "saleToList": 104,
-      "soldAboveList": 49.15,
+      "saleToList": 104.02,
+      "soldAboveList": 49.36,
       "monthsOfSupply": 0.9,
-      "newListings": 335,
+      "newListings": 334,
       "inventory": 73,
-      "medianPpsf": 757.02
+      "medianPpsf": 756.32
      },
      {
       "begin": "2024-03-01",
       "end": "2024-05-31",
-      "homesSold": 311,
+      "homesSold": 310,
       "medianSalePrice": 1950000,
       "medianDom": 5,
-      "saleToList": 103.94,
-      "soldAboveList": 50.16,
+      "saleToList": 103.95,
+      "soldAboveList": 50.32,
       "monthsOfSupply": 1,
       "newListings": 412,
       "inventory": 101,
-      "medianPpsf": 745.28
+      "medianPpsf": 744.73
      },
      {
       "begin": "2024-04-01",
@@ -163,8 +150,8 @@
       "saleToList": 103.86,
       "soldAboveList": 53.35,
       "monthsOfSupply": 1,
-      "newListings": 408,
-      "inventory": 108,
+      "newListings": 409,
+      "inventory": 109,
       "medianPpsf": 741.35
      },
      {
@@ -176,8 +163,8 @@
       "saleToList": 103.08,
       "soldAboveList": 50.73,
       "monthsOfSupply": 1,
-      "newListings": 389,
-      "inventory": 112,
+      "newListings": 391,
+      "inventory": 113,
       "medianPpsf": 728.3
      },
      {
@@ -189,8 +176,8 @@
       "saleToList": 102.36,
       "soldAboveList": 48.18,
       "monthsOfSupply": 1.1,
-      "newListings": 331,
-      "inventory": 104,
+      "newListings": 333,
+      "inventory": 105,
       "medianPpsf": 721.76
      },
      {
@@ -202,48 +189,48 @@
       "saleToList": 101.66,
       "soldAboveList": 42.12,
       "monthsOfSupply": 1.3,
-      "newListings": 320,
-      "inventory": 113,
+      "newListings": 322,
+      "inventory": 114,
       "medianPpsf": 713.72
      },
      {
       "begin": "2024-08-01",
       "end": "2024-10-31",
-      "homesSold": 282,
-      "medianSalePrice": 1922475,
+      "homesSold": 283,
+      "medianSalePrice": 1920000,
       "medianDom": 6,
-      "saleToList": 101.16,
-      "soldAboveList": 40.07,
+      "saleToList": 101.1,
+      "soldAboveList": 39.93,
       "monthsOfSupply": 1,
-      "newListings": 307,
-      "inventory": 93,
-      "medianPpsf": 716.93
+      "newListings": 308,
+      "inventory": 94,
+      "medianPpsf": 716.04
      },
      {
       "begin": "2024-09-01",
       "end": "2024-11-30",
-      "homesSold": 279,
+      "homesSold": 280,
       "medianSalePrice": 1900000,
       "medianDom": 6,
-      "saleToList": 101.27,
-      "soldAboveList": 39.07,
+      "saleToList": 101.22,
+      "soldAboveList": 38.93,
       "monthsOfSupply": 0.7,
-      "newListings": 247,
+      "newListings": 248,
       "inventory": 63,
-      "medianPpsf": 712.68
+      "medianPpsf": 712.23
      },
      {
       "begin": "2024-10-01",
       "end": "2024-12-31",
-      "homesSold": 253,
-      "medianSalePrice": 1898444,
+      "homesSold": 254,
+      "medianSalePrice": 1896888,
       "medianDom": 6,
-      "saleToList": 100.8,
-      "soldAboveList": 35.97,
+      "saleToList": 100.74,
+      "soldAboveList": 35.83,
       "monthsOfSupply": 0.5,
       "newListings": 177,
       "inventory": 44,
-      "medianPpsf": 724.25
+      "medianPpsf": 724.23
      },
      {
       "begin": "2024-11-01",
@@ -423,8 +410,8 @@
       "saleToList": 98.8,
       "soldAboveList": 10.75,
       "monthsOfSupply": 2.5,
-      "newListings": 253,
-      "inventory": 156,
+      "newListings": 254,
+      "inventory": 157,
       "medianPpsf": 733.2
      },
      {
@@ -436,8 +423,8 @@
       "saleToList": 99.82,
       "soldAboveList": 23.74,
       "monthsOfSupply": 2.7,
-      "newListings": 368,
-      "inventory": 180,
+      "newListings": 369,
+      "inventory": 181,
       "medianPpsf": 735.4
      },
      {
@@ -449,8 +436,8 @@
       "saleToList": 100.25,
       "soldAboveList": 28.57,
       "monthsOfSupply": 3.1,
-      "newListings": 450,
-      "inventory": 259,
+      "newListings": 451,
+      "inventory": 260,
       "medianPpsf": 714.12
      },
      {
@@ -463,7 +450,7 @@
       "soldAboveList": 29.96,
       "monthsOfSupply": 3.6,
       "newListings": 527,
-      "inventory": 312,
+      "inventory": 313,
       "medianPpsf": 701.61
      },
      {
@@ -475,7 +462,7 @@
       "saleToList": 99.13,
       "soldAboveList": 20.27,
       "monthsOfSupply": 3,
-      "newListings": 506,
+      "newListings": 505,
       "inventory": 293,
       "medianPpsf": 701.36
      },
@@ -488,7 +475,7 @@
       "saleToList": 98.43,
       "soldAboveList": 13.96,
       "monthsOfSupply": 3,
-      "newListings": 456,
+      "newListings": 455,
       "inventory": 302,
       "medianPpsf": 693.17
      },
@@ -501,8 +488,8 @@
       "saleToList": 97.79,
       "soldAboveList": 11.51,
       "monthsOfSupply": 2.9,
-      "newListings": 371,
-      "inventory": 285,
+      "newListings": 370,
+      "inventory": 286,
       "medianPpsf": 688.39
      },
      {
@@ -514,38 +501,38 @@
       "saleToList": 97.38,
       "soldAboveList": 12.17,
       "monthsOfSupply": 3.2,
-      "newListings": 356,
-      "inventory": 271,
+      "newListings": 355,
+      "inventory": 278,
       "medianPpsf": 683.8
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 253,
-      "medianSalePrice": 1724017,
-      "medianDom": 27,
-      "saleToList": 96.88,
-      "soldAboveList": 11.33,
+      "homesSold": 249,
+      "medianSalePrice": 1725000,
+      "medianDom": 29,
+      "saleToList": 96.78,
+      "soldAboveList": 11.24,
       "monthsOfSupply": 3,
-      "newListings": 319,
-      "inventory": 250,
-      "medianPpsf": 658.45
+      "newListings": 313,
+      "inventory": 246,
+      "medianPpsf": 658.74
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 211,
+      "medianSalePrice": 1691492,
+      "medianDom": 30,
+      "saleToList": 96.41,
+      "soldAboveList": 9.71,
+      "monthsOfSupply": 2.9,
+      "newListings": 257,
+      "inventory": 204,
+      "medianPpsf": 642.06
      }
     ],
     "condo": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 93,
-      "medianSalePrice": 627000,
-      "medianDom": 10,
-      "saleToList": 99.55,
-      "soldAboveList": 26.88,
-      "monthsOfSupply": 2.1,
-      "newListings": 127,
-      "inventory": 63,
-      "medianPpsf": 572.05
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -684,9 +671,9 @@
       "medianDom": 9,
       "saleToList": 100.02,
       "soldAboveList": 25.19,
-      "monthsOfSupply": 1.8,
-      "newListings": 166,
-      "inventory": 78,
+      "monthsOfSupply": 1.7,
+      "newListings": 164,
+      "inventory": 76,
       "medianPpsf": 664.65
      },
      {
@@ -697,9 +684,9 @@
       "medianDom": 7,
       "saleToList": 99.82,
       "soldAboveList": 20.14,
-      "monthsOfSupply": 1.8,
-      "newListings": 175,
-      "inventory": 84,
+      "monthsOfSupply": 1.7,
+      "newListings": 172,
+      "inventory": 82,
       "medianPpsf": 691.76
      },
      {
@@ -711,8 +698,8 @@
       "saleToList": 98.98,
       "soldAboveList": 13.08,
       "monthsOfSupply": 2.1,
-      "newListings": 169,
-      "inventory": 89,
+      "newListings": 166,
+      "inventory": 87,
       "medianPpsf": 684.45
      },
      {
@@ -724,48 +711,48 @@
       "saleToList": 98.61,
       "soldAboveList": 10.08,
       "monthsOfSupply": 2.8,
-      "newListings": 164,
-      "inventory": 109,
+      "newListings": 162,
+      "inventory": 107,
       "medianPpsf": 747.3
      },
      {
       "begin": "2024-08-01",
       "end": "2024-10-31",
-      "homesSold": 99,
+      "homesSold": 98,
       "medianSalePrice": 820000,
       "medianDom": 9,
-      "saleToList": 98.56,
-      "soldAboveList": 8.08,
+      "saleToList": 98.69,
+      "soldAboveList": 8.16,
       "monthsOfSupply": 3.4,
-      "newListings": 167,
-      "inventory": 110,
-      "medianPpsf": 854.9
+      "newListings": 166,
+      "inventory": 108,
+      "medianPpsf": 856.02
      },
      {
       "begin": "2024-09-01",
       "end": "2024-11-30",
-      "homesSold": 101,
-      "medianSalePrice": 820000,
+      "homesSold": 100,
+      "medianSalePrice": 825000,
       "medianDom": 14,
-      "saleToList": 98.18,
-      "soldAboveList": 9.9,
+      "saleToList": 98.3,
+      "soldAboveList": 10,
       "monthsOfSupply": 2.6,
-      "newListings": 137,
-      "inventory": 88,
-      "medianPpsf": 853.95
+      "newListings": 136,
+      "inventory": 87,
+      "medianPpsf": 854.42
      },
      {
       "begin": "2024-10-01",
       "end": "2024-12-31",
-      "homesSold": 91,
-      "medianSalePrice": 707750,
-      "medianDom": 18,
-      "saleToList": 98.2,
-      "soldAboveList": 8.79,
+      "homesSold": 90,
+      "medianSalePrice": 723875,
+      "medianDom": 17,
+      "saleToList": 98.34,
+      "soldAboveList": 8.89,
       "monthsOfSupply": 2.1,
       "newListings": 98,
-      "inventory": 62,
-      "medianPpsf": 734.43
+      "inventory": 61,
+      "medianPpsf": 738.18
      },
      {
       "begin": "2024-11-01",
@@ -984,8 +971,8 @@
       "saleToList": 97.31,
       "soldAboveList": 2.2,
       "monthsOfSupply": 6,
-      "newListings": 195,
-      "inventory": 178,
+      "newListings": 194,
+      "inventory": 177,
       "medianPpsf": 598.8
      },
      {
@@ -997,8 +984,8 @@
       "saleToList": 97.5,
       "soldAboveList": 6.33,
       "monthsOfSupply": 7,
-      "newListings": 199,
-      "inventory": 183,
+      "newListings": 198,
+      "inventory": 182,
       "medianPpsf": 609.97
      },
      {
@@ -1009,9 +996,9 @@
       "medianDom": 23,
       "saleToList": 97.47,
       "soldAboveList": 9.41,
-      "monthsOfSupply": 7.1,
-      "newListings": 209,
-      "inventory": 196,
+      "monthsOfSupply": 7,
+      "newListings": 208,
+      "inventory": 195,
       "medianPpsf": 598.8
      },
      {
@@ -1022,9 +1009,9 @@
       "medianDom": 31,
       "saleToList": 97.07,
       "soldAboveList": 7.06,
-      "monthsOfSupply": 6.4,
-      "newListings": 168,
-      "inventory": 178,
+      "monthsOfSupply": 6.3,
+      "newListings": 167,
+      "inventory": 176,
       "medianPpsf": 541.33
      },
      {
@@ -1035,39 +1022,39 @@
       "medianDom": 43,
       "saleToList": 96.35,
       "soldAboveList": 3.26,
-      "monthsOfSupply": 5.4,
+      "monthsOfSupply": 5.6,
       "newListings": 159,
-      "inventory": 163,
+      "inventory": 167,
       "medianPpsf": 507.06
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 80,
-      "medianSalePrice": 544852,
-      "medianDom": 45,
-      "saleToList": 95.78,
+      "homesSold": 79,
+      "medianSalePrice": 540000,
+      "medianDom": 43,
+      "saleToList": 95.72,
       "soldAboveList": 0,
       "monthsOfSupply": 6.2,
-      "newListings": 141,
-      "inventory": 163,
-      "medianPpsf": 537.12
+      "newListings": 139,
+      "inventory": 159,
+      "medianPpsf": 533.5
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 73,
+      "medianSalePrice": 499741,
+      "medianDom": 47,
+      "saleToList": 95.9,
+      "soldAboveList": 4.21,
+      "monthsOfSupply": 5.9,
+      "newListings": 119,
+      "inventory": 142,
+      "medianPpsf": 536.83
      }
     ],
     "townhouse": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 42,
-      "medianSalePrice": 817500,
-      "medianDom": 6,
-      "saleToList": 99.85,
-      "soldAboveList": 26.19,
-      "monthsOfSupply": 1.3,
-      "newListings": 43,
-      "inventory": 18,
-      "medianPpsf": 507.14
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -1207,8 +1194,8 @@
       "saleToList": 101.68,
       "soldAboveList": 53.06,
       "monthsOfSupply": 1.9,
-      "newListings": 84,
-      "inventory": 30,
+      "newListings": 85,
+      "inventory": 31,
       "medianPpsf": 600.3
      },
      {
@@ -1219,9 +1206,9 @@
       "medianDom": 6,
       "saleToList": 99.56,
       "soldAboveList": 37.5,
-      "monthsOfSupply": 1.7,
-      "newListings": 69,
-      "inventory": 27,
+      "monthsOfSupply": 1.8,
+      "newListings": 70,
+      "inventory": 28,
       "medianPpsf": 595.75
      },
      {
@@ -1232,9 +1219,9 @@
       "medianDom": 6,
       "saleToList": 98.92,
       "soldAboveList": 24.32,
-      "monthsOfSupply": 3.4,
-      "newListings": 65,
-      "inventory": 41,
+      "monthsOfSupply": 3.5,
+      "newListings": 66,
+      "inventory": 42,
       "medianPpsf": 606.67
      },
      {
@@ -1245,9 +1232,9 @@
       "medianDom": 9,
       "saleToList": 98.18,
       "soldAboveList": 17.95,
-      "monthsOfSupply": 2.9,
+      "monthsOfSupply": 3,
       "newListings": 59,
-      "inventory": 37,
+      "inventory": 38,
       "medianPpsf": 570.54
      },
      {
@@ -1258,9 +1245,9 @@
       "medianDom": 13,
       "saleToList": 98.53,
       "soldAboveList": 16.67,
-      "monthsOfSupply": 2.9,
+      "monthsOfSupply": 3,
       "newListings": 69,
-      "inventory": 34,
+      "inventory": 35,
       "medianPpsf": 560.63
      },
      {
@@ -1271,9 +1258,9 @@
       "medianDom": 13,
       "saleToList": 98.58,
       "soldAboveList": 15.91,
-      "monthsOfSupply": 1.1,
+      "monthsOfSupply": 1.2,
       "newListings": 46,
-      "inventory": 16,
+      "inventory": 17,
       "medianPpsf": 551.29
      },
      {
@@ -1284,9 +1271,9 @@
       "medianDom": 11,
       "saleToList": 99.32,
       "soldAboveList": 25.58,
-      "monthsOfSupply": 0.8,
+      "monthsOfSupply": 0.9,
       "newListings": 29,
-      "inventory": 11,
+      "inventory": 12,
       "medianPpsf": 537.7
      },
      {
@@ -1531,9 +1518,9 @@
       "medianDom": 31,
       "saleToList": 97.03,
       "soldAboveList": 7.5,
-      "monthsOfSupply": 4.6,
+      "monthsOfSupply": 4.7,
       "newListings": 69,
-      "inventory": 60,
+      "inventory": 61,
       "medianPpsf": 517.57
      },
      {
@@ -1544,9 +1531,9 @@
       "medianDom": 28,
       "saleToList": 96.91,
       "soldAboveList": 12.12,
-      "monthsOfSupply": 5.2,
+      "monthsOfSupply": 5.3,
       "newListings": 54,
-      "inventory": 56,
+      "inventory": 57,
       "medianPpsf": 508.41
      },
      {
@@ -1557,23 +1544,36 @@
       "medianDom": 31,
       "saleToList": 97.47,
       "soldAboveList": 10,
-      "monthsOfSupply": 6.3,
+      "monthsOfSupply": 6.5,
       "newListings": 61,
-      "inventory": 62,
+      "inventory": 64,
       "medianPpsf": 516.19
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 26,
-      "medianSalePrice": 903944,
+      "homesSold": 25,
+      "medianSalePrice": 904000,
       "medianDom": 24,
-      "saleToList": 97.94,
-      "soldAboveList": 11.95,
-      "monthsOfSupply": 7.3,
-      "newListings": 51,
-      "inventory": 62,
-      "medianPpsf": 549.63
+      "saleToList": 97.95,
+      "soldAboveList": 12,
+      "monthsOfSupply": 7.4,
+      "newListings": 50,
+      "inventory": 60,
+      "medianPpsf": 549.85
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 21,
+      "medianSalePrice": 971418,
+      "medianDom": 26,
+      "saleToList": 96.48,
+      "soldAboveList": 0,
+      "monthsOfSupply": 8.3,
+      "newListings": 43,
+      "inventory": 57,
+      "medianPpsf": 541.82
      }
     ]
    }
@@ -1585,43 +1585,30 @@
    "series": {
     "sfr": [
      {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 95,
-      "medianSalePrice": 1440000,
-      "medianDom": 5,
-      "saleToList": 102.85,
-      "soldAboveList": 48.42,
-      "monthsOfSupply": 0.8,
-      "newListings": 128,
-      "inventory": 26,
-      "medianPpsf": 625
-     },
-     {
       "begin": "2023-06-01",
       "end": "2023-08-31",
-      "homesSold": 102,
-      "medianSalePrice": 1500000,
+      "homesSold": 103,
+      "medianSalePrice": 1505000,
       "medianDom": 6,
-      "saleToList": 101.58,
-      "soldAboveList": 41.18,
-      "monthsOfSupply": 0.8,
-      "newListings": 121,
+      "saleToList": 101.71,
+      "soldAboveList": 41.75,
+      "monthsOfSupply": 0.7,
+      "newListings": 122,
       "inventory": 25,
-      "medianPpsf": 636.07
+      "medianPpsf": 636.54
      },
      {
       "begin": "2023-07-01",
       "end": "2023-09-30",
-      "homesSold": 112,
-      "medianSalePrice": 1460000,
+      "homesSold": 113,
+      "medianSalePrice": 1467500,
       "medianDom": 7,
-      "saleToList": 100.42,
-      "soldAboveList": 38.39,
+      "saleToList": 100.54,
+      "soldAboveList": 38.94,
       "monthsOfSupply": 0.8,
       "newListings": 109,
       "inventory": 30,
-      "medianPpsf": 640.72
+      "medianPpsf": 642.94
      },
      {
       "begin": "2023-08-01",
@@ -1761,9 +1748,9 @@
       "medianDom": 5,
       "saleToList": 104.47,
       "soldAboveList": 57.8,
-      "monthsOfSupply": 0.8,
-      "newListings": 114,
-      "inventory": 30,
+      "monthsOfSupply": 0.9,
+      "newListings": 115,
+      "inventory": 31,
       "medianPpsf": 689.43
      },
      {
@@ -1774,49 +1761,49 @@
       "medianDom": 5,
       "saleToList": 103.56,
       "soldAboveList": 50.96,
-      "monthsOfSupply": 0.8,
-      "newListings": 122,
-      "inventory": 27,
+      "monthsOfSupply": 0.9,
+      "newListings": 123,
+      "inventory": 29,
       "medianPpsf": 695.87
      },
      {
       "begin": "2024-08-01",
       "end": "2024-10-31",
-      "homesSold": 115,
-      "medianSalePrice": 1620000,
+      "homesSold": 114,
+      "medianSalePrice": 1622500,
       "medianDom": 6,
-      "saleToList": 102.07,
-      "soldAboveList": 45.22,
-      "monthsOfSupply": 0.5,
-      "newListings": 99,
-      "inventory": 20,
-      "medianPpsf": 691.26
+      "saleToList": 102.08,
+      "soldAboveList": 45.61,
+      "monthsOfSupply": 0.6,
+      "newListings": 100,
+      "inventory": 22,
+      "medianPpsf": 691.25
      },
      {
       "begin": "2024-09-01",
       "end": "2024-11-30",
-      "homesSold": 97,
+      "homesSold": 96,
       "medianSalePrice": 1600000,
       "medianDom": 6,
-      "saleToList": 101.43,
-      "soldAboveList": 38.14,
-      "monthsOfSupply": 0.5,
+      "saleToList": 101.45,
+      "soldAboveList": 38.54,
+      "monthsOfSupply": 0.6,
       "newListings": 96,
-      "inventory": 16,
-      "medianPpsf": 694.17
+      "inventory": 18,
+      "medianPpsf": 692.27
      },
      {
       "begin": "2024-10-01",
       "end": "2024-12-31",
-      "homesSold": 93,
-      "medianSalePrice": 1600000,
+      "homesSold": 92,
+      "medianSalePrice": 1602500,
       "medianDom": 6,
-      "saleToList": 101.55,
-      "soldAboveList": 36.56,
-      "monthsOfSupply": 0.3,
+      "saleToList": 101.57,
+      "soldAboveList": 36.96,
+      "monthsOfSupply": 0.4,
       "newListings": 57,
-      "inventory": 10,
-      "medianPpsf": 694.27
+      "inventory": 11,
+      "medianPpsf": 694.22
      },
      {
       "begin": "2024-11-01",
@@ -1828,7 +1815,7 @@
       "soldAboveList": 40.35,
       "monthsOfSupply": 0.9,
       "newListings": 60,
-      "inventory": 16,
+      "inventory": 17,
       "medianPpsf": 734.69
      },
      {
@@ -1841,7 +1828,7 @@
       "soldAboveList": 50.94,
       "monthsOfSupply": 1.2,
       "newListings": 72,
-      "inventory": 21,
+      "inventory": 22,
       "medianPpsf": 775.54
      },
      {
@@ -1853,7 +1840,7 @@
       "saleToList": 105.97,
       "soldAboveList": 58.11,
       "monthsOfSupply": 1,
-      "newListings": 124,
+      "newListings": 123,
       "inventory": 25,
       "medianPpsf": 778.66
      },
@@ -1863,12 +1850,12 @@
       "homesSold": 100,
       "medianSalePrice": 1709500,
       "medianDom": 5,
-      "saleToList": 104.73,
+      "saleToList": 104.74,
       "soldAboveList": 60,
       "monthsOfSupply": 1.3,
-      "newListings": 156,
+      "newListings": 155,
       "inventory": 45,
-      "medianPpsf": 765.65
+      "medianPpsf": 766.76
      },
      {
       "begin": "2025-03-01",
@@ -1876,12 +1863,12 @@
       "homesSold": 119,
       "medianSalePrice": 1755000,
       "medianDom": 5,
-      "saleToList": 102.95,
+      "saleToList": 102.96,
       "soldAboveList": 51.26,
       "monthsOfSupply": 1.8,
-      "newListings": 184,
+      "newListings": 183,
       "inventory": 68,
-      "medianPpsf": 758.47
+      "medianPpsf": 759.65
      },
      {
       "begin": "2025-04-01",
@@ -1889,12 +1876,12 @@
       "homesSold": 112,
       "medianSalePrice": 1703000,
       "medianDom": 5,
-      "saleToList": 101.6,
+      "saleToList": 101.61,
       "soldAboveList": 48.21,
       "monthsOfSupply": 1.9,
       "newListings": 174,
       "inventory": 71,
-      "medianPpsf": 725
+      "medianPpsf": 731.66
      },
      {
       "begin": "2025-05-01",
@@ -2087,38 +2074,38 @@
       "saleToList": 97.85,
       "soldAboveList": 10.87,
       "monthsOfSupply": 3.1,
-      "newListings": 132,
+      "newListings": 131,
       "inventory": 92,
       "medianPpsf": 674.44
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 91,
-      "medianSalePrice": 1524131,
-      "medianDom": 28,
-      "saleToList": 97.27,
-      "soldAboveList": 8.99,
-      "monthsOfSupply": 3,
-      "newListings": 122,
-      "inventory": 89,
-      "medianPpsf": 666.38
+      "homesSold": 90,
+      "medianSalePrice": 1512500,
+      "medianDom": 29,
+      "saleToList": 97.24,
+      "soldAboveList": 8.89,
+      "monthsOfSupply": 2.9,
+      "newListings": 119,
+      "inventory": 86,
+      "medianPpsf": 667.6
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 72,
+      "medianSalePrice": 1544080,
+      "medianDom": 33,
+      "saleToList": 96.43,
+      "soldAboveList": 5.71,
+      "monthsOfSupply": 2.9,
+      "newListings": 93,
+      "inventory": 68,
+      "medianPpsf": 657.27
      }
     ],
     "condo": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 34,
-      "medianSalePrice": 499500,
-      "medianDom": 6,
-      "saleToList": 101.11,
-      "soldAboveList": 41.18,
-      "monthsOfSupply": 1.2,
-      "newListings": 46,
-      "inventory": 13,
-      "medianPpsf": 507.62
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -2297,8 +2284,8 @@
       "saleToList": 99.47,
       "soldAboveList": 27.12,
       "monthsOfSupply": 2.3,
-      "newListings": 63,
-      "inventory": 45,
+      "newListings": 62,
+      "inventory": 44,
       "medianPpsf": 576.09
      },
      {
@@ -2310,8 +2297,8 @@
       "saleToList": 99.53,
       "soldAboveList": 30.3,
       "monthsOfSupply": 2,
-      "newListings": 69,
-      "inventory": 44,
+      "newListings": 68,
+      "inventory": 43,
       "medianPpsf": 576.42
      },
      {
@@ -2322,9 +2309,9 @@
       "medianDom": 20,
       "saleToList": 99.99,
       "soldAboveList": 39.34,
-      "monthsOfSupply": 2.2,
-      "newListings": 60,
-      "inventory": 44,
+      "monthsOfSupply": 2.1,
+      "newListings": 59,
+      "inventory": 43,
       "medianPpsf": 583.33
      },
      {
@@ -2374,49 +2361,49 @@
       "medianDom": 21,
       "saleToList": 99.75,
       "soldAboveList": 35.19,
-      "monthsOfSupply": 1.9,
+      "monthsOfSupply": 2,
       "newListings": 55,
-      "inventory": 35,
+      "inventory": 36,
       "medianPpsf": 632.91
      },
      {
       "begin": "2025-02-01",
       "end": "2025-04-30",
-      "homesSold": 52,
-      "medianSalePrice": 735000,
-      "medianDom": 21,
-      "saleToList": 99.5,
-      "soldAboveList": 30.77,
+      "homesSold": 51,
+      "medianSalePrice": 725000,
+      "medianDom": 20,
+      "saleToList": 99.49,
+      "soldAboveList": 31.37,
       "monthsOfSupply": 2.2,
       "newListings": 63,
       "inventory": 38,
-      "medianPpsf": 618.86
+      "medianPpsf": 614.78
      },
      {
       "begin": "2025-03-01",
       "end": "2025-05-31",
-      "homesSold": 59,
-      "medianSalePrice": 755000,
-      "medianDom": 19,
-      "saleToList": 99.5,
-      "soldAboveList": 35.59,
-      "monthsOfSupply": 2.9,
+      "homesSold": 58,
+      "medianSalePrice": 750000,
+      "medianDom": 18,
+      "saleToList": 99.49,
+      "soldAboveList": 36.21,
+      "monthsOfSupply": 3,
       "newListings": 78,
       "inventory": 56,
-      "medianPpsf": 633.01
+      "medianPpsf": 630.94
      },
      {
       "begin": "2025-04-01",
       "end": "2025-06-30",
-      "homesSold": 55,
-      "medianSalePrice": 725000,
+      "homesSold": 54,
+      "medianSalePrice": 721250,
       "medianDom": 22,
-      "saleToList": 99.17,
-      "soldAboveList": 32.73,
-      "monthsOfSupply": 2.8,
+      "saleToList": 99.15,
+      "soldAboveList": 33.33,
+      "monthsOfSupply": 2.9,
       "newListings": 80,
       "inventory": 51,
-      "medianPpsf": 632.68
+      "medianPpsf": 630.78
      },
      {
       "begin": "2025-05-01",
@@ -2569,9 +2556,9 @@
       "medianDom": 24,
       "saleToList": 98.64,
       "soldAboveList": 3.57,
-      "monthsOfSupply": 6.5,
+      "monthsOfSupply": 6.6,
       "newListings": 71,
-      "inventory": 60,
+      "inventory": 61,
       "medianPpsf": 557.61
      },
      {
@@ -2582,9 +2569,9 @@
       "medianDom": 22,
       "saleToList": 97.45,
       "soldAboveList": 0,
-      "monthsOfSupply": 7.4,
+      "monthsOfSupply": 7.5,
       "newListings": 66,
-      "inventory": 60,
+      "inventory": 61,
       "medianPpsf": 584.73
      },
      {
@@ -2595,9 +2582,9 @@
       "medianDom": 59,
       "saleToList": 96.42,
       "soldAboveList": 0,
-      "monthsOfSupply": 6.8,
+      "monthsOfSupply": 7,
       "newListings": 62,
-      "inventory": 53,
+      "inventory": 55,
       "medianPpsf": 474.1
      },
      {
@@ -2608,39 +2595,39 @@
       "medianDom": 80,
       "saleToList": 96.68,
       "soldAboveList": 3.23,
-      "monthsOfSupply": 4.6,
-      "newListings": 53,
-      "inventory": 46,
+      "monthsOfSupply": 4.8,
+      "newListings": 54,
+      "inventory": 49,
       "medianPpsf": 428.24
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 31,
-      "medianSalePrice": 410888,
+      "homesSold": 30,
+      "medianSalePrice": 411000,
       "medianDom": 82,
       "saleToList": 96.74,
-      "soldAboveList": 6.65,
-      "monthsOfSupply": 4.5,
-      "newListings": 41,
+      "soldAboveList": 6.67,
+      "monthsOfSupply": 4.6,
+      "newListings": 42,
       "inventory": 45,
-      "medianPpsf": 435.06
+      "medianPpsf": 435.11
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 31,
+      "medianSalePrice": 448232,
+      "medianDom": 69,
+      "saleToList": 97.37,
+      "soldAboveList": 6.65,
+      "monthsOfSupply": 3.5,
+      "newListings": 31,
+      "inventory": 36,
+      "medianPpsf": 443.76
      }
     ],
     "townhouse": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 36,
-      "medianSalePrice": 849975,
-      "medianDom": 8,
-      "saleToList": 101.4,
-      "soldAboveList": 36.11,
-      "monthsOfSupply": 1.2,
-      "newListings": 57,
-      "inventory": 14,
-      "medianPpsf": 595.12
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -3026,9 +3013,9 @@
       "medianDom": 43,
       "saleToList": 98.87,
       "soldAboveList": 21.74,
-      "monthsOfSupply": 2,
+      "monthsOfSupply": 2.1,
       "newListings": 15,
-      "inventory": 15,
+      "inventory": 16,
       "medianPpsf": 603.38
      },
      {
@@ -3039,9 +3026,9 @@
       "medianDom": 53,
       "saleToList": 98.57,
       "soldAboveList": 13.64,
-      "monthsOfSupply": 2.9,
+      "monthsOfSupply": 3,
       "newListings": 19,
-      "inventory": 21,
+      "inventory": 22,
       "medianPpsf": 599.87
      },
      {
@@ -3052,9 +3039,9 @@
       "medianDom": 87,
       "saleToList": 98.2,
       "soldAboveList": 0,
-      "monthsOfSupply": 3.9,
+      "monthsOfSupply": 4.1,
       "newListings": 31,
-      "inventory": 18,
+      "inventory": 19,
       "medianPpsf": 583.08
      },
      {
@@ -3065,9 +3052,9 @@
       "medianDom": 78,
       "saleToList": 98.19,
       "soldAboveList": 10.53,
-      "monthsOfSupply": 3.7,
+      "monthsOfSupply": 3.9,
       "newListings": 42,
-      "inventory": 24,
+      "inventory": 25,
       "medianPpsf": 583.08
      },
      {
@@ -3078,9 +3065,9 @@
       "medianDom": 53,
       "saleToList": 98,
       "soldAboveList": 7.41,
-      "monthsOfSupply": 3.1,
+      "monthsOfSupply": 3.2,
       "newListings": 46,
-      "inventory": 27,
+      "inventory": 28,
       "medianPpsf": 561.04
      },
      {
@@ -3091,9 +3078,9 @@
       "medianDom": 40,
       "saleToList": 98.09,
       "soldAboveList": 7.14,
-      "monthsOfSupply": 3.2,
+      "monthsOfSupply": 3.4,
       "newListings": 44,
-      "inventory": 30,
+      "inventory": 31,
       "medianPpsf": 561.68
      },
      {
@@ -3104,9 +3091,9 @@
       "medianDom": 28,
       "saleToList": 97.97,
       "soldAboveList": 0,
-      "monthsOfSupply": 6.6,
+      "monthsOfSupply": 6.7,
       "newListings": 47,
-      "inventory": 45,
+      "inventory": 46,
       "medianPpsf": 553.16
      },
      {
@@ -3117,9 +3104,9 @@
       "medianDom": 22,
       "saleToList": 97.23,
       "soldAboveList": 0,
-      "monthsOfSupply": 10.1,
+      "monthsOfSupply": 10.4,
       "newListings": 43,
-      "inventory": 43,
+      "inventory": 44,
       "medianPpsf": 570.27
      },
      {
@@ -3131,22 +3118,35 @@
       "saleToList": 96.54,
       "soldAboveList": 0,
       "monthsOfSupply": 6.6,
-      "newListings": 46,
+      "newListings": 45,
       "inventory": 41,
       "medianPpsf": 556.44
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 25,
-      "medianSalePrice": 866447,
+      "homesSold": 24,
+      "medianSalePrice": 866500,
       "medianDom": 30,
       "saleToList": 95.99,
       "soldAboveList": 0,
       "monthsOfSupply": 4.6,
-      "newListings": 31,
-      "inventory": 37,
-      "medianPpsf": 524.44
+      "newListings": 30,
+      "inventory": 36,
+      "medianPpsf": 524.64
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 23,
+      "medianSalePrice": 851697,
+      "medianDom": 34,
+      "saleToList": 96.45,
+      "soldAboveList": 4.53,
+      "monthsOfSupply": 3.3,
+      "newListings": 22,
+      "inventory": 25,
+      "medianPpsf": 524.41
      }
     ]
    }
@@ -3157,19 +3157,6 @@
    "frequency": "Rolling 3 Months",
    "series": {
     "sfr": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 237,
-      "medianSalePrice": 1465000,
-      "medianDom": 5,
-      "saleToList": 101.43,
-      "soldAboveList": 39.24,
-      "monthsOfSupply": 1,
-      "newListings": 265,
-      "inventory": 78,
-      "medianPpsf": 687.13
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -3264,41 +3251,41 @@
      {
       "begin": "2024-01-01",
       "end": "2024-03-31",
-      "homesSold": 168,
-      "medianSalePrice": 1499000,
+      "homesSold": 169,
+      "medianSalePrice": 1498000,
       "medianDom": 5,
-      "saleToList": 103.94,
-      "soldAboveList": 45.24,
+      "saleToList": 103.91,
+      "soldAboveList": 44.97,
       "monthsOfSupply": 0.8,
-      "newListings": 247,
+      "newListings": 248,
       "inventory": 46,
-      "medianPpsf": 739.48
+      "medianPpsf": 741.76
      },
      {
       "begin": "2024-02-01",
       "end": "2024-04-30",
-      "homesSold": 225,
-      "medianSalePrice": 1599000,
+      "homesSold": 226,
+      "medianSalePrice": 1597000,
       "medianDom": 5,
-      "saleToList": 104.84,
-      "soldAboveList": 49.78,
+      "saleToList": 104.81,
+      "soldAboveList": 49.56,
       "monthsOfSupply": 0.9,
-      "newListings": 292,
+      "newListings": 293,
       "inventory": 68,
-      "medianPpsf": 774.41
+      "medianPpsf": 776.49
      },
      {
       "begin": "2024-03-01",
       "end": "2024-05-31",
-      "homesSold": 266,
-      "medianSalePrice": 1577000,
+      "homesSold": 267,
+      "medianSalePrice": 1576000,
       "medianDom": 5,
-      "saleToList": 105.08,
-      "soldAboveList": 51.88,
+      "saleToList": 105.06,
+      "soldAboveList": 51.69,
       "monthsOfSupply": 1.1,
-      "newListings": 346,
+      "newListings": 347,
       "inventory": 98,
-      "medianPpsf": 784.65
+      "medianPpsf": 784.66
      },
      {
       "begin": "2024-04-01",
@@ -3309,7 +3296,7 @@
       "saleToList": 104.51,
       "soldAboveList": 49.64,
       "monthsOfSupply": 1,
-      "newListings": 370,
+      "newListings": 371,
       "inventory": 95,
       "medianPpsf": 771.93
      },
@@ -3322,48 +3309,48 @@
       "saleToList": 103.46,
       "soldAboveList": 43.96,
       "monthsOfSupply": 1,
-      "newListings": 378,
+      "newListings": 379,
       "inventory": 98,
       "medianPpsf": 765.08
      },
      {
       "begin": "2024-06-01",
       "end": "2024-08-31",
-      "homesSold": 305,
-      "medianSalePrice": 1597500,
+      "homesSold": 306,
+      "medianSalePrice": 1600000,
       "medianDom": 5,
-      "saleToList": 102.15,
-      "soldAboveList": 38.36,
+      "saleToList": 102.09,
+      "soldAboveList": 38.24,
       "monthsOfSupply": 1.1,
-      "newListings": 336,
+      "newListings": 337,
       "inventory": 113,
-      "medianPpsf": 739.36
+      "medianPpsf": 739.83
      },
      {
       "begin": "2024-07-01",
       "end": "2024-09-30",
-      "homesSold": 272,
-      "medianSalePrice": 1602500,
+      "homesSold": 273,
+      "medianSalePrice": 1605000,
       "medianDom": 5,
-      "saleToList": 101.39,
-      "soldAboveList": 37.13,
+      "saleToList": 101.33,
+      "soldAboveList": 37,
       "monthsOfSupply": 1.2,
       "newListings": 301,
       "inventory": 108,
-      "medianPpsf": 738.57
+      "medianPpsf": 738.92
      },
      {
       "begin": "2024-08-01",
       "end": "2024-10-31",
-      "homesSold": 235,
-      "medianSalePrice": 1560000,
+      "homesSold": 236,
+      "medianSalePrice": 1567500,
       "medianDom": 6,
-      "saleToList": 100.95,
-      "soldAboveList": 36.6,
+      "saleToList": 100.88,
+      "soldAboveList": 36.44,
       "monthsOfSupply": 1.1,
       "newListings": 274,
       "inventory": 87,
-      "medianPpsf": 744.68
+      "medianPpsf": 745.63
      },
      {
       "begin": "2024-09-01",
@@ -3465,7 +3452,7 @@
       "saleToList": 100.57,
       "soldAboveList": 34.87,
       "monthsOfSupply": 2.4,
-      "newListings": 401,
+      "newListings": 400,
       "inventory": 189,
       "medianPpsf": 764.1
      },
@@ -3478,7 +3465,7 @@
       "saleToList": 99.42,
       "soldAboveList": 26.29,
       "monthsOfSupply": 2.7,
-      "newListings": 363,
+      "newListings": 362,
       "inventory": 205,
       "medianPpsf": 751.46
      },
@@ -3491,7 +3478,7 @@
       "saleToList": 98.9,
       "soldAboveList": 20,
       "monthsOfSupply": 2.2,
-      "newListings": 284,
+      "newListings": 283,
       "inventory": 169,
       "medianPpsf": 735.18
      },
@@ -3543,8 +3530,8 @@
       "saleToList": 97.64,
       "soldAboveList": 14.08,
       "monthsOfSupply": 1.3,
-      "newListings": 144,
-      "inventory": 88,
+      "newListings": 143,
+      "inventory": 87,
       "medianPpsf": 705.88
      },
      {
@@ -3556,8 +3543,8 @@
       "saleToList": 96.85,
       "soldAboveList": 9.52,
       "monthsOfSupply": 2,
-      "newListings": 144,
-      "inventory": 112,
+      "newListings": 143,
+      "inventory": 111,
       "medianPpsf": 681.8
      },
      {
@@ -3568,9 +3555,9 @@
       "medianDom": 30,
       "saleToList": 97.17,
       "soldAboveList": 12.18,
-      "monthsOfSupply": 2.9,
-      "newListings": 203,
-      "inventory": 149,
+      "monthsOfSupply": 2.8,
+      "newListings": 202,
+      "inventory": 148,
       "medianPpsf": 677.05
      },
      {
@@ -3581,9 +3568,9 @@
       "medianDom": 13,
       "saleToList": 98.67,
       "soldAboveList": 17.33,
-      "monthsOfSupply": 4,
-      "newListings": 315,
-      "inventory": 198,
+      "monthsOfSupply": 3.9,
+      "newListings": 314,
+      "inventory": 196,
       "medianPpsf": 712.78
      },
      {
@@ -3595,8 +3582,8 @@
       "saleToList": 99.07,
       "soldAboveList": 17.51,
       "monthsOfSupply": 4,
-      "newListings": 382,
-      "inventory": 239,
+      "newListings": 381,
+      "inventory": 237,
       "medianPpsf": 727.27
      },
      {
@@ -3607,9 +3594,9 @@
       "medianDom": 10,
       "saleToList": 99.12,
       "soldAboveList": 21.43,
-      "monthsOfSupply": 3.7,
-      "newListings": 417,
-      "inventory": 251,
+      "monthsOfSupply": 3.6,
+      "newListings": 416,
+      "inventory": 249,
       "medianPpsf": 723.36
      },
      {
@@ -3622,7 +3609,7 @@
       "soldAboveList": 17.14,
       "monthsOfSupply": 3.4,
       "newListings": 414,
-      "inventory": 277,
+      "inventory": 276,
       "medianPpsf": 712.79
      },
      {
@@ -3635,7 +3622,7 @@
       "soldAboveList": 17,
       "monthsOfSupply": 3.4,
       "newListings": 389,
-      "inventory": 280,
+      "inventory": 282,
       "medianPpsf": 684.08
      },
      {
@@ -3646,52 +3633,52 @@
       "medianDom": 20,
       "saleToList": 97.77,
       "soldAboveList": 10.51,
-      "monthsOfSupply": 3.1,
+      "monthsOfSupply": 3.2,
       "newListings": 369,
-      "inventory": 263,
+      "inventory": 265,
       "medianPpsf": 676.91
      },
      {
       "begin": "2026-07-01",
       "end": "2026-09-30",
-      "homesSold": 250,
+      "homesSold": 251,
       "medianSalePrice": 1375000,
       "medianDom": 23,
       "saleToList": 97.85,
-      "soldAboveList": 9.6,
-      "monthsOfSupply": 3.2,
-      "newListings": 366,
-      "inventory": 259,
-      "medianPpsf": 652.2
+      "soldAboveList": 9.56,
+      "monthsOfSupply": 3.3,
+      "newListings": 367,
+      "inventory": 267,
+      "medianPpsf": 652.99
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 252,
-      "medianSalePrice": 1271775,
+      "homesSold": 249,
+      "medianSalePrice": 1275000,
       "medianDom": 27,
       "saleToList": 97.5,
-      "soldAboveList": 8.13,
+      "soldAboveList": 8.03,
       "monthsOfSupply": 2.9,
-      "newListings": 323,
-      "inventory": 237,
-      "medianPpsf": 643.49
+      "newListings": 319,
+      "inventory": 233,
+      "medianPpsf": 644.67
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 222,
+      "medianSalePrice": 1299126,
+      "medianDom": 27,
+      "saleToList": 97.39,
+      "soldAboveList": 7.83,
+      "monthsOfSupply": 2.8,
+      "newListings": 264,
+      "inventory": 204,
+      "medianPpsf": 643.96
      }
     ],
     "condo": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 105,
-      "medianSalePrice": 525000,
-      "medianDom": 6,
-      "saleToList": 100.29,
-      "soldAboveList": 38.1,
-      "monthsOfSupply": 1.1,
-      "newListings": 128,
-      "inventory": 38,
-      "medianPpsf": 560.94
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -3786,41 +3773,41 @@
      {
       "begin": "2024-01-01",
       "end": "2024-03-31",
-      "homesSold": 98,
-      "medianSalePrice": 649000,
+      "homesSold": 97,
+      "medianSalePrice": 644500,
       "medianDom": 7,
       "saleToList": 99.92,
-      "soldAboveList": 24.49,
+      "soldAboveList": 24.74,
       "monthsOfSupply": 0.9,
-      "newListings": 109,
+      "newListings": 108,
       "inventory": 29,
-      "medianPpsf": 611.7
+      "medianPpsf": 606.52
      },
      {
       "begin": "2024-02-01",
       "end": "2024-04-30",
-      "homesSold": 121,
-      "medianSalePrice": 640000,
+      "homesSold": 120,
+      "medianSalePrice": 630000,
       "medianDom": 7,
       "saleToList": 100.11,
-      "soldAboveList": 26.45,
+      "soldAboveList": 26.67,
       "monthsOfSupply": 1,
-      "newListings": 136,
+      "newListings": 135,
       "inventory": 41,
-      "medianPpsf": 582.1
+      "medianPpsf": 579.07
      },
      {
       "begin": "2024-03-01",
       "end": "2024-05-31",
-      "homesSold": 122,
-      "medianSalePrice": 577000,
+      "homesSold": 121,
+      "medianSalePrice": 575000,
       "medianDom": 6,
       "saleToList": 100.07,
-      "soldAboveList": 26.23,
+      "soldAboveList": 26.45,
       "monthsOfSupply": 1.6,
-      "newListings": 154,
+      "newListings": 153,
       "inventory": 64,
-      "medianPpsf": 559.6
+      "medianPpsf": 558.22
      },
      {
       "begin": "2024-04-01",
@@ -3831,48 +3818,48 @@
       "saleToList": 99.68,
       "soldAboveList": 27.1,
       "monthsOfSupply": 2.1,
-      "newListings": 161,
-      "inventory": 74,
+      "newListings": 160,
+      "inventory": 73,
       "medianPpsf": 582.57
      },
      {
       "begin": "2024-05-01",
       "end": "2024-07-31",
-      "homesSold": 104,
-      "medianSalePrice": 586000,
-      "medianDom": 8,
-      "saleToList": 99.45,
-      "soldAboveList": 25,
-      "monthsOfSupply": 2.2,
-      "newListings": 148,
+      "homesSold": 103,
+      "medianSalePrice": 585000,
+      "medianDom": 7,
+      "saleToList": 99.44,
+      "soldAboveList": 25.24,
+      "monthsOfSupply": 2.3,
+      "newListings": 147,
       "inventory": 76,
-      "medianPpsf": 592.16
+      "medianPpsf": 591.1
      },
      {
       "begin": "2024-06-01",
       "end": "2024-08-31",
-      "homesSold": 101,
-      "medianSalePrice": 595000,
+      "homesSold": 100,
+      "medianSalePrice": 594000,
       "medianDom": 8,
-      "saleToList": 98.77,
-      "soldAboveList": 20.79,
+      "saleToList": 98.76,
+      "soldAboveList": 21,
       "monthsOfSupply": 2.4,
-      "newListings": 125,
+      "newListings": 124,
       "inventory": 78,
-      "medianPpsf": 586.7
+      "medianPpsf": 586.44
      },
      {
       "begin": "2024-07-01",
       "end": "2024-09-30",
-      "homesSold": 97,
-      "medianSalePrice": 593000,
+      "homesSold": 96,
+      "medianSalePrice": 589000,
       "medianDom": 14,
-      "saleToList": 98.64,
-      "soldAboveList": 16.49,
+      "saleToList": 98.62,
+      "soldAboveList": 16.67,
       "monthsOfSupply": 2.5,
       "newListings": 125,
       "inventory": 78,
-      "medianPpsf": 554.83
+      "medianPpsf": 552.52
      },
      {
       "begin": "2024-08-01",
@@ -4156,8 +4143,8 @@
       "saleToList": 98.08,
       "soldAboveList": 8.75,
       "monthsOfSupply": 4.6,
-      "newListings": 140,
-      "inventory": 120,
+      "newListings": 141,
+      "inventory": 121,
       "medianPpsf": 540.64
      },
      {
@@ -4168,9 +4155,9 @@
       "medianDom": 30,
       "saleToList": 97.58,
       "soldAboveList": 9.88,
-      "monthsOfSupply": 4.3,
-      "newListings": 138,
-      "inventory": 113,
+      "monthsOfSupply": 4.4,
+      "newListings": 140,
+      "inventory": 115,
       "medianPpsf": 544.76
      },
      {
@@ -4181,39 +4168,39 @@
       "medianDom": 37,
       "saleToList": 97.36,
       "soldAboveList": 10.98,
-      "monthsOfSupply": 4,
-      "newListings": 124,
-      "inventory": 107,
+      "monthsOfSupply": 4.1,
+      "newListings": 126,
+      "inventory": 109,
       "medianPpsf": 522.47
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 76,
-      "medianSalePrice": 474371,
+      "homesSold": 74,
+      "medianSalePrice": 474500,
       "medianDom": 37,
       "saleToList": 96.93,
-      "soldAboveList": 6.74,
+      "soldAboveList": 6.76,
       "monthsOfSupply": 3.6,
       "newListings": 97,
-      "inventory": 90,
-      "medianPpsf": 493.5
+      "inventory": 88,
+      "medianPpsf": 493.56
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 65,
+      "medianSalePrice": 491844,
+      "medianDom": 37,
+      "saleToList": 96.35,
+      "soldAboveList": 3.17,
+      "monthsOfSupply": 3.9,
+      "newListings": 73,
+      "inventory": 84,
+      "medianPpsf": 538.52
      }
     ],
     "townhouse": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 36,
-      "medianSalePrice": 931000,
-      "medianDom": 6,
-      "saleToList": 101.01,
-      "soldAboveList": 30.56,
-      "monthsOfSupply": 0.9,
-      "newListings": 33,
-      "inventory": 11,
-      "medianPpsf": 586.51
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -4352,49 +4339,49 @@
       "medianDom": 6,
       "saleToList": 101.42,
       "soldAboveList": 36.36,
-      "monthsOfSupply": 1.3,
-      "newListings": 50,
-      "inventory": 19,
+      "monthsOfSupply": 1.4,
+      "newListings": 51,
+      "inventory": 20,
       "medianPpsf": 672.32
      },
      {
       "begin": "2024-05-01",
       "end": "2024-07-31",
-      "homesSold": 40,
-      "medianSalePrice": 1035000,
+      "homesSold": 41,
+      "medianSalePrice": 1070000,
       "medianDom": 6,
-      "saleToList": 100.67,
-      "soldAboveList": 25,
+      "saleToList": 100.65,
+      "soldAboveList": 24.39,
       "monthsOfSupply": 1.6,
-      "newListings": 58,
+      "newListings": 59,
       "inventory": 21,
-      "medianPpsf": 692.06
+      "medianPpsf": 697.84
      },
      {
       "begin": "2024-06-01",
       "end": "2024-08-31",
-      "homesSold": 38,
-      "medianSalePrice": 1199975,
-      "medianDom": 7,
+      "homesSold": 39,
+      "medianSalePrice": 1200000,
+      "medianDom": 8,
       "saleToList": 99.82,
-      "soldAboveList": 18.42,
-      "monthsOfSupply": 2.1,
-      "newListings": 56,
+      "soldAboveList": 17.95,
+      "monthsOfSupply": 2,
+      "newListings": 57,
       "inventory": 26,
-      "medianPpsf": 698.78
+      "medianPpsf": 699.73
      },
      {
       "begin": "2024-07-01",
       "end": "2024-09-30",
-      "homesSold": 41,
+      "homesSold": 42,
       "medianSalePrice": 1350000,
       "medianDom": 16,
       "saleToList": 99.66,
-      "soldAboveList": 12.2,
-      "monthsOfSupply": 2.1,
+      "soldAboveList": 11.9,
+      "monthsOfSupply": 2,
       "newListings": 57,
       "inventory": 28,
-      "medianPpsf": 709.09
+      "medianPpsf": 713.45
      },
      {
       "begin": "2024-08-01",
@@ -4431,7 +4418,7 @@
       "saleToList": 98.94,
       "soldAboveList": 25,
       "monthsOfSupply": 2,
-      "newListings": 38,
+      "newListings": 39,
       "inventory": 23,
       "medianPpsf": 577.61
      },
@@ -4444,7 +4431,7 @@
       "saleToList": 98.69,
       "soldAboveList": 21.62,
       "monthsOfSupply": 2.8,
-      "newListings": 43,
+      "newListings": 44,
       "inventory": 34,
       "medianPpsf": 581.29
      },
@@ -4457,7 +4444,7 @@
       "saleToList": 98.81,
       "soldAboveList": 25,
       "monthsOfSupply": 3.2,
-      "newListings": 60,
+      "newListings": 61,
       "inventory": 38,
       "medianPpsf": 595.03
      },
@@ -4586,9 +4573,9 @@
       "medianDom": 41,
       "saleToList": 99.14,
       "soldAboveList": 21.15,
-      "monthsOfSupply": 2.4,
+      "monthsOfSupply": 2.5,
       "newListings": 42,
-      "inventory": 41,
+      "inventory": 42,
       "medianPpsf": 582.59
      },
      {
@@ -4599,9 +4586,9 @@
       "medianDom": 40,
       "saleToList": 99.04,
       "soldAboveList": 25,
-      "monthsOfSupply": 4.5,
+      "monthsOfSupply": 4.6,
       "newListings": 48,
-      "inventory": 47,
+      "inventory": 48,
       "medianPpsf": 592.05
      },
      {
@@ -4612,9 +4599,9 @@
       "medianDom": 12,
       "saleToList": 99.15,
       "soldAboveList": 19.51,
-      "monthsOfSupply": 3.2,
+      "monthsOfSupply": 3.3,
       "newListings": 53,
-      "inventory": 44,
+      "inventory": 45,
       "medianPpsf": 595.42
      },
      {
@@ -4625,9 +4612,9 @@
       "medianDom": 35,
       "saleToList": 98.96,
       "soldAboveList": 14.58,
-      "monthsOfSupply": 2.8,
-      "newListings": 59,
-      "inventory": 45,
+      "monthsOfSupply": 2.9,
+      "newListings": 60,
+      "inventory": 47,
       "medianPpsf": 624.83
      },
      {
@@ -4638,9 +4625,9 @@
       "medianDom": 55,
       "saleToList": 98.76,
       "soldAboveList": 9.62,
-      "monthsOfSupply": 2.8,
-      "newListings": 54,
-      "inventory": 49,
+      "monthsOfSupply": 2.9,
+      "newListings": 55,
+      "inventory": 51,
       "medianPpsf": 624.83
      },
      {
@@ -4651,9 +4638,9 @@
       "medianDom": 32,
       "saleToList": 98.47,
       "soldAboveList": 11.11,
-      "monthsOfSupply": 3.2,
-      "newListings": 57,
-      "inventory": 47,
+      "monthsOfSupply": 3.3,
+      "newListings": 58,
+      "inventory": 49,
       "medianPpsf": 633.78
      },
      {
@@ -4664,9 +4651,9 @@
       "medianDom": 41,
       "saleToList": 98.32,
       "soldAboveList": 8.11,
-      "monthsOfSupply": 3.9,
+      "monthsOfSupply": 4.1,
       "newListings": 54,
-      "inventory": 48,
+      "inventory": 50,
       "medianPpsf": 590.12
      },
      {
@@ -4678,7 +4665,7 @@
       "saleToList": 98.63,
       "soldAboveList": 15.63,
       "monthsOfSupply": 4.4,
-      "newListings": 49,
+      "newListings": 48,
       "inventory": 46,
       "medianPpsf": 628.22
      },
@@ -4690,9 +4677,9 @@
       "medianDom": 57,
       "saleToList": 98.48,
       "soldAboveList": 14.29,
-      "monthsOfSupply": 4.9,
-      "newListings": 51,
-      "inventory": 45,
+      "monthsOfSupply": 4.8,
+      "newListings": 49,
+      "inventory": 44,
       "medianPpsf": 640.98
      },
      {
@@ -4703,23 +4690,36 @@
       "medianDom": 75,
       "saleToList": 97.84,
       "soldAboveList": 11.54,
-      "monthsOfSupply": 5.5,
-      "newListings": 47,
-      "inventory": 47,
+      "monthsOfSupply": 5.4,
+      "newListings": 45,
+      "inventory": 46,
       "medianPpsf": 584.69
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 29,
-      "medianSalePrice": 1148929,
+      "homesSold": 28,
+      "medianSalePrice": 1149000,
       "medianDom": 84,
       "saleToList": 97.6,
-      "soldAboveList": 3.56,
-      "monthsOfSupply": 4.5,
-      "newListings": 40,
-      "inventory": 43,
-      "medianPpsf": 523.23
+      "soldAboveList": 3.57,
+      "monthsOfSupply": 4.2,
+      "newListings": 38,
+      "inventory": 38,
+      "medianPpsf": 523.44
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 26,
+      "medianSalePrice": 1059965,
+      "medianDom": 84,
+      "saleToList": 97.61,
+      "soldAboveList": 0,
+      "monthsOfSupply": 4.9,
+      "newListings": 34,
+      "inventory": 42,
+      "medianPpsf": 485.71
      }
     ]
    }
@@ -4730,19 +4730,6 @@
    "frequency": "Rolling 3 Months",
    "series": {
     "sfr": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 67,
-      "medianSalePrice": 1458500,
-      "medianDom": 6,
-      "saleToList": 100.47,
-      "soldAboveList": 31.34,
-      "monthsOfSupply": 0.8,
-      "newListings": 77,
-      "inventory": 18,
-      "medianPpsf": 558.82
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -5193,9 +5180,9 @@
       "medianDom": 7,
       "saleToList": 99.7,
       "soldAboveList": 31.43,
-      "monthsOfSupply": 2.8,
+      "monthsOfSupply": 2.9,
       "newListings": 130,
-      "inventory": 65,
+      "inventory": 66,
       "medianPpsf": 592.08
      },
      {
@@ -5208,7 +5195,7 @@
       "soldAboveList": 23.19,
       "monthsOfSupply": 2.7,
       "newListings": 106,
-      "inventory": 60,
+      "inventory": 61,
       "medianPpsf": 576.84
      },
      {
@@ -5219,9 +5206,9 @@
       "medianDom": 16,
       "saleToList": 97.99,
       "soldAboveList": 14.71,
-      "monthsOfSupply": 2.5,
+      "monthsOfSupply": 2.6,
       "newListings": 80,
-      "inventory": 56,
+      "inventory": 57,
       "medianPpsf": 572.59
      },
      {
@@ -5232,39 +5219,39 @@
       "medianDom": 14,
       "saleToList": 97.87,
       "soldAboveList": 13.11,
-      "monthsOfSupply": 2.9,
-      "newListings": 78,
-      "inventory": 58,
+      "monthsOfSupply": 3.1,
+      "newListings": 79,
+      "inventory": 62,
       "medianPpsf": 578.01
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 54,
-      "medianSalePrice": 1619076,
-      "medianDom": 14,
-      "saleToList": 98.28,
-      "soldAboveList": 15.09,
+      "medianSalePrice": 1610000,
+      "medianDom": 13,
+      "saleToList": 98.45,
+      "soldAboveList": 16.67,
       "monthsOfSupply": 3.1,
-      "newListings": 75,
+      "newListings": 74,
       "inventory": 55,
-      "medianPpsf": 589.96
+      "medianPpsf": 588.27
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 47,
+      "medianSalePrice": 1624033,
+      "medianDom": 19,
+      "saleToList": 97.54,
+      "soldAboveList": 15.21,
+      "monthsOfSupply": 2.3,
+      "newListings": 55,
+      "inventory": 36,
+      "medianPpsf": 577.14
      }
     ],
     "condo": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 53,
-      "medianSalePrice": 528814,
-      "medianDom": 6,
-      "saleToList": 100.84,
-      "soldAboveList": 41.51,
-      "monthsOfSupply": 0.6,
-      "newListings": 58,
-      "inventory": 11,
-      "medianPpsf": 459.53
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -5749,44 +5736,44 @@
      {
       "begin": "2026-07-01",
       "end": "2026-09-30",
-      "homesSold": 36,
+      "homesSold": 37,
       "medianSalePrice": 425000,
       "medianDom": 58,
-      "saleToList": 97.09,
-      "soldAboveList": 5.56,
-      "monthsOfSupply": 4.3,
+      "saleToList": 96.65,
+      "soldAboveList": 5.41,
+      "monthsOfSupply": 4.2,
       "newListings": 43,
       "inventory": 51,
-      "medianPpsf": 393.41
+      "medianPpsf": 392.16
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 33,
-      "medianSalePrice": 439381,
-      "medianDom": 73,
-      "saleToList": 95.98,
-      "soldAboveList": 3.12,
-      "monthsOfSupply": 4.3,
+      "homesSold": 34,
+      "medianSalePrice": 434500,
+      "medianDom": 71,
+      "saleToList": 95.34,
+      "soldAboveList": 2.94,
+      "monthsOfSupply": 4.1,
       "newListings": 41,
-      "inventory": 46,
-      "medianPpsf": 376.46
+      "inventory": 45,
+      "medianPpsf": 376.5
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 33,
+      "medianSalePrice": 438860,
+      "medianDom": 63,
+      "saleToList": 95.44,
+      "soldAboveList": 3.12,
+      "monthsOfSupply": 3.6,
+      "newListings": 40,
+      "inventory": 39,
+      "medianPpsf": 382.47
      }
     ],
     "townhouse": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 32,
-      "medianSalePrice": 875000,
-      "medianDom": 9,
-      "saleToList": 99.55,
-      "soldAboveList": 31.25,
-      "monthsOfSupply": 1,
-      "newListings": 36,
-      "inventory": 10,
-      "medianPpsf": 538.51
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -6121,7 +6108,7 @@
       "saleToList": 98.28,
       "soldAboveList": 7.41,
       "monthsOfSupply": 3,
-      "newListings": 40,
+      "newListings": 41,
       "inventory": 26,
       "medianPpsf": 551.95
      },
@@ -6134,7 +6121,7 @@
       "saleToList": 98.13,
       "soldAboveList": 8.33,
       "monthsOfSupply": 2.8,
-      "newListings": 39,
+      "newListings": 40,
       "inventory": 22,
       "medianPpsf": 552.06
      },
@@ -6147,7 +6134,7 @@
       "saleToList": 98.22,
       "soldAboveList": 4.55,
       "monthsOfSupply": 2.3,
-      "newListings": 30,
+      "newListings": 31,
       "inventory": 17,
       "medianPpsf": 545.12
      },
@@ -6277,22 +6264,35 @@
       "saleToList": 98.06,
       "soldAboveList": 13.79,
       "monthsOfSupply": 3.9,
-      "newListings": 41,
+      "newListings": 40,
       "inventory": 37,
       "medianPpsf": 484.78
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 21,
-      "medianSalePrice": 752454,
+      "homesSold": 20,
+      "medianSalePrice": 752500,
       "medianDom": 40,
       "saleToList": 98.6,
-      "soldAboveList": 9.95,
-      "monthsOfSupply": 4.1,
-      "newListings": 24,
-      "inventory": 28,
-      "medianPpsf": 487.37
+      "soldAboveList": 10,
+      "monthsOfSupply": 4.4,
+      "newListings": 25,
+      "inventory": 29,
+      "medianPpsf": 487.56
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 20,
+      "medianSalePrice": 762975,
+      "medianDom": 33,
+      "saleToList": 98.3,
+      "soldAboveList": 5.24,
+      "monthsOfSupply": 3.6,
+      "newListings": 19,
+      "inventory": 24,
+      "medianPpsf": 475.46
      }
     ]
    }
@@ -6303,19 +6303,6 @@
    "frequency": "Rolling 3 Months",
    "series": {
     "sfr": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 181,
-      "medianSalePrice": 1660000,
-      "medianDom": 5,
-      "saleToList": 101.21,
-      "soldAboveList": 43.65,
-      "monthsOfSupply": 1.3,
-      "newListings": 231,
-      "inventory": 78,
-      "medianPpsf": 586.49
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -6521,7 +6508,7 @@
       "soldAboveList": 29.49,
       "monthsOfSupply": 0.5,
       "newListings": 103,
-      "inventory": 25,
+      "inventory": 24,
       "medianPpsf": 630.69
      },
      {
@@ -6533,7 +6520,7 @@
       "saleToList": 99.45,
       "soldAboveList": 28.35,
       "monthsOfSupply": 0.3,
-      "newListings": 51,
+      "newListings": 52,
       "inventory": 14,
       "medianPpsf": 641.7
      },
@@ -6542,11 +6529,11 @@
       "end": "2025-01-31",
       "homesSold": 73,
       "medianSalePrice": 1800000,
-      "medianDom": 22,
+      "medianDom": 17,
       "saleToList": 100.11,
       "soldAboveList": 27.4,
       "monthsOfSupply": 0.9,
-      "newListings": 52,
+      "newListings": 53,
       "inventory": 22,
       "medianPpsf": 644.76
      },
@@ -6559,7 +6546,7 @@
       "saleToList": 100.89,
       "soldAboveList": 38.98,
       "monthsOfSupply": 2,
-      "newListings": 90,
+      "newListings": 91,
       "inventory": 39,
       "medianPpsf": 655.29
      },
@@ -6568,7 +6555,7 @@
       "end": "2025-03-31",
       "homesSold": 82,
       "medianSalePrice": 1800000,
-      "medianDom": 5,
+      "medianDom": 4,
       "saleToList": 102.31,
       "soldAboveList": 50,
       "monthsOfSupply": 1.7,
@@ -6767,8 +6754,8 @@
       "saleToList": 98.81,
       "soldAboveList": 23.78,
       "monthsOfSupply": 3.1,
-      "newListings": 324,
-      "inventory": 189,
+      "newListings": 323,
+      "inventory": 188,
       "medianPpsf": 598.81
      },
      {
@@ -6781,7 +6768,7 @@
       "soldAboveList": 15.2,
       "monthsOfSupply": 3.9,
       "newListings": 303,
-      "inventory": 218,
+      "inventory": 219,
       "medianPpsf": 590.41
      },
      {
@@ -6794,7 +6781,7 @@
       "soldAboveList": 12.05,
       "monthsOfSupply": 3.8,
       "newListings": 256,
-      "inventory": 203,
+      "inventory": 205,
       "medianPpsf": 571.78
      },
      {
@@ -6806,38 +6793,38 @@
       "saleToList": 96.59,
       "soldAboveList": 8.86,
       "monthsOfSupply": 3.7,
-      "newListings": 236,
-      "inventory": 191,
+      "newListings": 237,
+      "inventory": 192,
       "medianPpsf": 560.54
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 155,
-      "medianSalePrice": 1481655,
+      "homesSold": 153,
+      "medianSalePrice": 1472500,
       "medianDom": 32,
-      "saleToList": 96.72,
-      "soldAboveList": 9.27,
-      "monthsOfSupply": 2.9,
-      "newListings": 174,
-      "inventory": 147,
-      "medianPpsf": 551.61
+      "saleToList": 96.73,
+      "soldAboveList": 9.15,
+      "monthsOfSupply": 2.8,
+      "newListings": 173,
+      "inventory": 140,
+      "medianPpsf": 552.19
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 143,
+      "medianSalePrice": 1516597,
+      "medianDom": 36,
+      "saleToList": 96.25,
+      "soldAboveList": 7.14,
+      "monthsOfSupply": 2.1,
+      "newListings": 127,
+      "inventory": 99,
+      "medianPpsf": 555.89
      }
     ],
     "condo": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 11,
-      "medianSalePrice": 550000,
-      "medianDom": 5,
-      "saleToList": 102.12,
-      "soldAboveList": 63.64,
-      "monthsOfSupply": 0.6,
-      "newListings": 15,
-      "inventory": 2,
-      "medianPpsf": 525.31
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -7218,41 +7205,41 @@
      {
       "begin": "2025-11-01",
       "end": "2026-01-31",
-      "homesSold": 6,
-      "medianSalePrice": 525500,
-      "medianDom": 25,
-      "saleToList": 99.32,
+      "homesSold": 5,
+      "medianSalePrice": 535000,
+      "medianDom": 46,
+      "saleToList": 99.18,
       "soldAboveList": 0,
-      "monthsOfSupply": 5.1,
-      "newListings": 10,
+      "monthsOfSupply": 6.1,
+      "newListings": 9,
       "inventory": 10,
-      "medianPpsf": 504.01
+      "medianPpsf": 491.73
      },
      {
       "begin": "2025-12-01",
       "end": "2026-02-28",
-      "homesSold": 8,
-      "medianSalePrice": 540000,
-      "medianDom": 28,
-      "saleToList": 99.19,
+      "homesSold": 7,
+      "medianSalePrice": 545000,
+      "medianDom": 38,
+      "saleToList": 99.08,
       "soldAboveList": 0,
-      "monthsOfSupply": 5.6,
-      "newListings": 15,
+      "monthsOfSupply": 6.4,
+      "newListings": 14,
       "inventory": 15,
-      "medianPpsf": 502.62
+      "medianPpsf": 500.92
      },
      {
       "begin": "2026-01-01",
       "end": "2026-03-31",
-      "homesSold": 8,
-      "medianSalePrice": 532500,
-      "medianDom": 10,
-      "saleToList": 99.86,
-      "soldAboveList": 12.5,
-      "monthsOfSupply": 6,
-      "newListings": 20,
+      "homesSold": 7,
+      "medianSalePrice": 545000,
+      "medianDom": 15,
+      "saleToList": 99.84,
+      "soldAboveList": 14.29,
+      "monthsOfSupply": 6.9,
+      "newListings": 19,
       "inventory": 16,
-      "medianPpsf": 502.62
+      "medianPpsf": 500.92
      },
      {
       "begin": "2026-02-01",
@@ -7301,9 +7288,9 @@
       "medianDom": 29,
       "saleToList": 98.71,
       "soldAboveList": 10,
-      "monthsOfSupply": 5.2,
-      "newListings": 24,
-      "inventory": 17,
+      "monthsOfSupply": 5.5,
+      "newListings": 25,
+      "inventory": 18,
       "medianPpsf": 460.36
      },
      {
@@ -7314,9 +7301,9 @@
       "medianDom": 29,
       "saleToList": 97.88,
       "soldAboveList": 8.33,
-      "monthsOfSupply": 3.6,
-      "newListings": 19,
-      "inventory": 14,
+      "monthsOfSupply": 3.8,
+      "newListings": 20,
+      "inventory": 15,
       "medianPpsf": 466.43
      },
      {
@@ -7327,39 +7314,39 @@
       "medianDom": 47,
       "saleToList": 97.06,
       "soldAboveList": 0,
-      "monthsOfSupply": 2.5,
-      "newListings": 11,
-      "inventory": 9,
+      "monthsOfSupply": 2.8,
+      "newListings": 12,
+      "inventory": 10,
       "medianPpsf": 473.64
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 11,
-      "medianSalePrice": 514860,
+      "medianSalePrice": 515000,
       "medianDom": 68,
       "saleToList": 96.56,
       "soldAboveList": 0,
-      "monthsOfSupply": 3.7,
+      "monthsOfSupply": 3.9,
       "newListings": 9,
       "inventory": 14,
-      "medianPpsf": 473.29
+      "medianPpsf": 473.35
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 7,
+      "medianSalePrice": 459854,
+      "medianDom": 101,
+      "saleToList": 97.72,
+      "soldAboveList": 0,
+      "monthsOfSupply": 4.4,
+      "newListings": 9,
+      "inventory": 11,
+      "medianPpsf": 473.27
      }
     ],
     "townhouse": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 15,
-      "medianSalePrice": 888026,
-      "medianDom": 9,
-      "saleToList": 101.07,
-      "soldAboveList": 33.33,
-      "monthsOfSupply": 0.2,
-      "newListings": 13,
-      "inventory": 1,
-      "medianPpsf": 515.21
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -7858,14 +7845,27 @@
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 5,
-      "medianSalePrice": 769953,
+      "medianSalePrice": 770000,
       "medianDom": 71,
-      "saleToList": 99.09,
+      "saleToList": 99.1,
       "soldAboveList": 0,
-      "monthsOfSupply": 5.1,
+      "monthsOfSupply": 5.5,
       "newListings": 11,
       "inventory": 9,
-      "medianPpsf": 473.66
+      "medianPpsf": 473.85
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 5,
+      "medianSalePrice": 629979,
+      "medianDom": 71,
+      "saleToList": 98.86,
+      "soldAboveList": 19.91,
+      "monthsOfSupply": 5,
+      "newListings": 12,
+      "inventory": 9,
+      "medianPpsf": 502.3
      }
     ]
    }
@@ -7876,19 +7876,6 @@
    "frequency": "Rolling 3 Months",
    "series": {
     "sfr": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 25,
-      "medianSalePrice": 1200000,
-      "medianDom": 7,
-      "saleToList": 100.97,
-      "soldAboveList": 36,
-      "monthsOfSupply": 1.2,
-      "newListings": 32,
-      "inventory": 10,
-      "medianPpsf": 478.05
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -8339,9 +8326,9 @@
       "medianDom": 11,
       "saleToList": 98.55,
       "soldAboveList": 13.04,
-      "monthsOfSupply": 3.4,
+      "monthsOfSupply": 3.7,
       "newListings": 38,
-      "inventory": 26,
+      "inventory": 28,
       "medianPpsf": 534.76
      },
      {
@@ -8352,9 +8339,9 @@
       "medianDom": 11,
       "saleToList": 98.73,
       "soldAboveList": 12,
-      "monthsOfSupply": 2.9,
+      "monthsOfSupply": 3.2,
       "newListings": 39,
-      "inventory": 24,
+      "inventory": 26,
       "medianPpsf": 534.76
      },
      {
@@ -8365,52 +8352,52 @@
       "medianDom": 12,
       "saleToList": 98.8,
       "soldAboveList": 9.52,
-      "monthsOfSupply": 3.9,
+      "monthsOfSupply": 4.2,
       "newListings": 34,
-      "inventory": 27,
+      "inventory": 29,
       "medianPpsf": 515.04
      },
      {
       "begin": "2026-07-01",
       "end": "2026-09-30",
-      "homesSold": 18,
-      "medianSalePrice": 1450000,
-      "medianDom": 14,
-      "saleToList": 99.14,
-      "soldAboveList": 16.67,
-      "monthsOfSupply": 4.3,
-      "newListings": 36,
-      "inventory": 25,
-      "medianPpsf": 542.65
+      "homesSold": 19,
+      "medianSalePrice": 1405000,
+      "medianDom": 9,
+      "saleToList": 99.19,
+      "soldAboveList": 15.79,
+      "monthsOfSupply": 4.4,
+      "newListings": 37,
+      "inventory": 27,
+      "medianPpsf": 549.45
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 20,
-      "medianSalePrice": 1274273,
+      "homesSold": 21,
+      "medianSalePrice": 1250000,
       "medianDom": 18,
-      "saleToList": 98.8,
-      "soldAboveList": 14.99,
-      "monthsOfSupply": 3.9,
-      "newListings": 33,
-      "inventory": 26,
-      "medianPpsf": 518.84
+      "saleToList": 98.86,
+      "soldAboveList": 14.29,
+      "monthsOfSupply": 3.7,
+      "newListings": 34,
+      "inventory": 25,
+      "medianPpsf": 523.08
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 23,
+      "medianSalePrice": 1216775,
+      "medianDom": 19,
+      "saleToList": 98.37,
+      "soldAboveList": 13.63,
+      "monthsOfSupply": 3.3,
+      "newListings": 28,
+      "inventory": 25,
+      "medianPpsf": 498.25
      }
     ],
     "condo": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 7,
-      "medianSalePrice": 410000,
-      "medianDom": 4,
-      "saleToList": 100.52,
-      "soldAboveList": 14.29,
-      "monthsOfSupply": 1.3,
-      "newListings": 6,
-      "inventory": 3,
-      "medianPpsf": 497.38
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -8909,30 +8896,30 @@
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 2,
-      "medianSalePrice": 316914,
+      "medianSalePrice": 317000,
       "medianDom": 56,
-      "saleToList": 99.06,
+      "saleToList": 99.07,
       "soldAboveList": 0,
-      "monthsOfSupply": 6.3,
+      "monthsOfSupply": 4.6,
       "newListings": 8,
-      "inventory": 4,
-      "medianPpsf": 412.32
+      "inventory": 3,
+      "medianPpsf": 412.37
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 4,
+      "medianSalePrice": 336893,
+      "medianDom": 25,
+      "saleToList": 99.53,
+      "soldAboveList": 0,
+      "monthsOfSupply": 0.8,
+      "newListings": 7,
+      "inventory": 1,
+      "medianPpsf": 417.29
      }
     ],
     "townhouse": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 5,
-      "medianSalePrice": 800000,
-      "medianDom": 5,
-      "saleToList": 99.06,
-      "soldAboveList": 20,
-      "monthsOfSupply": null,
-      "newListings": 4,
-      "inventory": null,
-      "medianPpsf": 517.46
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -9431,14 +9418,27 @@
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 4,
-      "medianSalePrice": 1548789,
+      "medianSalePrice": 1548884,
       "medianDom": 67,
-      "saleToList": 103.02,
-      "soldAboveList": 24.89,
-      "monthsOfSupply": 13.4,
+      "saleToList": 103.03,
+      "soldAboveList": 25,
+      "monthsOfSupply": 13,
       "newListings": 15,
-      "inventory": 18,
-      "medianPpsf": 686.62
+      "inventory": 17,
+      "medianPpsf": 686.89
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 5,
+      "medianSalePrice": 1499941,
+      "medianDom": 41,
+      "saleToList": 99.88,
+      "soldAboveList": 19.91,
+      "monthsOfSupply": 10,
+      "newListings": 10,
+      "inventory": 17,
+      "medianPpsf": 581.36
      }
     ]
    }
@@ -9449,19 +9449,6 @@
    "frequency": "Rolling 3 Months",
    "series": {
     "sfr": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 149,
-      "medianSalePrice": 1299950,
-      "medianDom": 6,
-      "saleToList": 101.7,
-      "soldAboveList": 42.28,
-      "monthsOfSupply": 0.6,
-      "newListings": 130,
-      "inventory": 30,
-      "medianPpsf": 504.08
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -9886,9 +9873,9 @@
       "medianDom": 8,
       "saleToList": 100.17,
       "soldAboveList": 28.38,
-      "monthsOfSupply": 3.5,
+      "monthsOfSupply": 3.6,
       "newListings": 148,
-      "inventory": 88,
+      "inventory": 89,
       "medianPpsf": 550.32
      },
      {
@@ -9901,7 +9888,7 @@
       "soldAboveList": 32.18,
       "monthsOfSupply": 3.7,
       "newListings": 168,
-      "inventory": 105,
+      "inventory": 106,
       "medianPpsf": 546.24
      },
      {
@@ -9912,9 +9899,9 @@
       "medianDom": 12,
       "saleToList": 100.1,
       "soldAboveList": 29.35,
-      "monthsOfSupply": 3.6,
+      "monthsOfSupply": 3.7,
       "newListings": 179,
-      "inventory": 110,
+      "inventory": 111,
       "medianPpsf": 533.09
      },
      {
@@ -9927,7 +9914,7 @@
       "soldAboveList": 21.82,
       "monthsOfSupply": 3.5,
       "newListings": 174,
-      "inventory": 124,
+      "inventory": 125,
       "medianPpsf": 504.21
      },
      {
@@ -9940,7 +9927,7 @@
       "soldAboveList": 18.45,
       "monthsOfSupply": 3.8,
       "newListings": 155,
-      "inventory": 127,
+      "inventory": 128,
       "medianPpsf": 487.89
      },
      {
@@ -9951,39 +9938,39 @@
       "medianDom": 28,
       "saleToList": 98.62,
       "soldAboveList": 13.54,
-      "monthsOfSupply": 4,
-      "newListings": 137,
-      "inventory": 126,
+      "monthsOfSupply": 4.1,
+      "newListings": 136,
+      "inventory": 127,
       "medianPpsf": 480.71
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 81,
-      "medianSalePrice": 1129356,
+      "homesSold": 79,
+      "medianSalePrice": 1130000,
       "medianDom": 33,
-      "saleToList": 98.84,
-      "soldAboveList": 20.24,
+      "saleToList": 98.85,
+      "soldAboveList": 20.25,
       "monthsOfSupply": 4.5,
-      "newListings": 118,
-      "inventory": 119,
-      "medianPpsf": 462.76
+      "newListings": 116,
+      "inventory": 117,
+      "medianPpsf": 462.96
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 65,
+      "medianSalePrice": 1049375,
+      "medianDom": 34,
+      "saleToList": 98.26,
+      "soldAboveList": 17.46,
+      "monthsOfSupply": 4.4,
+      "newListings": 94,
+      "inventory": 93,
+      "medianPpsf": 461.91
      }
     ],
     "condo": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 30,
-      "medianSalePrice": 472500,
-      "medianDom": 7,
-      "saleToList": 101.45,
-      "soldAboveList": 46.67,
-      "monthsOfSupply": 0.4,
-      "newListings": 20,
-      "inventory": 4,
-      "medianPpsf": 473.01
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -10252,9 +10239,9 @@
       "medianDom": 26,
       "saleToList": 100.08,
       "soldAboveList": 14.29,
-      "monthsOfSupply": 4.4,
-      "newListings": 35,
-      "inventory": 31,
+      "monthsOfSupply": 4.2,
+      "newListings": 34,
+      "inventory": 30,
       "medianPpsf": 465.5
      },
      {
@@ -10266,7 +10253,7 @@
       "saleToList": 99.92,
       "soldAboveList": 15.79,
       "monthsOfSupply": 5.2,
-      "newListings": 39,
+      "newListings": 38,
       "inventory": 32,
       "medianPpsf": 469.99
      },
@@ -10279,7 +10266,7 @@
       "saleToList": 100.4,
       "soldAboveList": 36.84,
       "monthsOfSupply": 4.8,
-      "newListings": 35,
+      "newListings": 34,
       "inventory": 30,
       "medianPpsf": 500
      },
@@ -10460,9 +10447,9 @@
       "medianDom": 35,
       "saleToList": 99.91,
       "soldAboveList": 0,
-      "monthsOfSupply": 5.9,
-      "newListings": 30,
-      "inventory": 31,
+      "monthsOfSupply": 6.1,
+      "newListings": 31,
+      "inventory": 32,
       "medianPpsf": 444.58
      },
      {
@@ -10481,31 +10468,31 @@
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 19,
-      "medianSalePrice": 452852,
+      "homesSold": 18,
+      "medianSalePrice": 452975,
       "medianDom": 70,
       "saleToList": 97.99,
-      "soldAboveList": 5.54,
+      "soldAboveList": 5.56,
       "monthsOfSupply": 3.7,
-      "newListings": 25,
+      "newListings": 26,
       "inventory": 22,
-      "medianPpsf": 411.8
+      "medianPpsf": 411.85
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 20,
+      "medianSalePrice": 429863,
+      "medianDom": 71,
+      "saleToList": 96.69,
+      "soldAboveList": 5.25,
+      "monthsOfSupply": 2.9,
+      "newListings": 20,
+      "inventory": 19,
+      "medianPpsf": 408.33
      }
     ],
     "townhouse": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 28,
-      "medianSalePrice": 763490,
-      "medianDom": 5,
-      "saleToList": 99.4,
-      "soldAboveList": 25,
-      "monthsOfSupply": 1.2,
-      "newListings": 34,
-      "inventory": 11,
-      "medianPpsf": 452.82
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -10774,9 +10761,9 @@
       "medianDom": 17,
       "saleToList": 99.27,
       "soldAboveList": 15.15,
-      "monthsOfSupply": 2.1,
-      "newListings": 41,
-      "inventory": 23,
+      "monthsOfSupply": 2.2,
+      "newListings": 42,
+      "inventory": 24,
       "medianPpsf": 506.34
      },
      {
@@ -10788,7 +10775,7 @@
       "saleToList": 99.46,
       "soldAboveList": 26.67,
       "monthsOfSupply": 3.2,
-      "newListings": 46,
+      "newListings": 47,
       "inventory": 31,
       "medianPpsf": 510.78
      },
@@ -10801,7 +10788,7 @@
       "saleToList": 99.36,
       "soldAboveList": 15.38,
       "monthsOfSupply": 4.8,
-      "newListings": 50,
+      "newListings": 51,
       "inventory": 41,
       "medianPpsf": 503.34
      },
@@ -10982,9 +10969,9 @@
       "medianDom": 47,
       "saleToList": 98.79,
       "soldAboveList": 5,
-      "monthsOfSupply": 5.5,
-      "newListings": 35,
-      "inventory": 36,
+      "monthsOfSupply": 5.4,
+      "newListings": 34,
+      "inventory": 35,
       "medianPpsf": 488.2
      },
      {
@@ -10995,23 +10982,36 @@
       "medianDom": 71,
       "saleToList": 98.99,
       "soldAboveList": 10.53,
-      "monthsOfSupply": 6,
-      "newListings": 31,
-      "inventory": 37,
+      "monthsOfSupply": 6.3,
+      "newListings": 32,
+      "inventory": 39,
       "medianPpsf": 467.85
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 20,
-      "medianSalePrice": 814950,
+      "homesSold": 19,
+      "medianSalePrice": 815000,
       "medianDom": 71,
       "saleToList": 98.3,
-      "soldAboveList": 5.24,
-      "monthsOfSupply": 5.8,
+      "soldAboveList": 5.26,
+      "monthsOfSupply": 5.6,
       "newListings": 32,
-      "inventory": 37,
-      "medianPpsf": 449.18
+      "inventory": 35,
+      "medianPpsf": 449.36
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 16,
+      "medianSalePrice": 799964,
+      "medianDom": 83,
+      "saleToList": 97.98,
+      "soldAboveList": 6.64,
+      "monthsOfSupply": 6.9,
+      "newListings": 31,
+      "inventory": 35,
+      "medianPpsf": 449.16
      }
     ]
    }
@@ -11022,19 +11022,6 @@
    "frequency": "Rolling 3 Months",
    "series": {
     "sfr": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 55,
-      "medianSalePrice": 1099900,
-      "medianDom": 7,
-      "saleToList": 102.08,
-      "soldAboveList": 41.82,
-      "monthsOfSupply": 1.1,
-      "newListings": 71,
-      "inventory": 20,
-      "medianPpsf": 464.91
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -11238,9 +11225,9 @@
       "medianDom": 8,
       "saleToList": 100.82,
       "soldAboveList": 43.4,
-      "monthsOfSupply": 0.5,
-      "newListings": 44,
-      "inventory": 9,
+      "monthsOfSupply": 0.6,
+      "newListings": 45,
+      "inventory": 10,
       "medianPpsf": 535.35
      },
      {
@@ -11251,9 +11238,9 @@
       "medianDom": 8,
       "saleToList": 100.81,
       "soldAboveList": 41.67,
-      "monthsOfSupply": 0.2,
-      "newListings": 31,
-      "inventory": 3,
+      "monthsOfSupply": 0.3,
+      "newListings": 32,
+      "inventory": 4,
       "medianPpsf": 529.51
      },
      {
@@ -11264,9 +11251,9 @@
       "medianDom": 10,
       "saleToList": 100.69,
       "soldAboveList": 30.77,
-      "monthsOfSupply": 0.5,
-      "newListings": 19,
-      "inventory": 6,
+      "monthsOfSupply": 0.6,
+      "newListings": 20,
+      "inventory": 7,
       "medianPpsf": 517.46
      },
      {
@@ -11277,9 +11264,9 @@
       "medianDom": 8,
       "saleToList": 101.11,
       "soldAboveList": 25,
-      "monthsOfSupply": 1,
+      "monthsOfSupply": 1.1,
       "newListings": 27,
-      "inventory": 9,
+      "inventory": 10,
       "medianPpsf": 512.56
      },
      {
@@ -11290,9 +11277,9 @@
       "medianDom": 5,
       "saleToList": 103.44,
       "soldAboveList": 40.91,
-      "monthsOfSupply": 2,
+      "monthsOfSupply": 2.2,
       "newListings": 42,
-      "inventory": 15,
+      "inventory": 16,
       "medianPpsf": 523.21
      },
      {
@@ -11303,9 +11290,9 @@
       "medianDom": 5,
       "saleToList": 105.05,
       "soldAboveList": 58.62,
-      "monthsOfSupply": 2.3,
+      "monthsOfSupply": 2.4,
       "newListings": 62,
-      "inventory": 22,
+      "inventory": 23,
       "medianPpsf": 552.26
      },
      {
@@ -11486,77 +11473,77 @@
       "saleToList": 100.35,
       "soldAboveList": 28.33,
       "monthsOfSupply": 3,
-      "newListings": 96,
-      "inventory": 60,
+      "newListings": 95,
+      "inventory": 59,
       "medianPpsf": 505.41
      },
      {
       "begin": "2026-05-01",
       "end": "2026-07-31",
-      "homesSold": 65,
-      "medianSalePrice": 1168000,
+      "homesSold": 64,
+      "medianSalePrice": 1174000,
       "medianDom": 8,
-      "saleToList": 100.09,
-      "soldAboveList": 26.15,
+      "saleToList": 100.11,
+      "soldAboveList": 26.56,
       "monthsOfSupply": 3.1,
-      "newListings": 94,
+      "newListings": 93,
       "inventory": 65,
-      "medianPpsf": 504.27
+      "medianPpsf": 502.86
      },
      {
       "begin": "2026-06-01",
       "end": "2026-08-31",
-      "homesSold": 60,
-      "medianSalePrice": 1152500,
+      "homesSold": 59,
+      "medianSalePrice": 1155000,
       "medianDom": 10,
-      "saleToList": 99.9,
-      "soldAboveList": 30,
+      "saleToList": 99.92,
+      "soldAboveList": 30.51,
       "monthsOfSupply": 3.2,
-      "newListings": 85,
+      "newListings": 84,
       "inventory": 62,
-      "medianPpsf": 482.36
+      "medianPpsf": 481.38
      },
      {
       "begin": "2026-07-01",
       "end": "2026-09-30",
-      "homesSold": 52,
-      "medianSalePrice": 1027500,
-      "medianDom": 18,
+      "homesSold": 51,
+      "medianSalePrice": 1030000,
+      "medianDom": 16,
       "saleToList": 98.57,
-      "soldAboveList": 21.15,
-      "monthsOfSupply": 3.1,
+      "soldAboveList": 21.57,
+      "monthsOfSupply": 3.2,
       "newListings": 70,
       "inventory": 53,
-      "medianPpsf": 480.69
+      "medianPpsf": 480
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 43,
-      "medianSalePrice": 1089379,
+      "homesSold": 42,
+      "medianSalePrice": 1090000,
       "medianDom": 20,
-      "saleToList": 98.2,
-      "soldAboveList": 19.04,
-      "monthsOfSupply": 3.6,
-      "newListings": 66,
+      "saleToList": 98.21,
+      "soldAboveList": 19.05,
+      "monthsOfSupply": 3.7,
+      "newListings": 64,
       "inventory": 50,
-      "medianPpsf": 462.09
+      "medianPpsf": 462.28
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 43,
+      "medianSalePrice": 1140820,
+      "medianDom": 36,
+      "saleToList": 97.61,
+      "soldAboveList": 11.9,
+      "monthsOfSupply": 2.6,
+      "newListings": 47,
+      "inventory": 38,
+      "medianPpsf": 478.42
      }
     ],
     "condo": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 12,
-      "medianSalePrice": 460000,
-      "medianDom": 8,
-      "saleToList": 100.5,
-      "soldAboveList": 41.67,
-      "monthsOfSupply": 0.8,
-      "newListings": 12,
-      "inventory": 3,
-      "medianPpsf": 433.85
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -12055,30 +12042,30 @@
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 8,
-      "medianSalePrice": 572340,
+      "medianSalePrice": 572495,
       "medianDom": 38,
       "saleToList": 99.01,
       "soldAboveList": 0,
-      "monthsOfSupply": 10.6,
+      "monthsOfSupply": 10.7,
       "newListings": 19,
       "inventory": 28,
-      "medianPpsf": 468.22
+      "medianPpsf": 468.28
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 4,
+      "medianSalePrice": 597305,
+      "medianDom": 30,
+      "saleToList": 96.54,
+      "soldAboveList": 0,
+      "monthsOfSupply": 20.1,
+      "newListings": 8,
+      "inventory": 27,
+      "medianPpsf": 448.5
      }
     ],
     "townhouse": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 30,
-      "medianSalePrice": 832450,
-      "medianDom": 22,
-      "saleToList": 99.87,
-      "soldAboveList": 13.33,
-      "monthsOfSupply": 0.4,
-      "newListings": 15,
-      "inventory": 4,
-      "medianPpsf": 446.33
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -12576,15 +12563,28 @@
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 5,
-      "medianSalePrice": 778952,
-      "medianDom": 8,
-      "saleToList": 98.46,
+      "homesSold": 6,
+      "medianSalePrice": 719500,
+      "medianDom": 25,
+      "saleToList": 98.62,
       "soldAboveList": 0,
-      "monthsOfSupply": 13.9,
+      "monthsOfSupply": 11.2,
       "newListings": 20,
-      "inventory": 24,
-      "medianPpsf": 454.83
+      "inventory": 22,
+      "medianPpsf": 454.15
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 5,
+      "medianSalePrice": 697477,
+      "medianDom": 41,
+      "saleToList": 98.6,
+      "soldAboveList": 0,
+      "monthsOfSupply": 14.4,
+      "newListings": 25,
+      "inventory": 25,
+      "medianPpsf": 454.81
      }
     ]
    }
@@ -12595,19 +12595,6 @@
    "frequency": "Rolling 3 Months",
    "series": {
     "sfr": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 29,
-      "medianSalePrice": 1450000,
-      "medianDom": 5,
-      "saleToList": 101.99,
-      "soldAboveList": 44.83,
-      "monthsOfSupply": 1.4,
-      "newListings": 35,
-      "inventory": 13,
-      "medianPpsf": 563.52
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -13045,9 +13032,9 @@
       "medianDom": 14,
       "saleToList": 100.85,
       "soldAboveList": 37.78,
-      "monthsOfSupply": 3.1,
-      "newListings": 59,
-      "inventory": 45,
+      "monthsOfSupply": 3,
+      "newListings": 58,
+      "inventory": 44,
       "medianPpsf": 605.5
      },
      {
@@ -13059,8 +13046,8 @@
       "saleToList": 100.06,
       "soldAboveList": 35.14,
       "monthsOfSupply": 3,
-      "newListings": 54,
-      "inventory": 37,
+      "newListings": 53,
+      "inventory": 36,
       "medianPpsf": 583.76
      },
      {
@@ -13071,9 +13058,9 @@
       "medianDom": 26,
       "saleToList": 98.82,
       "soldAboveList": 25,
-      "monthsOfSupply": 2.4,
-      "newListings": 49,
-      "inventory": 37,
+      "monthsOfSupply": 2.3,
+      "newListings": 48,
+      "inventory": 36,
       "medianPpsf": 555.56
      },
      {
@@ -13086,7 +13073,7 @@
       "soldAboveList": 12.5,
       "monthsOfSupply": 2.8,
       "newListings": 38,
-      "inventory": 37,
+      "inventory": 36,
       "medianPpsf": 560.95
      },
      {
@@ -13099,37 +13086,37 @@
       "soldAboveList": 12.5,
       "monthsOfSupply": 2.8,
       "newListings": 36,
-      "inventory": 37,
+      "inventory": 36,
       "medianPpsf": 556.85
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 27,
-      "medianSalePrice": 1549114,
-      "medianDom": 35,
-      "saleToList": 98.68,
-      "soldAboveList": 23.07,
-      "monthsOfSupply": 3.1,
-      "newListings": 27,
-      "inventory": 27,
-      "medianPpsf": 553.76
+      "medianSalePrice": 1600000,
+      "medianDom": 36,
+      "saleToList": 98.73,
+      "soldAboveList": 22.22,
+      "monthsOfSupply": 3.2,
+      "newListings": 30,
+      "inventory": 28,
+      "medianPpsf": 555.36
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 29,
+      "medianSalePrice": 1509099,
+      "medianDom": 76,
+      "saleToList": 97.98,
+      "soldAboveList": 21.42,
+      "monthsOfSupply": 2.5,
+      "newListings": 25,
+      "inventory": 24,
+      "medianPpsf": 542.62
      }
     ],
     "condo": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 8,
-      "medianSalePrice": 456350,
-      "medianDom": 23,
-      "saleToList": 98.35,
-      "soldAboveList": 12.5,
-      "monthsOfSupply": null,
-      "newListings": 9,
-      "inventory": null,
-      "medianPpsf": 480.24
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -13628,30 +13615,30 @@
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 7,
-      "medianSalePrice": 454876,
+      "medianSalePrice": 455000,
       "medianDom": 95,
       "saleToList": 98.31,
-      "soldAboveList": 14.26,
-      "monthsOfSupply": 2.7,
+      "soldAboveList": 14.29,
+      "monthsOfSupply": 3.1,
       "newListings": 7,
+      "inventory": 7,
+      "medianPpsf": 416.3
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 8,
+      "medianSalePrice": 418867,
+      "medianDom": 94,
+      "saleToList": 98.26,
+      "soldAboveList": 12.47,
+      "monthsOfSupply": 2.3,
+      "newListings": 5,
       "inventory": 6,
-      "medianPpsf": 416.25
+      "medianPpsf": 396.95
      }
     ],
     "townhouse": [
-     {
-      "begin": "2023-04-01",
-      "end": "2023-06-30",
-      "homesSold": 1,
-      "medianSalePrice": 1225000,
-      "medianDom": 5,
-      "saleToList": 100,
-      "soldAboveList": 0,
-      "monthsOfSupply": 3,
-      "newListings": 2,
-      "inventory": 1,
-      "medianPpsf": 612.81
-     },
      {
       "begin": "2023-05-01",
       "end": "2023-07-31",
@@ -14150,14 +14137,27 @@
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 2,
-      "medianSalePrice": 992439,
+      "medianSalePrice": 992500,
       "medianDom": 112,
       "saleToList": 97.56,
       "soldAboveList": 0,
-      "monthsOfSupply": 6.3,
-      "newListings": 4,
-      "inventory": 4,
-      "medianPpsf": 611.9
+      "monthsOfSupply": 3.1,
+      "newListings": 1,
+      "inventory": 2,
+      "medianPpsf": 612.14
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 2,
+      "medianSalePrice": 889971,
+      "medianDom": 112,
+      "saleToList": 93.02,
+      "soldAboveList": 0,
+      "monthsOfSupply": 3.1,
+      "newListings": 1,
+      "inventory": 2,
+      "medianPpsf": 507.73
      }
     ]
    }
@@ -14168,19 +14168,6 @@
    "frequency": "Rolling 3 Months",
    "series": {
     "sfr": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 182,
-      "medianSalePrice": 805000,
-      "medianDom": 6,
-      "saleToList": 101.42,
-      "soldAboveList": 52.75,
-      "monthsOfSupply": 1.4,
-      "newListings": 219,
-      "inventory": 83,
-      "medianPpsf": 407.71
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -14197,41 +14184,41 @@
      {
       "begin": "2023-07-01",
       "end": "2023-09-30",
-      "homesSold": 169,
-      "medianSalePrice": 765000,
+      "homesSold": 170,
+      "medianSalePrice": 767500,
       "medianDom": 8,
       "saleToList": 100.5,
-      "soldAboveList": 40.83,
+      "soldAboveList": 41.18,
       "monthsOfSupply": 1.4,
       "newListings": 186,
       "inventory": 76,
-      "medianPpsf": 397.62
+      "medianPpsf": 398.23
      },
      {
       "begin": "2023-08-01",
       "end": "2023-10-31",
-      "homesSold": 169,
+      "homesSold": 170,
       "medianSalePrice": 730000,
       "medianDom": 10,
       "saleToList": 100.21,
-      "soldAboveList": 37.28,
+      "soldAboveList": 37.65,
       "monthsOfSupply": 1.5,
       "newListings": 167,
       "inventory": 82,
-      "medianPpsf": 390
+      "medianPpsf": 391.22
      },
      {
       "begin": "2023-09-01",
       "end": "2023-11-30",
-      "homesSold": 140,
+      "homesSold": 141,
       "medianSalePrice": 725000,
       "medianDom": 15,
-      "saleToList": 99.6,
-      "soldAboveList": 30.71,
+      "saleToList": 99.61,
+      "soldAboveList": 31.21,
       "monthsOfSupply": 1.4,
       "newListings": 134,
       "inventory": 66,
-      "medianPpsf": 384.27
+      "medianPpsf": 384.28
      },
      {
       "begin": "2023-10-01",
@@ -14320,8 +14307,8 @@
       "saleToList": 102.5,
       "soldAboveList": 51.38,
       "monthsOfSupply": 1.4,
-      "newListings": 252,
-      "inventory": 81,
+      "newListings": 253,
+      "inventory": 82,
       "medianPpsf": 446.15
      },
      {
@@ -14333,48 +14320,48 @@
       "saleToList": 102.06,
       "soldAboveList": 47.15,
       "monthsOfSupply": 1.4,
-      "newListings": 258,
+      "newListings": 259,
       "inventory": 88,
       "medianPpsf": 430.23
      },
      {
       "begin": "2024-06-01",
       "end": "2024-08-31",
-      "homesSold": 197,
-      "medianSalePrice": 786000,
+      "homesSold": 198,
+      "medianSalePrice": 783650,
       "medianDom": 7,
       "saleToList": 100.95,
-      "soldAboveList": 37.56,
+      "soldAboveList": 37.37,
       "monthsOfSupply": 1.2,
-      "newListings": 233,
+      "newListings": 234,
       "inventory": 78,
-      "medianPpsf": 435.27
+      "medianPpsf": 434.54
      },
      {
       "begin": "2024-07-01",
       "end": "2024-09-30",
-      "homesSold": 198,
-      "medianSalePrice": 783000,
+      "homesSold": 199,
+      "medianSalePrice": 780000,
       "medianDom": 11,
       "saleToList": 100.03,
-      "soldAboveList": 31.82,
+      "soldAboveList": 31.66,
       "monthsOfSupply": 1.6,
       "newListings": 238,
       "inventory": 101,
-      "medianPpsf": 417.49
+      "medianPpsf": 417.06
      },
      {
       "begin": "2024-08-01",
       "end": "2024-10-31",
-      "homesSold": 212,
-      "medianSalePrice": 822500,
+      "homesSold": 213,
+      "medianSalePrice": 820000,
       "medianDom": 10,
       "saleToList": 99.83,
-      "soldAboveList": 29.72,
+      "soldAboveList": 29.58,
       "monthsOfSupply": 1.2,
       "newListings": 215,
       "inventory": 86,
-      "medianPpsf": 420.33
+      "medianPpsf": 420.24
      },
      {
       "begin": "2024-09-01",
@@ -14566,75 +14553,75 @@
       "medianDom": 30,
       "saleToList": 97.87,
       "soldAboveList": 11.32,
-      "monthsOfSupply": 2.3,
-      "newListings": 118,
-      "inventory": 78,
+      "monthsOfSupply": 2.2,
+      "newListings": 117,
+      "inventory": 77,
       "medianPpsf": 394.14
      },
      {
       "begin": "2025-12-01",
       "end": "2026-02-28",
-      "homesSold": 108,
-      "medianSalePrice": 745000,
+      "homesSold": 107,
+      "medianSalePrice": 750000,
       "medianDom": 25,
-      "saleToList": 98.48,
-      "soldAboveList": 19.44,
+      "saleToList": 98.51,
+      "soldAboveList": 19.63,
       "monthsOfSupply": 2.3,
-      "newListings": 145,
+      "newListings": 144,
       "inventory": 83,
-      "medianPpsf": 411.37
+      "medianPpsf": 413.19
      },
      {
       "begin": "2026-01-01",
       "end": "2026-03-31",
-      "homesSold": 132,
-      "medianSalePrice": 817500,
+      "homesSold": 131,
+      "medianSalePrice": 825000,
       "medianDom": 7,
-      "saleToList": 99.39,
-      "soldAboveList": 32.58,
+      "saleToList": 99.43,
+      "soldAboveList": 32.82,
       "monthsOfSupply": 2.2,
-      "newListings": 215,
+      "newListings": 214,
       "inventory": 97,
-      "medianPpsf": 431.21
+      "medianPpsf": 431.76
      },
      {
       "begin": "2026-02-01",
       "end": "2026-04-30",
-      "homesSold": 167,
-      "medianSalePrice": 800000,
+      "homesSold": 165,
+      "medianSalePrice": 805000,
       "medianDom": 6,
-      "saleToList": 99.86,
-      "soldAboveList": 31.74,
+      "saleToList": 99.83,
+      "soldAboveList": 31.52,
       "monthsOfSupply": 2,
-      "newListings": 224,
+      "newListings": 223,
       "inventory": 114,
       "medianPpsf": 428.78
      },
      {
       "begin": "2026-03-01",
       "end": "2026-05-31",
-      "homesSold": 173,
-      "medianSalePrice": 801125,
-      "medianDom": 7,
-      "saleToList": 99.83,
-      "soldAboveList": 28.32,
+      "homesSold": 172,
+      "medianSalePrice": 805563,
+      "medianDom": 8,
+      "saleToList": 99.77,
+      "soldAboveList": 27.91,
       "monthsOfSupply": 2.5,
-      "newListings": 258,
+      "newListings": 257,
       "inventory": 141,
-      "medianPpsf": 432.69
+      "medianPpsf": 432.12
      },
      {
       "begin": "2026-04-01",
       "end": "2026-06-30",
-      "homesSold": 162,
+      "homesSold": 161,
       "medianSalePrice": 750000,
       "medianDom": 10,
-      "saleToList": 99.38,
-      "soldAboveList": 22.22,
+      "saleToList": 99.31,
+      "soldAboveList": 21.74,
       "monthsOfSupply": 3,
-      "newListings": 250,
+      "newListings": 249,
       "inventory": 158,
-      "medianPpsf": 417.55
+      "medianPpsf": 416.67
      },
      {
       "begin": "2026-05-01",
@@ -14678,31 +14665,31 @@
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 160,
-      "medianSalePrice": 715842,
+      "homesSold": 156,
+      "medianSalePrice": 716250,
       "medianDom": 34,
-      "saleToList": 97.89,
+      "saleToList": 97.9,
       "soldAboveList": 15.38,
       "monthsOfSupply": 2.8,
-      "newListings": 198,
-      "inventory": 145,
-      "medianPpsf": 392.17
+      "newListings": 195,
+      "inventory": 141,
+      "medianPpsf": 392.34
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 141,
+      "medianSalePrice": 714574,
+      "medianDom": 31,
+      "saleToList": 97.66,
+      "soldAboveList": 15.94,
+      "monthsOfSupply": 2.6,
+      "newListings": 156,
+      "inventory": 122,
+      "medianPpsf": 388.66
      }
     ],
     "condo": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 47,
-      "medianSalePrice": 365539,
-      "medianDom": 5,
-      "saleToList": 102.31,
-      "soldAboveList": 59.57,
-      "monthsOfSupply": 0.7,
-      "newListings": 45,
-      "inventory": 11,
-      "medianPpsf": 376.15
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -14841,9 +14828,9 @@
       "medianDom": 6,
       "saleToList": 101.88,
       "soldAboveList": 46.34,
-      "monthsOfSupply": 2.1,
-      "newListings": 62,
-      "inventory": 28,
+      "monthsOfSupply": 2,
+      "newListings": 61,
+      "inventory": 27,
       "medianPpsf": 393.57
      },
      {
@@ -14855,48 +14842,48 @@
       "saleToList": 100.77,
       "soldAboveList": 39.53,
       "monthsOfSupply": 2.3,
-      "newListings": 69,
+      "newListings": 68,
       "inventory": 32,
       "medianPpsf": 396.23
      },
      {
       "begin": "2024-06-01",
       "end": "2024-08-31",
-      "homesSold": 48,
+      "homesSold": 47,
       "medianSalePrice": 365000,
-      "medianDom": 8,
+      "medianDom": 7,
       "saleToList": 99.86,
-      "soldAboveList": 27.08,
-      "monthsOfSupply": 2,
-      "newListings": 69,
+      "soldAboveList": 27.66,
+      "monthsOfSupply": 2.1,
+      "newListings": 68,
       "inventory": 32,
-      "medianPpsf": 386.1
+      "medianPpsf": 388.04
      },
      {
       "begin": "2024-07-01",
       "end": "2024-09-30",
-      "homesSold": 43,
+      "homesSold": 42,
       "medianSalePrice": 365000,
       "medianDom": 15,
-      "saleToList": 98.94,
-      "soldAboveList": 20.93,
+      "saleToList": 98.92,
+      "soldAboveList": 21.43,
       "monthsOfSupply": 2.6,
       "newListings": 66,
       "inventory": 36,
-      "medianPpsf": 365.01
+      "medianPpsf": 365.18
      },
      {
       "begin": "2024-08-01",
       "end": "2024-10-31",
-      "homesSold": 44,
+      "homesSold": 43,
       "medianSalePrice": 365000,
-      "medianDom": 15,
-      "saleToList": 98.93,
-      "soldAboveList": 20.45,
+      "medianDom": 14,
+      "saleToList": 98.91,
+      "soldAboveList": 20.93,
       "monthsOfSupply": 2.9,
       "newListings": 55,
       "inventory": 41,
-      "medianPpsf": 360.83
+      "medianPpsf": 361.57
      },
      {
       "begin": "2024-09-01",
@@ -15201,30 +15188,30 @@
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 20,
-      "medianSalePrice": 303518,
-      "medianDom": 43,
-      "saleToList": 98.62,
-      "soldAboveList": 15.76,
-      "monthsOfSupply": 8.1,
-      "newListings": 41,
-      "inventory": 52,
-      "medianPpsf": 330.75
+      "medianSalePrice": 306300,
+      "medianDom": 44,
+      "saleToList": 98.82,
+      "soldAboveList": 15,
+      "monthsOfSupply": 7.4,
+      "newListings": 40,
+      "inventory": 48,
+      "medianPpsf": 330.91
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 21,
+      "medianSalePrice": 287409,
+      "medianDom": 50,
+      "saleToList": 97.29,
+      "soldAboveList": 9.97,
+      "monthsOfSupply": 6.5,
+      "newListings": 33,
+      "inventory": 44,
+      "medianPpsf": 292.22
      }
     ],
     "townhouse": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 24,
-      "medianSalePrice": 571500,
-      "medianDom": 7,
-      "saleToList": 99.77,
-      "soldAboveList": 37.5,
-      "monthsOfSupply": 1.9,
-      "newListings": 38,
-      "inventory": 15,
-      "medianPpsf": 380.97
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -15545,9 +15532,9 @@
       "medianDom": 13,
       "saleToList": 98.72,
       "soldAboveList": 14.29,
-      "monthsOfSupply": 4.4,
-      "newListings": 40,
-      "inventory": 30,
+      "monthsOfSupply": 4.2,
+      "newListings": 39,
+      "inventory": 29,
       "medianPpsf": 366.44
      },
      {
@@ -15558,9 +15545,9 @@
       "medianDom": 32,
       "saleToList": 97.43,
       "soldAboveList": 16,
-      "monthsOfSupply": 3.4,
-      "newListings": 43,
-      "inventory": 28,
+      "monthsOfSupply": 3.3,
+      "newListings": 42,
+      "inventory": 27,
       "medianPpsf": 366.08
      },
      {
@@ -15571,9 +15558,9 @@
       "medianDom": 24,
       "saleToList": 97.5,
       "soldAboveList": 11.54,
-      "monthsOfSupply": 2.8,
-      "newListings": 26,
-      "inventory": 24,
+      "monthsOfSupply": 2.7,
+      "newListings": 25,
+      "inventory": 23,
       "medianPpsf": 352.77
      },
      {
@@ -15649,9 +15636,9 @@
       "medianDom": 27,
       "saleToList": 98.95,
       "soldAboveList": 9.09,
-      "monthsOfSupply": 3.6,
-      "newListings": 32,
-      "inventory": 27,
+      "monthsOfSupply": 3.5,
+      "newListings": 31,
+      "inventory": 26,
       "medianPpsf": 356.78
      },
      {
@@ -15662,9 +15649,9 @@
       "medianDom": 39,
       "saleToList": 98.59,
       "soldAboveList": 4.35,
-      "monthsOfSupply": 4,
-      "newListings": 36,
-      "inventory": 30,
+      "monthsOfSupply": 3.9,
+      "newListings": 35,
+      "inventory": 29,
       "medianPpsf": 356.59
      },
      {
@@ -15675,9 +15662,9 @@
       "medianDom": 42,
       "saleToList": 98.12,
       "soldAboveList": 0,
-      "monthsOfSupply": 5.4,
-      "newListings": 33,
-      "inventory": 30,
+      "monthsOfSupply": 5.2,
+      "newListings": 32,
+      "inventory": 29,
       "medianPpsf": 365.43
      },
      {
@@ -15688,9 +15675,9 @@
       "medianDom": 43,
       "saleToList": 98.11,
       "soldAboveList": 11.11,
-      "monthsOfSupply": 5.8,
+      "monthsOfSupply": 5.6,
       "newListings": 37,
-      "inventory": 34,
+      "inventory": 33,
       "medianPpsf": 362.76
      },
      {
@@ -15701,9 +15688,9 @@
       "medianDom": 46,
       "saleToList": 98.27,
       "soldAboveList": 13.64,
-      "monthsOfSupply": 5.4,
+      "monthsOfSupply": 5.3,
       "newListings": 40,
-      "inventory": 39,
+      "inventory": 38,
       "medianPpsf": 353.77
      },
      {
@@ -15714,23 +15701,36 @@
       "medianDom": 43,
       "saleToList": 98.41,
       "soldAboveList": 15,
-      "monthsOfSupply": 5.4,
+      "monthsOfSupply": 5.2,
       "newListings": 36,
-      "inventory": 35,
+      "inventory": 34,
       "medianPpsf": 355.37
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 20,
-      "medianSalePrice": 496919,
+      "homesSold": 19,
+      "medianSalePrice": 496950,
       "medianDom": 32,
       "saleToList": 98.08,
-      "soldAboveList": 5.24,
-      "monthsOfSupply": 5.2,
-      "newListings": 26,
-      "inventory": 33,
-      "medianPpsf": 341.7
+      "soldAboveList": 5.26,
+      "monthsOfSupply": 5,
+      "newListings": 27,
+      "inventory": 31,
+      "medianPpsf": 341.84
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 17,
+      "medianSalePrice": 482484,
+      "medianDom": 70,
+      "saleToList": 97.2,
+      "soldAboveList": 0,
+      "monthsOfSupply": 4.1,
+      "newListings": 13,
+      "inventory": 22,
+      "medianPpsf": 351.46
      }
     ]
    }
@@ -15741,19 +15741,6 @@
    "frequency": "Rolling 3 Months",
    "series": {
     "sfr": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 37,
-      "medianSalePrice": 1220000,
-      "medianDom": 5,
-      "saleToList": 101.15,
-      "soldAboveList": 54.05,
-      "monthsOfSupply": 0.3,
-      "newListings": 20,
-      "inventory": 4,
-      "medianPpsf": 446.67
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -16139,9 +16126,9 @@
       "medianDom": 26,
       "saleToList": 99.06,
       "soldAboveList": 8.33,
-      "monthsOfSupply": 3.6,
-      "newListings": 19,
-      "inventory": 14,
+      "monthsOfSupply": 3.8,
+      "newListings": 20,
+      "inventory": 15,
       "medianPpsf": 500.44
      },
      {
@@ -16152,9 +16139,9 @@
       "medianDom": 75,
       "saleToList": 98.85,
       "soldAboveList": 11.76,
-      "monthsOfSupply": 2.5,
-      "newListings": 21,
-      "inventory": 14,
+      "monthsOfSupply": 2.6,
+      "newListings": 22,
+      "inventory": 15,
       "medianPpsf": 472.22
      },
      {
@@ -16165,9 +16152,9 @@
       "medianDom": 26,
       "saleToList": 99.53,
       "soldAboveList": 18.18,
-      "monthsOfSupply": 1.9,
-      "newListings": 34,
-      "inventory": 14,
+      "monthsOfSupply": 2,
+      "newListings": 35,
+      "inventory": 15,
       "medianPpsf": 464.18
      },
      {
@@ -16230,9 +16217,9 @@
       "medianDom": 9,
       "saleToList": 98.58,
       "soldAboveList": 16.67,
-      "monthsOfSupply": 2.1,
+      "monthsOfSupply": 2.2,
       "newListings": 41,
-      "inventory": 21,
+      "inventory": 22,
       "medianPpsf": 480.77
      },
      {
@@ -16243,39 +16230,39 @@
       "medianDom": 22,
       "saleToList": 98.16,
       "soldAboveList": 12.12,
-      "monthsOfSupply": 1.8,
+      "monthsOfSupply": 1.9,
       "newListings": 29,
-      "inventory": 19,
+      "inventory": 20,
       "medianPpsf": 466.7
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 36,
-      "medianSalePrice": 1199316,
+      "homesSold": 35,
+      "medianSalePrice": 1200000,
       "medianDom": 22,
-      "saleToList": 98.4,
+      "saleToList": 98.41,
       "soldAboveList": 17.14,
       "monthsOfSupply": 1.7,
       "newListings": 26,
       "inventory": 19,
-      "medianPpsf": 461.21
+      "medianPpsf": 461.41
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 31,
+      "medianSalePrice": 1194286,
+      "medianDom": 35,
+      "saleToList": 98.44,
+      "soldAboveList": 13.33,
+      "monthsOfSupply": 1.5,
+      "newListings": 17,
+      "inventory": 15,
+      "medianPpsf": 433.64
      }
     ],
     "condo": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 3,
-      "medianSalePrice": 799990,
-      "medianDom": 42,
-      "saleToList": 100.42,
-      "soldAboveList": 33.33,
-      "monthsOfSupply": 1,
-      "newListings": 1,
-      "inventory": 1,
-      "medianPpsf": 471.41
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -16726,9 +16713,9 @@
       "medianDom": 8,
       "saleToList": 100.74,
       "soldAboveList": 33.33,
-      "monthsOfSupply": 6.1,
+      "monthsOfSupply": 5.1,
       "newListings": 4,
-      "inventory": 6,
+      "inventory": 5,
       "medianPpsf": 543.93
      },
      {
@@ -16739,9 +16726,9 @@
       "medianDom": 6,
       "saleToList": 100.74,
       "soldAboveList": 33.33,
-      "monthsOfSupply": 5.1,
+      "monthsOfSupply": 4.1,
       "newListings": 4,
-      "inventory": 5,
+      "inventory": 4,
       "medianPpsf": 543.93
      },
      {
@@ -16752,9 +16739,9 @@
       "medianDom": 6,
       "saleToList": 100,
       "soldAboveList": 0,
-      "monthsOfSupply": 12.3,
+      "monthsOfSupply": 9.2,
       "newListings": 4,
-      "inventory": 4,
+      "inventory": 3,
       "medianPpsf": 550.14
      },
      {
@@ -16765,39 +16752,39 @@
       "medianDom": 90,
       "saleToList": 100.63,
       "soldAboveList": 0,
-      "monthsOfSupply": 4.6,
+      "monthsOfSupply": 3.8,
       "newListings": 4,
-      "inventory": 6,
+      "inventory": 5,
       "medianPpsf": 502.88
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 4,
-      "medianSalePrice": 657272,
+      "medianSalePrice": 657450,
       "medianDom": 172,
       "saleToList": 99.16,
       "soldAboveList": 0,
-      "monthsOfSupply": 3.1,
+      "monthsOfSupply": 2.3,
       "newListings": 3,
-      "inventory": 4,
-      "medianPpsf": 502.82
+      "inventory": 3,
+      "medianPpsf": 502.88
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 5,
+      "medianSalePrice": 614804,
+      "medianDom": 192,
+      "saleToList": 99.28,
+      "soldAboveList": 0,
+      "monthsOfSupply": 1.9,
+      "newListings": 2,
+      "inventory": 3,
+      "medianPpsf": 517.6
      }
     ],
     "townhouse": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 3,
-      "medianSalePrice": 779184,
-      "medianDom": 28,
-      "saleToList": 100.05,
-      "soldAboveList": 33.33,
-      "monthsOfSupply": 7.2,
-      "newListings": 8,
-      "inventory": 7,
-      "medianPpsf": 508.84
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -17296,14 +17283,27 @@
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 3,
-      "medianSalePrice": 784852,
+      "medianSalePrice": 784900,
       "medianDom": 40,
       "saleToList": 100,
       "soldAboveList": 0,
-      "monthsOfSupply": 6.3,
+      "monthsOfSupply": 6.1,
       "newListings": 6,
       "inventory": 6,
-      "medianPpsf": 529.4
+      "medianPpsf": 529.6
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 2,
+      "medianSalePrice": 674925,
+      "medianDom": 119,
+      "saleToList": 100,
+      "soldAboveList": 0,
+      "monthsOfSupply": 11,
+      "newListings": 8,
+      "inventory": 7,
+      "medianPpsf": 481.15
      }
     ]
    }
@@ -17314,19 +17314,6 @@
    "frequency": "Rolling 3 Months",
    "series": {
     "sfr": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 10,
-      "medianSalePrice": 1094000,
-      "medianDom": 5,
-      "saleToList": 98.45,
-      "soldAboveList": 20,
-      "monthsOfSupply": 0.3,
-      "newListings": 11,
-      "inventory": 1,
-      "medianPpsf": 634.18
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -17825,14 +17812,27 @@
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 6,
-      "medianSalePrice": 924473,
+      "medianSalePrice": 925000,
       "medianDom": 63,
-      "saleToList": 97.18,
-      "soldAboveList": 16.66,
-      "monthsOfSupply": 2.7,
+      "saleToList": 97.19,
+      "soldAboveList": 16.67,
+      "monthsOfSupply": 2.6,
       "newListings": 4,
       "inventory": 5,
-      "medianPpsf": 453.31
+      "medianPpsf": 453.5
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 4,
+      "medianSalePrice": 969423,
+      "medianDom": 70,
+      "saleToList": 96.72,
+      "soldAboveList": 0,
+      "monthsOfSupply": 1.6,
+      "newListings": 4,
+      "inventory": 2,
+      "medianPpsf": 475.05
      }
     ]
    }
@@ -17843,19 +17843,6 @@
    "frequency": "Rolling 3 Months",
    "series": {
     "sfr": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 6,
-      "medianSalePrice": 970000,
-      "medianDom": 6,
-      "saleToList": 103.94,
-      "soldAboveList": 66.67,
-      "monthsOfSupply": 1,
-      "newListings": 11,
-      "inventory": 2,
-      "medianPpsf": 483.81
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -17942,9 +17929,9 @@
       "medianDom": 22,
       "saleToList": 101.36,
       "soldAboveList": 28.57,
-      "monthsOfSupply": 0.4,
-      "newListings": 6,
-      "inventory": 1,
+      "monthsOfSupply": null,
+      "newListings": 5,
+      "inventory": null,
       "medianPpsf": 430.11
      },
      {
@@ -17955,9 +17942,9 @@
       "medianDom": 14,
       "saleToList": 101.35,
       "soldAboveList": 25,
-      "monthsOfSupply": 2.7,
-      "newListings": 12,
-      "inventory": 7,
+      "monthsOfSupply": 2.3,
+      "newListings": 11,
+      "inventory": 6,
       "medianPpsf": 433.43
      },
      {
@@ -17968,9 +17955,9 @@
       "medianDom": 5,
       "saleToList": 101.08,
       "soldAboveList": 20,
-      "monthsOfSupply": 2.7,
-      "newListings": 17,
-      "inventory": 9,
+      "monthsOfSupply": 2.4,
+      "newListings": 16,
+      "inventory": 8,
       "medianPpsf": 420.41
      },
      {
@@ -17981,9 +17968,9 @@
       "medianDom": 3,
       "saleToList": 101.62,
       "soldAboveList": 25,
-      "monthsOfSupply": 5,
+      "monthsOfSupply": 4.6,
       "newListings": 24,
-      "inventory": 13,
+      "inventory": 12,
       "medianPpsf": 405.82
      },
      {
@@ -17994,9 +17981,9 @@
       "medianDom": 4,
       "saleToList": 101.58,
       "soldAboveList": 44.44,
-      "monthsOfSupply": 4.7,
+      "monthsOfSupply": 4.4,
       "newListings": 24,
-      "inventory": 14,
+      "inventory": 13,
       "medianPpsf": 389.86
      },
      {
@@ -18007,9 +17994,9 @@
       "medianDom": 7,
       "saleToList": 100.81,
       "soldAboveList": 33.33,
-      "monthsOfSupply": 4.3,
+      "monthsOfSupply": 4.1,
       "newListings": 23,
-      "inventory": 17,
+      "inventory": 16,
       "medianPpsf": 431.36
      },
      {
@@ -18020,9 +18007,9 @@
       "medianDom": 8,
       "saleToList": 99.77,
       "soldAboveList": 21.43,
-      "monthsOfSupply": 3.5,
+      "monthsOfSupply": 3.3,
       "newListings": 25,
-      "inventory": 16,
+      "inventory": 15,
       "medianPpsf": 414.12
      },
      {
@@ -18033,9 +18020,9 @@
       "medianDom": 9,
       "saleToList": 99.4,
       "soldAboveList": 6.25,
-      "monthsOfSupply": 3.6,
+      "monthsOfSupply": 3.5,
       "newListings": 21,
-      "inventory": 19,
+      "inventory": 18,
       "medianPpsf": 424.5
      },
      {
@@ -18046,9 +18033,9 @@
       "medianDom": 8,
       "saleToList": 99.84,
       "soldAboveList": 14.29,
-      "monthsOfSupply": 4.2,
+      "monthsOfSupply": 3.9,
       "newListings": 19,
-      "inventory": 19,
+      "inventory": 18,
       "medianPpsf": 427.04
      },
      {
@@ -18059,9 +18046,9 @@
       "medianDom": 22,
       "saleToList": 100.12,
       "soldAboveList": 16.67,
-      "monthsOfSupply": 5.1,
+      "monthsOfSupply": 4.8,
       "newListings": 12,
-      "inventory": 20,
+      "inventory": 19,
       "medianPpsf": 464.89
      },
      {
@@ -18072,9 +18059,9 @@
       "medianDom": 17,
       "saleToList": 100.91,
       "soldAboveList": 25,
-      "monthsOfSupply": 8.4,
+      "monthsOfSupply": 8.1,
       "newListings": 12,
-      "inventory": 22,
+      "inventory": 21,
       "medianPpsf": 456.69
      },
      {
@@ -18085,9 +18072,9 @@
       "medianDom": 5,
       "saleToList": 97.79,
       "soldAboveList": 14.29,
-      "monthsOfSupply": 8.8,
+      "monthsOfSupply": 8.3,
       "newListings": 10,
-      "inventory": 20,
+      "inventory": 19,
       "medianPpsf": 500
      },
      {
@@ -18099,7 +18086,7 @@
       "saleToList": 96.95,
       "soldAboveList": 0,
       "monthsOfSupply": 7.1,
-      "newListings": 9,
+      "newListings": 10,
       "inventory": 19,
       "medianPpsf": 476.64
      },
@@ -18108,11 +18095,11 @@
       "end": "2025-03-31",
       "homesSold": 12,
       "medianSalePrice": 980000,
-      "medianDom": 45,
+      "medianDom": 24,
       "saleToList": 98.22,
       "soldAboveList": 16.67,
       "monthsOfSupply": 5.5,
-      "newListings": 14,
+      "newListings": 15,
       "inventory": 22,
       "medianPpsf": 505.92
      },
@@ -18121,11 +18108,11 @@
       "end": "2025-04-30",
       "homesSold": 15,
       "medianSalePrice": 1159995,
-      "medianDom": 54,
+      "medianDom": 49,
       "saleToList": 99.93,
       "soldAboveList": 26.67,
       "monthsOfSupply": 4.4,
-      "newListings": 18,
+      "newListings": 19,
       "inventory": 22,
       "medianPpsf": 453.27
      },
@@ -18134,7 +18121,7 @@
       "end": "2025-05-31",
       "homesSold": 17,
       "medianSalePrice": 1200000,
-      "medianDom": 49,
+      "medianDom": 20,
       "saleToList": 99.27,
       "soldAboveList": 29.41,
       "monthsOfSupply": 4.1,
@@ -18354,17 +18341,121 @@
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 17,
-      "medianSalePrice": 1094376,
+      "medianSalePrice": 1095000,
       "medianDom": 32,
-      "saleToList": 98.72,
+      "saleToList": 98.73,
       "soldAboveList": 11.76,
-      "monthsOfSupply": 2.3,
+      "monthsOfSupply": 2.2,
       "newListings": 8,
-      "inventory": 13,
-      "medianPpsf": 391.68
+      "inventory": 12,
+      "medianPpsf": 391.85
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 8,
+      "medianSalePrice": 1030881,
+      "medianDom": 227,
+      "saleToList": 99.34,
+      "soldAboveList": 12.5,
+      "monthsOfSupply": 3.6,
+      "newListings": 4,
+      "inventory": 10,
+      "medianPpsf": 407.89
      }
     ],
     "townhouse": [
+     {
+      "begin": "2023-12-01",
+      "end": "2024-02-29",
+      "homesSold": null,
+      "medianSalePrice": null,
+      "medianDom": null,
+      "saleToList": null,
+      "soldAboveList": null,
+      "monthsOfSupply": null,
+      "newListings": 1,
+      "inventory": 1,
+      "medianPpsf": null
+     },
+     {
+      "begin": "2024-01-01",
+      "end": "2024-03-31",
+      "homesSold": null,
+      "medianSalePrice": null,
+      "medianDom": null,
+      "saleToList": null,
+      "soldAboveList": null,
+      "monthsOfSupply": null,
+      "newListings": 1,
+      "inventory": 1,
+      "medianPpsf": null
+     },
+     {
+      "begin": "2024-02-01",
+      "end": "2024-04-30",
+      "homesSold": null,
+      "medianSalePrice": null,
+      "medianDom": null,
+      "saleToList": null,
+      "soldAboveList": null,
+      "monthsOfSupply": null,
+      "newListings": 1,
+      "inventory": 1,
+      "medianPpsf": null
+     },
+     {
+      "begin": "2024-03-01",
+      "end": "2024-05-31",
+      "homesSold": null,
+      "medianSalePrice": null,
+      "medianDom": null,
+      "saleToList": null,
+      "soldAboveList": null,
+      "monthsOfSupply": null,
+      "newListings": null,
+      "inventory": 1,
+      "medianPpsf": null
+     },
+     {
+      "begin": "2024-04-01",
+      "end": "2024-06-30",
+      "homesSold": null,
+      "medianSalePrice": null,
+      "medianDom": null,
+      "saleToList": null,
+      "soldAboveList": null,
+      "monthsOfSupply": null,
+      "newListings": null,
+      "inventory": 1,
+      "medianPpsf": null
+     },
+     {
+      "begin": "2024-05-01",
+      "end": "2024-07-31",
+      "homesSold": null,
+      "medianSalePrice": null,
+      "medianDom": null,
+      "saleToList": null,
+      "soldAboveList": null,
+      "monthsOfSupply": null,
+      "newListings": null,
+      "inventory": 1,
+      "medianPpsf": null
+     },
+     {
+      "begin": "2024-06-01",
+      "end": "2024-08-31",
+      "homesSold": null,
+      "medianSalePrice": null,
+      "medianDom": null,
+      "saleToList": null,
+      "soldAboveList": null,
+      "monthsOfSupply": null,
+      "newListings": null,
+      "inventory": 1,
+      "medianPpsf": null
+     },
      {
       "begin": "2024-07-01",
       "end": "2024-09-30",
@@ -18375,7 +18466,7 @@
       "soldAboveList": null,
       "monthsOfSupply": null,
       "newListings": 13,
-      "inventory": 11,
+      "inventory": 12,
       "medianPpsf": null
      },
      {
@@ -18388,7 +18479,7 @@
       "soldAboveList": null,
       "monthsOfSupply": null,
       "newListings": 18,
-      "inventory": 8,
+      "inventory": 9,
       "medianPpsf": null
      },
      {
@@ -18401,7 +18492,7 @@
       "soldAboveList": null,
       "monthsOfSupply": null,
       "newListings": 24,
-      "inventory": 11,
+      "inventory": 12,
       "medianPpsf": null
      },
      {
@@ -18414,7 +18505,7 @@
       "soldAboveList": null,
       "monthsOfSupply": null,
       "newListings": 14,
-      "inventory": 11,
+      "inventory": 12,
       "medianPpsf": null
      },
      {
@@ -18427,7 +18518,7 @@
       "soldAboveList": null,
       "monthsOfSupply": null,
       "newListings": 9,
-      "inventory": 5,
+      "inventory": 6,
       "medianPpsf": null
      },
      {
@@ -18694,14 +18785,27 @@
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 12,
-      "medianSalePrice": 552456,
+      "medianSalePrice": 552490,
       "medianDom": 106,
       "saleToList": 97.65,
       "soldAboveList": 0,
-      "monthsOfSupply": 1.6,
+      "monthsOfSupply": 1.5,
       "newListings": 2,
       "inventory": 6,
-      "medianPpsf": 409.89
+      "medianPpsf": 410.05
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 10,
+      "medianSalePrice": 557472,
+      "medianDom": 90,
+      "saleToList": 98.48,
+      "soldAboveList": 9.96,
+      "monthsOfSupply": 0.3,
+      "newListings": 2,
+      "inventory": 1,
+      "medianPpsf": 409.87
      }
     ]
    }
@@ -18712,19 +18816,6 @@
    "frequency": "Rolling 3 Months",
    "series": {
     "sfr": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 138,
-      "medianSalePrice": 802500,
-      "medianDom": 6,
-      "saleToList": 101.86,
-      "soldAboveList": 39.86,
-      "monthsOfSupply": 1,
-      "newListings": 150,
-      "inventory": 44,
-      "medianPpsf": 495.58
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -18837,9 +18928,9 @@
       "medianDom": 5,
       "saleToList": 105.38,
       "soldAboveList": 56.7,
-      "monthsOfSupply": 1.1,
-      "newListings": 124,
-      "inventory": 34,
+      "monthsOfSupply": 1,
+      "newListings": 123,
+      "inventory": 33,
       "medianPpsf": 515.06
      },
      {
@@ -18851,8 +18942,8 @@
       "saleToList": 104.73,
       "soldAboveList": 57.72,
       "monthsOfSupply": 1.4,
-      "newListings": 163,
-      "inventory": 58,
+      "newListings": 162,
+      "inventory": 57,
       "medianPpsf": 507.64
      },
      {
@@ -18864,8 +18955,8 @@
       "saleToList": 104.18,
       "soldAboveList": 55.2,
       "monthsOfSupply": 1.6,
-      "newListings": 189,
-      "inventory": 66,
+      "newListings": 188,
+      "inventory": 65,
       "medianPpsf": 506.85
      },
      {
@@ -18878,7 +18969,7 @@
       "soldAboveList": 44.12,
       "monthsOfSupply": 1.6,
       "newListings": 189,
-      "inventory": 71,
+      "inventory": 70,
       "medianPpsf": 505.99
      },
      {
@@ -18889,9 +18980,9 @@
       "medianDom": 7,
       "saleToList": 101.83,
       "soldAboveList": 39.57,
-      "monthsOfSupply": 1.4,
+      "monthsOfSupply": 1.3,
       "newListings": 159,
-      "inventory": 62,
+      "inventory": 61,
       "medianPpsf": 504.31
      },
      {
@@ -18904,7 +18995,7 @@
       "soldAboveList": 36.36,
       "monthsOfSupply": 1.4,
       "newListings": 149,
-      "inventory": 64,
+      "inventory": 63,
       "medianPpsf": 497.16
      },
      {
@@ -19007,8 +19098,8 @@
       "saleToList": 104.04,
       "soldAboveList": 55.74,
       "monthsOfSupply": 1.8,
-      "newListings": 179,
-      "inventory": 72,
+      "newListings": 178,
+      "inventory": 71,
       "medianPpsf": 549.27
      },
      {
@@ -19019,9 +19110,9 @@
       "medianDom": 6,
       "saleToList": 101.85,
       "soldAboveList": 45.97,
-      "monthsOfSupply": 1.6,
-      "newListings": 166,
-      "inventory": 64,
+      "monthsOfSupply": 1.5,
+      "newListings": 165,
+      "inventory": 63,
       "medianPpsf": 505.53
      },
      {
@@ -19033,8 +19124,8 @@
       "saleToList": 101.01,
       "soldAboveList": 37.93,
       "monthsOfSupply": 1.8,
-      "newListings": 156,
-      "inventory": 69,
+      "newListings": 155,
+      "inventory": 68,
       "medianPpsf": 500.37
      },
      {
@@ -19047,7 +19138,7 @@
       "soldAboveList": 31.62,
       "monthsOfSupply": 2,
       "newListings": 138,
-      "inventory": 76,
+      "inventory": 75,
       "medianPpsf": 496.75
      },
      {
@@ -19058,9 +19149,9 @@
       "medianDom": 12,
       "saleToList": 100.16,
       "soldAboveList": 28.97,
-      "monthsOfSupply": 2.2,
+      "monthsOfSupply": 2.1,
       "newListings": 135,
-      "inventory": 76,
+      "inventory": 75,
       "medianPpsf": 500.69
      },
      {
@@ -19092,38 +19183,38 @@
      {
       "begin": "2025-10-01",
       "end": "2025-12-31",
-      "homesSold": 107,
-      "medianSalePrice": 825000,
+      "homesSold": 106,
+      "medianSalePrice": 827500,
       "medianDom": 21,
-      "saleToList": 99.32,
-      "soldAboveList": 19.63,
+      "saleToList": 99.5,
+      "soldAboveList": 19.81,
       "monthsOfSupply": 0.9,
       "newListings": 78,
       "inventory": 32,
-      "medianPpsf": 467.28
+      "medianPpsf": 469.03
      },
      {
       "begin": "2025-11-01",
       "end": "2026-01-31",
-      "homesSold": 91,
-      "medianSalePrice": 817000,
-      "medianDom": 21,
-      "saleToList": 99.15,
-      "soldAboveList": 23.08,
+      "homesSold": 90,
+      "medianSalePrice": 826000,
+      "medianDom": 20,
+      "saleToList": 99.36,
+      "soldAboveList": 23.33,
       "monthsOfSupply": 1,
       "newListings": 69,
       "inventory": 30,
-      "medianPpsf": 519.77
+      "medianPpsf": 519.92
      },
      {
       "begin": "2025-12-01",
       "end": "2026-02-28",
-      "homesSold": 89,
-      "medianSalePrice": 770000,
-      "medianDom": 10,
-      "saleToList": 99.51,
-      "soldAboveList": 26.97,
-      "monthsOfSupply": 1.4,
+      "homesSold": 88,
+      "medianSalePrice": 778250,
+      "medianDom": 9,
+      "saleToList": 99.73,
+      "soldAboveList": 27.27,
+      "monthsOfSupply": 1.5,
       "newListings": 93,
       "inventory": 43,
       "medianPpsf": 528.57
@@ -19215,38 +19306,38 @@
       "saleToList": 99.59,
       "soldAboveList": 29,
       "monthsOfSupply": 3.1,
-      "newListings": 149,
+      "newListings": 148,
       "inventory": 101,
       "medianPpsf": 491.62
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 84,
-      "medianSalePrice": 804541,
+      "homesSold": 82,
+      "medianSalePrice": 805000,
       "medianDom": 14,
-      "saleToList": 98.77,
-      "soldAboveList": 20.72,
+      "saleToList": 98.78,
+      "soldAboveList": 20.73,
       "monthsOfSupply": 3.6,
-      "newListings": 138,
-      "inventory": 99,
-      "medianPpsf": 458.03
+      "newListings": 135,
+      "inventory": 96,
+      "medianPpsf": 458.23
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 79,
+      "medianSalePrice": 774539,
+      "medianDom": 23,
+      "saleToList": 98.09,
+      "soldAboveList": 11.69,
+      "monthsOfSupply": 2.9,
+      "newListings": 112,
+      "inventory": 76,
+      "medianPpsf": 451.16
      }
     ],
     "condo": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 22,
-      "medianSalePrice": 396750,
-      "medianDom": 6,
-      "saleToList": 102.06,
-      "soldAboveList": 59.09,
-      "monthsOfSupply": 1.8,
-      "newListings": 23,
-      "inventory": 13,
-      "medianPpsf": 444.6
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -19736,39 +19827,39 @@
       "medianDom": 60,
       "saleToList": 98.95,
       "soldAboveList": 8.33,
-      "monthsOfSupply": 4.1,
-      "newListings": 15,
-      "inventory": 16,
+      "monthsOfSupply": 4.6,
+      "newListings": 16,
+      "inventory": 18,
       "medianPpsf": 398.09
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
-      "homesSold": 9,
-      "medianSalePrice": 327911,
-      "medianDom": 58,
-      "saleToList": 98.57,
-      "soldAboveList": 11.09,
-      "monthsOfSupply": 7,
-      "newListings": 18,
-      "inventory": 21,
-      "medianPpsf": 402.56
+      "homesSold": 10,
+      "medianSalePrice": 298975,
+      "medianDom": 41,
+      "saleToList": 98.71,
+      "soldAboveList": 10,
+      "monthsOfSupply": 6.7,
+      "newListings": 19,
+      "inventory": 22,
+      "medianPpsf": 402.16
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 11,
+      "medianSalePrice": 327896,
+      "medianDom": 48,
+      "saleToList": 98,
+      "soldAboveList": 9.07,
+      "monthsOfSupply": 4.2,
+      "newListings": 14,
+      "inventory": 16,
+      "medianPpsf": 375.51
      }
     ],
     "townhouse": [
-     {
-      "begin": "2023-05-01",
-      "end": "2023-07-31",
-      "homesSold": 40,
-      "medianSalePrice": 758500,
-      "medianDom": 28,
-      "saleToList": 99.47,
-      "soldAboveList": 17.5,
-      "monthsOfSupply": 1.5,
-      "newListings": 35,
-      "inventory": 19,
-      "medianPpsf": 430.26
-     },
      {
       "begin": "2023-06-01",
       "end": "2023-08-31",
@@ -20232,9 +20323,9 @@
       "medianDom": 39,
       "saleToList": 97.95,
       "soldAboveList": 7.69,
-      "monthsOfSupply": 3.8,
+      "monthsOfSupply": 4.2,
       "newListings": 24,
-      "inventory": 16,
+      "inventory": 18,
       "medianPpsf": 402.3
      },
      {
@@ -20245,9 +20336,9 @@
       "medianDom": 43,
       "saleToList": 98.15,
       "soldAboveList": 7.14,
-      "monthsOfSupply": 4.4,
+      "monthsOfSupply": 4.8,
       "newListings": 26,
-      "inventory": 20,
+      "inventory": 22,
       "medianPpsf": 405.3
      },
      {
@@ -20258,23 +20349,36 @@
       "medianDom": 39,
       "saleToList": 98.16,
       "soldAboveList": 15.38,
-      "monthsOfSupply": 4.5,
+      "monthsOfSupply": 5,
       "newListings": 22,
-      "inventory": 19,
+      "inventory": 21,
       "medianPpsf": 396.3
      },
      {
       "begin": "2026-08-01",
       "end": "2026-10-31",
       "homesSold": 7,
-      "medianSalePrice": 659909,
+      "medianSalePrice": 659950,
       "medianDom": 30,
       "saleToList": 99.43,
-      "soldAboveList": 14.22,
-      "monthsOfSupply": 7.2,
+      "soldAboveList": 14.29,
+      "monthsOfSupply": 8.3,
       "newListings": 19,
-      "inventory": 17,
-      "medianPpsf": 438.38
+      "inventory": 19,
+      "medianPpsf": 438.55
+     },
+     {
+      "begin": "2026-09-01",
+      "end": "2026-11-30",
+      "homesSold": 6,
+      "medianSalePrice": 649954,
+      "medianDom": 49,
+      "saleToList": 99.06,
+      "soldAboveList": 16.59,
+      "monthsOfSupply": 6.8,
+      "newListings": 13,
+      "inventory": 14,
+      "medianPpsf": 404.36
      }
     ]
    }

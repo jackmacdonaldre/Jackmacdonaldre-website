@@ -1,24 +1,24 @@
-# Woodinville Home Values & Market Report | Updated November 2026
+# Woodinville Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/woodinville/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Woodinville single family homes sold at a median price of $1.27 million from August through October 2026, up 2.4% from the same 3 month window last year. Only 20 homes sold compared to 28 a year ago, and supply rose to 3.9 months from 2.6. With a market this size, any one month can move the numbers around, so take these figures as a snapshot rather than a firm direction.
+In Woodinville, the median sale price for single family homes was $1.22 million over the September to November 2026 window, down from $1.30 million in the same period last year. Twenty three homes sold, compared to 28 a year ago, and supply sits at 3.3 months versus 2.3 months last year. With only 23 sales across a 3 month window, any of these numbers can swing considerably from one period to the next.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,274,273 | $1,450,000 | $1,244,000 | Up 2.4% |
-| Homes sold | 20 | 18 | 28 | Down 28.6% |
-| Median days on market | 18 days | 14 days | 12 days | Up 6 days |
-| Average sale to list price | 98.8% | 99.1% | 99.0% | Down 0.2 pts |
-| Months of supply | 3.9 | 4.3 | 2.6 | Up 1.3 |
+| Median sale price | $1,216,775 | $1,250,000 | $1,300,000 | Down 6.4% |
+| Homes sold | 23 | 21 | 28 | Down 17.9% |
+| Median days on market | 19 days | 18 days | 15 days | Up 4 days |
+| Average sale to list price | 98.4% | 98.9% | 98.6% | Down 0.2 pts |
+| Months of supply | 3.3 | 3.7 | 2.3 | Up 1.0 |
 
 ## What this means if you're selling
 
-Homes that sold closed at 98.8% of list price on average, which means pricing accurately still matters. The median days on market was 18, up from 12 a year ago, so sellers should expect a little more patience from buyers before getting to the table. With only 20 sales over the 3 month window, one or two outlier sales can shift the median noticeably, so your specific street and condition will carry a lot of weight in how your home gets priced.
+Homes that sold closed at 98.4% of list price on average, so buyers are not paying full ask as a rule right now. The median days on market was 19, up from 15 a year ago, meaning sellers should expect to wait a bit longer than they would have. Pricing carefully from the start matters more when supply has grown to 3.3 months and buyers have more to choose from.
 
 ## What this means if you're buying
 
-At 3.9 months of supply there is more inventory relative to demand than a year ago, which gives buyers a bit more room to breathe than they had in the same period last year. Homes are still closing near asking at 98.8%, so well priced homes are not sitting and waiting for lowball offers. The pool of recent sales is small at 20 homes, so comparable sales can be thin and appraisals and negotiations may feel less clear cut than in a higher volume market.
+More inventory and a median price of $1.22 million, down from $1.30 million a year ago, give buyers a little more breathing room than they had in the same window last year. At 3.3 months of supply there is still not an abundance of homes to choose from, but you are less likely to be in a crowd of competing offers than you would have been twelve months ago. That said, with only 23 sales in this window, conditions can shift quickly and these figures may not hold from one month to the next.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value

@@ -1,24 +1,24 @@
-# Bellevue Home Values & Market Report | Updated November 2026
+# Bellevue Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/bellevue/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Bellevue single family homes sold at a median price of $1.72 million over the August through October 2026 period, down 2.9% from $1.77 million the same stretch last year. Fewer homes traded hands too, 253 sales compared to 314 a year ago, a drop of 19.4%. Supply has grown to 3.0 months and the median time on market has stretched to 27 days, up from 8 days a year ago.
+Bellevue single family homes sold at a median price of $1.69 million over the September to November 2026 window, down 4.7% from $1.77 million the same period last year. Homes are sitting on the market for a median of 30 days, compared to 12 days a year ago, and the 211 homes sold represents a 23.8% drop in volume. Supply has grown to 2.9 months, up from 1.4 months last year, which tells you the balance of power between buyers and sellers has shifted.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,724,017 | $1,830,000 | $1,775,000 | Down 2.9% |
-| Homes sold | 253 | 263 | 314 | Down 19.4% |
-| Median days on market | 27 days | 20 days | 8 days | Up 19 days |
-| Average sale to list price | 96.9% | 97.4% | 98.8% | Down 1.9 pts |
-| Months of supply | 3.0 | 3.2 | 1.7 | Up 1.3 |
+| Median sale price | $1,691,492 | $1,725,000 | $1,775,000 | Down 4.7% |
+| Homes sold | 211 | 249 | 277 | Down 23.8% |
+| Median days on market | 30 days | 29 days | 12 days | Up 18 days |
+| Average sale to list price | 96.4% | 96.8% | 98.4% | Down 2.0 pts |
+| Months of supply | 2.9 | 3.0 | 1.4 | Up 1.5 |
 
 ## What this means if you're selling
 
-The days of a home going under contract in a week are largely behind us for now, with 27 median days on market telling you that buyers are taking their time. At 96.9% of list price on average, sellers are still getting close to asking, but pricing accurately from the start matters more than it did when supply was at 1.7 months. With 3.0 months of supply, buyers have real choices, so a home that is priced or presented poorly will sit while better positioned listings move.
+Sellers are still closing deals, but the days of homes flying off the shelf in under two weeks are behind us for now. At 96.4% of list price on average, buyers are negotiating some but not dramatically, so pricing your home accurately from the start matters more than it did a year ago. With 2.9 months of supply and fewer buyers competing for each listing, you should expect to wait longer and plan for a more deliberate sale process.
 
 ## What this means if you're buying
 
-Three months of supply gives you something you did not have a year ago: room to think. The median sale price of $1.72 million and an average sale to list ratio of 96.9% suggest that modest negotiation is possible, though sellers are not giving things away. With 27 median days on market, the urgency to write an offer the same afternoon you tour is largely gone, and that is a meaningful shift from the 8 day pace of a year ago.
+Thirty days on market and 2.9 months of supply means you generally have time to think and ask questions before making an offer, which was not the case a year ago at 12 days and 1.4 months of supply. At 96.4% of list price on average, some negotiation is happening, though sellers are not giving homes away. With 211 sales over this 3 month window, there is real activity here, so well priced homes are still moving.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value

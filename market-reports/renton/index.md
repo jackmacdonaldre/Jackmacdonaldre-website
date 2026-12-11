@@ -1,24 +1,24 @@
-# Renton Home Values & Market Report | Updated November 2026
+# Renton Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/renton/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Over the August to October 2026 period, 160 single family homes sold in Renton at a median price of $716,000, down 5.2% from $755,000 during the same 3 month window last year. Homes are sitting on the market longer too, with the median days on market at 34 compared to 17 a year ago. Supply has grown to 2.8 months, up from 1.8 months last year, and the number of sales dropped 12.1%.
+In Renton, the median sale price for single family homes was $715,000 over the September to November 2026 period, down 6.0% from $760,000 a year ago. 141 homes sold, compared to 156 in the same 3 month window last year. Homes are sitting longer too, with a median of 31 days on market versus 18 days a year ago, and supply has grown from 1.7 months to 2.6 months.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $715,842 | $730,000 | $755,000 | Down 5.2% |
-| Homes sold | 160 | 159 | 182 | Down 12.1% |
-| Median days on market | 34 days | 26 days | 17 days | Up 17 days |
-| Average sale to list price | 97.9% | 98.2% | 98.5% | Down 0.6 pts |
-| Months of supply | 2.8 | 3.1 | 1.8 | Up 1.0 |
+| Median sale price | $714,574 | $716,250 | $760,000 | Down 6.0% |
+| Homes sold | 141 | 156 | 156 | Down 9.6% |
+| Median days on market | 31 days | 34 days | 18 days | Up 13 days |
+| Average sale to list price | 97.7% | 97.9% | 98.1% | Down 0.4 pts |
+| Months of supply | 2.6 | 2.8 | 1.7 | Up 0.9 |
 
 ## What this means if you're selling
 
-Sellers in Renton are getting 97.9% of their list price on average, so well priced homes are still closing close to asking. That said, the days on market have doubled year over year, which means buyers are taking more time to decide. With 2.8 months of supply and fewer sales than last year, pricing carefully from day one matters more than it did a year ago.
+Sellers are getting 97.7% of list price on average, so realistic pricing still moves homes, but the days of quick sales at or above ask are less common than they were a year ago. With 2.6 months of supply and buyers taking longer to decide, overpricing is a real risk. Setting the right price from day one matters more in this environment than it did in 2025.
 
 ## What this means if you're buying
 
-Buyers have more room to breathe here than they did a year ago. Supply is up to 2.8 months and homes are averaging 34 days on market, so there is less pressure to decide in a weekend. Prices have come down 5.2% year over year to a median of $716,000, and sellers are still closing at 97.9% of list, so lowball offers are not really the story, but the leverage has shifted a bit toward buyers.
+Buyers have more room to work with here than they did a year ago. Supply at 2.6 months and a median of 31 days on market means you are not competing against a wall of offers the way you might have been in the same window last year. Homes are still closing near list at 97.7%, so sellers are not giving things away, but the pace has shifted enough that you have time to be deliberate about what you offer.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value

@@ -1,24 +1,24 @@
-# Issaquah Home Values & Market Report | Updated November 2026
+# Issaquah Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/issaquah/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Issaquah single family homes sold at a median price of $1.62 million over the August through October 2026 window, up 8.8% from the same stretch last year when the median was $1.49 million. Fifty four homes sold, a modest dip from 58 the year before, and the typical home found a buyer in 14 days. Supply has loosened a bit, with months of supply now at 3.1 compared to 2.0 a year ago.
+Issaquah single family homes sold for a median of $1.62 million over the September to November 2026 window, up 9.2% from $1.49 million the same time last year. Forty seven homes sold and sat on the market a median of 19 days, four days less than the year before. Supply sits at 2.3 months, up from 1.7 months last year, though sellers are still getting 97.5% of their asking price on average.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,619,076 | $1,642,500 | $1,487,725 | Up 8.8% |
-| Homes sold | 54 | 61 | 58 | Down 6.9% |
-| Median days on market | 14 days | 14 days | 15 days | Down 1 day |
-| Average sale to list price | 98.3% | 97.9% | 98.8% | Down 0.5 pts |
-| Months of supply | 3.1 | 2.9 | 2.0 | Up 1.1 |
+| Median sale price | $1,624,033 | $1,610,000 | $1,487,725 | Up 9.2% |
+| Homes sold | 47 | 54 | 48 | Down 2.1% |
+| Median days on market | 19 days | 13 days | 23 days | Down 4 days |
+| Average sale to list price | 97.5% | 98.5% | 98.0% | Down 0.5 pts |
+| Months of supply | 2.3 | 3.1 | 1.7 | Up 0.6 |
 
 ## What this means if you're selling
 
-Sellers are still getting strong prices here, with homes closing at an average of 98.3% of list price, which means buyers are not paying much above ask but sellers are not leaving much on the table either. Fourteen days to a sale is fast enough that well priced homes are not sitting. The uptick in supply to 3.1 months does give buyers a little more room to breathe than they had last year, so pricing carefully from the start matters more than it did in 2025.
+Prices in Issaquah are meaningfully higher than they were a year ago, so if you have been thinking about timing a sale, the numbers are working in your favor. Homes are moving in under three weeks on average, which tells you there is still real demand out there. That said, 2.3 months of supply means buyers have a bit more to choose from than they did last year, so pricing the home accurately from day one matters more than it did.
 
 ## What this means if you're buying
 
-With 3.1 months of supply on the market, Issaquah is not as tight as it was a year ago when supply sat at 2.0 months, and that extra inventory gives you more options and a bit more negotiating room. That said, homes are still moving in a median of 14 days, so you cannot take a slow approach if something fits. The median sale price of $1.62 million reflects where this market is sitting right now, and homes are generally closing very close to list, so lowball offers are unlikely to land.
+With 2.3 months of supply and homes selling at 97.5% of list price, Issaquah is not a market where you have a lot of room to lowball. Nineteen days on market is short, so when something fits your criteria you will want to be ready to move. The slight increase in supply compared to last year does mean you are less likely to be one of ten buyers competing for the same house, which is a real change from where things stood twelve months ago.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value

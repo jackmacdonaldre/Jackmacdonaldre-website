@@ -1,24 +1,24 @@
-# North Bend Home Values & Market Report | Updated November 2026
+# North Bend Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/north-bend/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-In North Bend, the median sale price for single family homes was $1.20 million over the August to October 2026 window, down from $1.32 million in the same 3 month period last year. 36 homes sold, the same count as a year ago, and homes spent a median of 22 days on market compared to 30 days last year. With only 36 sales in this window, the numbers can swing a lot from month to month, so take any single figure as a snapshot rather than a firm direction.
+In North Bend, the median sale price for single family homes was $1.19 million over the September to November 2026 window, down 8.1% from $1.30 million in the same period last year. The number of homes sold held steady at 31, and the median days on market dropped from 41 to 35. With only 31 sales over 3 months, the numbers can swing a lot from window to window, so take these figures as a general read rather than a firm trend.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,199,316 | $1,300,000 | $1,319,998 | Down 9.1% |
-| Homes sold | 36 | 33 | 36 | No change |
-| Median days on market | 22 days | 22 days | 30 days | Down 8 days |
-| Average sale to list price | 98.4% | 98.2% | 99.5% | Down 1.1 pts |
-| Months of supply | 1.7 | 1.8 | 1.4 | Up 0.3 |
+| Median sale price | $1,194,286 | $1,200,000 | $1,300,000 | Down 8.1% |
+| Homes sold | 31 | 35 | 31 | No change |
+| Median days on market | 35 days | 22 days | 41 days | Down 6 days |
+| Average sale to list price | 98.4% | 98.4% | 99.5% | Down 1.1 pts |
+| Months of supply | 1.5 | 1.7 | 1.5 | No change |
 
 ## What this means if you're selling
 
-Homes that sold closed at 98.4% of list price on average, which means pricing accurately matters more than ever. The median price is running below where it was a year ago, so sellers who anchor to 2025 comps may find themselves sitting longer than the 22 day median suggests. Supply sits at 1.7 months, which is still a relatively thin inventory, but buyers here are clearly paying attention to value. Because this is a small market, one or two outlier sales can move the median noticeably in either direction.
+Homes that sold closed at 98.4% of list price on average, which means pricing accurately up front still matters more than leaving room to negotiate down. At 1.5 months of supply, there is not much competition between sellers, but that did not stop buyers from moving reasonably fast at a median 35 days on market. The median price is lower than a year ago, so sellers who bought or last tracked values in 2025 may want to reset their expectations before listing.
 
 ## What this means if you're buying
 
-At 1.7 months of supply, there is not a lot of inventory to choose from in North Bend, so when a well priced home shows up it tends to move, as the 22 day median days on market reflects. Homes are closing at 98.4% of list on average, meaning significant discounts are uncommon but not impossible depending on the property. The median price of $1.20 million is down from $1.32 million in the same window last year, which is worth noting, though with only 36 sales the numbers can swing a lot and that gap may not hold as more data comes in.
+Supply sits at 1.5 months, which is tight and means well priced homes are not sitting around waiting. Buyers are generally landing close to asking, with the average sale coming in at 98.4% of list price. The median sale price of $1.19 million is a meaningful step down from $1.30 million a year ago, though with only 31 sales in the 3 month window, one or two outlier transactions can move that figure noticeably in either direction.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value

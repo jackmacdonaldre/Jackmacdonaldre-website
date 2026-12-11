@@ -1,24 +1,24 @@
-# Redmond Home Values & Market Report | Updated November 2026
+# Redmond Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/redmond/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Redmond single family homes sold at a median price of $1.52 million over the August to October 2026 period, down 10.3% from $1.70 million in the same 3 month window last year. Volume fell too, with 91 homes sold compared to 113 a year ago. Supply has grown to 3.0 months and the median days on market stretched to 28 days, up from 20 last year.
+Redmond single family home sales from September through November 2026 show a median sale price of $1.54 million, down 10.4% from the same 3 month window last year when the median was $1.72 million. 72 homes sold over that stretch, compared to 101 a year ago, and the typical home sat on the market for 33 days versus 20 days the prior year. Supply has grown too, with 2.9 months of inventory now against 1.2 months a year ago.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,524,131 | $1,542,500 | $1,700,000 | Down 10.3% |
-| Homes sold | 91 | 92 | 113 | Down 19.5% |
-| Median days on market | 28 days | 28 days | 20 days | Up 8 days |
-| Average sale to list price | 97.3% | 97.8% | 98.2% | Down 0.9 pts |
-| Months of supply | 3.0 | 3.1 | 1.7 | Up 1.3 |
+| Median sale price | $1,544,080 | $1,512,500 | $1,722,500 | Down 10.4% |
+| Homes sold | 72 | 90 | 101 | Down 28.7% |
+| Median days on market | 33 days | 29 days | 20 days | Up 13 days |
+| Average sale to list price | 96.4% | 97.2% | 98.0% | Down 1.6 pts |
+| Months of supply | 2.9 | 2.9 | 1.2 | Up 1.7 |
 
 ## What this means if you're selling
 
-A year ago Redmond sellers had 1.7 months of supply working in their favor; now there is 3.0 months of inventory, which means buyers have more choices and less urgency. Homes are still selling, but the average sale came in at 97.3% of list price, so aggressive pricing tends to leave money on the table rather than spark a bidding war. With 28 days as the median time to an accepted offer, sellers should expect to be patient and price carefully from day one.
+Sellers in Redmond are working in a slower environment than they were a year ago. Fewer buyers are transacting, homes are taking longer to move, and prices have come down meaningfully. The average home is closing at 96.4% of list price, so there is some room for negotiation on the buyer side, and pricing precisely from the start matters more than it did when supply was tight. Realistic expectations on both price and timeline will serve you better than holding out for last year's numbers.
 
 ## What this means if you're buying
 
-More supply and a 10.3% drop in median price compared to last year means Redmond is a more workable market for buyers than it was in 2025. At 3.0 months of supply you are not in a rush the way you would have been at 1.7 months, and the typical home is selling at 97.3% of list, so there is some room to negotiate. Twenty eight days on market as a median tells you most homes are not flying off in a weekend, which gives you time to do proper due diligence.
+With 2.9 months of supply and 33 median days on the market, buyers in Redmond have more room to breathe than they did a year ago. The 96.4% sale to list ratio means homes are generally selling a bit below asking, which gives you a real opportunity to negotiate. Prices are down 10.4% from a year ago, so the entry point is more accessible than it recently has been. This is a window where being deliberate and patient tends to work in your favor.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value

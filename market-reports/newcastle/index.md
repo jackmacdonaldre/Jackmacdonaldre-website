@@ -1,24 +1,24 @@
-# Newcastle Home Values & Market Report | Updated November 2026
+# Newcastle Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/newcastle/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Newcastle single family home sales ran 27 transactions over the August through October 2026 period, down from 54 in the same 3 month window last year. The median sale price came in at $1.55 million, about 2.7% below the $1.59 million recorded a year ago. Homes averaged 35 days on market, and months of supply has grown to 3.1, up from 1.6 last year.
+Newcastle single family home sales ran 29 transactions over the September through November 2026 window, with a median sale price of $1.51 million, down 4.8% from the same 3 month period last year when 55 homes sold at a median of $1.58 million. Homes are sitting longer too, a median of 76 days on market compared to 38 days a year ago. Supply has grown to 2.5 months, up from 1.4 months last year.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,549,114 | $1,782,500 | $1,592,500 | Down 2.7% |
-| Homes sold | 27 | 40 | 54 | Down 50.0% |
-| Median days on market | 35 days | 29 days | 38 days | Down 3 days |
-| Average sale to list price | 98.7% | 97.7% | 97.9% | Up 0.8 pts |
-| Months of supply | 3.1 | 2.8 | 1.6 | Up 1.5 |
+| Median sale price | $1,509,099 | $1,600,000 | $1,585,000 | Down 4.8% |
+| Homes sold | 29 | 27 | 55 | Down 47.3% |
+| Median days on market | 76 days | 36 days | 38 days | Up 38 days |
+| Average sale to list price | 98.0% | 98.7% | 98.4% | Down 0.4 pts |
+| Months of supply | 2.5 | 3.2 | 1.4 | Up 1.1 |
 
 ## What this means if you're selling
 
-With twice the inventory relative to demand compared to a year ago, buyers have more options and less urgency, which shows up in that modest price dip. Homes are still selling close to list at 98.7%, so realistic pricing is getting rewarded. If you price to where the market actually is rather than where it was in 2025, you can still move a home in roughly 35 days.
+With 76 median days on market and only 29 sales over the last 3 months, buyers are taking their time and there are fewer of them than there were a year ago. Homes are still closing close to asking, at 98.0% of list price on average, so realistic pricing still gets you there. The price softness of 4.8% year over year tells you that if you overprice, buyers will simply wait.
 
 ## What this means if you're buying
 
-Newcastle has shifted meaningfully toward buyers over this 3 month period, with 3.1 months of supply giving you more room to be selective than the 1.6 months buyers faced a year ago. Sellers are landing at 98.7% of list on average, so deep discounts are not the norm, but you are not fighting the same competition either. This is a good window to take your time and negotiate thoughtfully.
+At 2.5 months of supply and 76 median days on market, you have more room to think than buyers did a year ago when supply sat at 1.4 months. The median sale price of $1.51 million is down 4.8% from a year ago, which is a real shift in a market at this price point. That said, homes are still selling at 98.0% of list, so sellers are not in distress, they are just pricing more carefully now.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value

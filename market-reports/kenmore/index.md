@@ -1,24 +1,24 @@
-# Kenmore Home Values & Market Report | Updated November 2026
+# Kenmore Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/kenmore/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Kenmore single family homes sold at a median price of $1.09 million over the August to October 2026 period, down from $1.17 million during the same 3 month window last year. Forty three homes changed hands, compared to 59 a year ago, and supply has grown to 3.6 months from 2.3 months. Homes are still moving in a median of 20 days, and sellers are getting 98.2% of their list price on average.
+Kenmore single family homes sold at a median price of $1.14 million from September through November 2026, essentially flat compared to $1.15 million over the same 3 month stretch last year. 43 homes changed hands, up slightly from 42, and sellers received an average of 97.6% of their list price. Homes sat on the market a median of 36 days, up from 24 days a year ago, with supply holding at 2.6 months.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,089,379 | $1,027,500 | $1,169,000 | Down 6.8% |
-| Homes sold | 43 | 52 | 59 | Down 27.1% |
-| Median days on market | 20 days | 18 days | 23 days | Down 3 days |
-| Average sale to list price | 98.2% | 98.6% | 98.5% | Down 0.3 pts |
-| Months of supply | 3.6 | 3.1 | 2.3 | Up 1.3 |
+| Median sale price | $1,140,820 | $1,090,000 | $1,150,000 | Down 0.8% |
+| Homes sold | 43 | 42 | 42 | Up 2.4% |
+| Median days on market | 36 days | 20 days | 24 days | Up 12 days |
+| Average sale to list price | 97.6% | 98.2% | 98.9% | Down 1.3 pts |
+| Months of supply | 2.6 | 3.7 | 2.5 | Up 0.1 |
 
 ## What this means if you're selling
 
-Prices in Kenmore are off about 6.8% from where they were a year ago, so setting the right list price matters more than it did. Buyers have more choices now, with 3.6 months of supply versus 2.3 months last fall, which means overpriced listings are easier to overlook. The good news is that homes priced well are still selling in around 20 days and landing close to full asking at 98.2% of list.
+Prices in Kenmore have held their ground year over year, which is a reasonable place to be. The bigger shift is time on market: 36 days now versus 24 days a year ago, so sellers should expect a longer process and price carefully from the start. At 97.6% of list price on average, buyers are negotiating some but not dramatically. Setting realistic expectations upfront will matter more than it did a year ago.
 
 ## What this means if you're buying
 
-More supply and softer prices give buyers in Kenmore a bit more room than they had a year ago. With 3.6 months of inventory, you are less likely to face the same urgency that defined this area in prior years. That said, well priced homes are still going under contract in about 20 days, so being prepared to move is still important.
+With 2.6 months of supply and 43 homes sold over the last 3 months, Kenmore is not flooded with inventory but it is giving buyers more breathing room than a year ago. Homes are sitting longer at a median of 36 days, which creates more space to do your due diligence without immediately losing out. Sellers are still getting close to their asking price at 97.6% on average, so significant discounts are not the norm, but the window for a thoughtful offer has widened.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value

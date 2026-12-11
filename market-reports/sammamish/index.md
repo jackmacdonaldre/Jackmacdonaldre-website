@@ -1,24 +1,24 @@
-# Sammamish Home Values & Market Report | Updated November 2026
+# Sammamish Home Values & Market Report | Updated December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/sammamish/
-Updated: November 2026. Data window: August to October 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
+Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
 
-Sammamish single family home sales from August through October 2026 show a median sale price of $1.48 million, down 10.2% from the same 3 month window last year when the median was $1.65 million. 155 homes sold over the period, compared to 173 a year ago. Supply has grown notably, with months of supply at 2.9 versus 1.3 last year, and homes are sitting about a month before selling.
+Sammamish single family home sales from September through November 2026 show a median sale price of $1.52 million across 143 sales, down 9.5% from the same 3 month window last year when the median was $1.68 million. Homes are sitting on the market a median of 36 days, up from 29 days a year ago, and supply has grown to 2.1 months compared to 1.0 month last year. Sellers are landing about 96.3% of their list price on average.
 
-| Metric | Aug to Oct 2026 | Last month's window | Last year | Change vs last year |
+| Metric | Sep to Nov 2026 | Last month's window | Last year | Change vs last year |
 | --- | --- | --- | --- | --- |
-| Median sale price | $1,481,655 | $1,600,000 | $1,650,000 | Down 10.2% |
-| Homes sold | 155 | 158 | 173 | Down 10.4% |
-| Median days on market | 32 days | 25 days | 31 days | Up 1 day |
-| Average sale to list price | 96.7% | 96.6% | 97.5% | Down 0.8 pts |
-| Months of supply | 2.9 | 3.7 | 1.3 | Up 1.6 |
+| Median sale price | $1,516,597 | $1,472,500 | $1,675,000 | Down 9.5% |
+| Homes sold | 143 | 153 | 143 | No change |
+| Median days on market | 36 days | 32 days | 29 days | Up 7 days |
+| Average sale to list price | 96.3% | 96.7% | 97.8% | Down 1.6 pts |
+| Months of supply | 2.1 | 2.8 | 1.0 | Up 1.1 |
 
 ## What this means if you're selling
 
-Sellers in Sammamish are working with less leverage than they had a year ago. The average home is selling at 96.7% of list price, so pricing accurately from the start matters more than it used to. With 32 median days on market and more competition from other listings, a home that is overpriced will sit and go stale before buyers come back around.
+Pricing carefully matters more than it did a year ago. With 2.1 months of supply and a median of 36 days on market, buyers have more options and more time to think, which shows up in that 96.3% sale to list ratio. A home priced to reflect where the market actually is today, not where it was in 2025, will draw more serious attention. Chasing the 2025 numbers is likely to cost you more time on market than the gap is worth.
 
 ## What this means if you're buying
 
-Buyers have more room to work with here than they did a year ago. Supply at 2.9 months is still not a lot, but it is more than double what it was in the same period last year, which means you are less likely to be rushed into a decision. Homes are generally closing near 96.7% of list price, so there is some negotiating room, though well priced properties are still moving within about a month.
+Sammamish has shifted noticeably in your favor over the past year. Supply has doubled from 1.0 to 2.1 months and the median price is down 9.5% from a year ago, which means you have more homes to consider and less pressure to act before you are ready. At 96.3% sale to list, some sellers are accepting less than asking, though not dramatically so. With 143 sales in the period, there is enough activity that well priced homes are still moving.
 
 Curious what your home would sell for right now? https://jackmacdonaldre.com/contact/?interest=home-value
