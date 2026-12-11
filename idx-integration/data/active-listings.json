@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:59:27.672Z",
+  "generatedAt": "2026-12-11T23:46:17.204Z",
   "count": 3,
   "listings": [
     {
@@ -283,7 +283,7 @@
       "threeQuarterBaths": 1,
       "totalBaths": 5,
       "unitNumber": "C",
-      "viewCount": 260,
+      "viewCount": 262,
       "vtCount": 0,
       "yearBuilt": 2026,
       "zipcode": "98027",
@@ -515,7 +515,7 @@
       "countyID": 406,
       "countyName": "King",
       "dateAdded": "2026-11-19T01:12:56+00:00",
-      "dateModified": "2026-11-19T23:32:10+00:00",
+      "dateModified": "2026-12-11T22:52:11+00:00",
       "detailsURL": "b045/2604821",
       "detailsUrlSlug": "10668-SE-170th-Place-Renton-98055",
       "displayAddress": "y",
@@ -731,6 +731,21 @@
       "listingPrice": "$1,059,800",
       "longitude": -122.198721,
       "mediaData": {
+        "oh": [
+          {
+            "id": "164471031",
+            "text": "",
+            "starts": "2026-12-12T13:30:00+00:00",
+            "expires": "2026-12-12T15:30:00+00:00",
+            "virtualLink": null,
+            "virtualText": null,
+            "dateModified": "2026-12-11T22:55:36+00:00",
+            "freeFormDate": "December 12th, 2026",
+            "freeFormTime": "1:30 pm to 3:30 pm",
+            "listingID": "2604821",
+            "startTime": 1797082200
+          }
+        ],
         "vt": [
           {
             "id": "vtURL",
@@ -742,7 +757,7 @@
       },
       "mlsPhotoCount": 39,
       "mlsPtID": 1,
-      "ohCount": 0,
+      "ohCount": 1,
       "parentPtID": 1,
       "partialBaths": 2,
       "price": 1059800,
@@ -1008,7 +1023,7 @@
       "countyID": 406,
       "countyName": "King",
       "dateAdded": "2026-11-05T21:21:26+00:00",
-      "dateModified": "2026-11-13T20:09:12+00:00",
+      "dateModified": "2026-12-11T22:52:11+00:00",
       "detailsURL": "b045/2601370",
       "detailsUrlSlug": "10667-SE-170th-Place-Renton-98055",
       "displayAddress": "y",
@@ -1194,6 +1209,21 @@
       "listingPrice": "$1,049,800",
       "longitude": -122.198729,
       "mediaData": {
+        "oh": [
+          {
+            "id": "163999406",
+            "text": "",
+            "starts": "2026-12-12T13:30:00+00:00",
+            "expires": "2026-12-12T15:30:00+00:00",
+            "virtualLink": null,
+            "virtualText": null,
+            "dateModified": "2026-12-11T22:55:36+00:00",
+            "freeFormDate": "December 12th, 2026",
+            "freeFormTime": "1:30 pm to 3:30 pm",
+            "listingID": "2601370",
+            "startTime": 1797082200
+          }
+        ],
         "vt": [
           {
             "id": "vtURL",
@@ -1205,7 +1235,7 @@
       },
       "mlsPhotoCount": 33,
       "mlsPtID": 1,
-      "ohCount": 0,
+      "ohCount": 1,
       "parentPtID": 1,
       "partialBaths": 2,
       "price": 1049800,
