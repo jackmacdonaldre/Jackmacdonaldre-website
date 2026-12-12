@@ -953,8 +953,10 @@
       "topic": "An Executor's First 30 Days: Getting a Washington House Ready to Sell",
       "city": "Bellevue",
       "type": "seller_guide",
-      "status": "queued",
-      "added": "2026-11-20"
+      "status": "published",
+      "added": "2026-11-20",
+      "published_slug": "an-executor-s-first-30-days-getting-a-washington-house-ready-to-sell",
+      "published_date": "2026-12-12"
     },
     {
       "topic": "Issaquah Home Values: How Location Inside Issaquah Changes Price",
