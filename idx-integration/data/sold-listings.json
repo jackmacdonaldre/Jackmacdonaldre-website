@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:55:56.384Z",
+  "generatedAt": "2026-12-14T14:35:10.942Z",
   "count": 121,
   "listings": [
     {
@@ -1124,7 +1124,7 @@
       "subdivision": "First Hill",
       "threeQuarterBaths": 1,
       "totalBaths": 4,
-      "viewCount": 60,
+      "viewCount": 61,
       "vtCount": 0,
       "yearBuilt": 1955,
       "zipcode": "98040",
@@ -14275,7 +14275,7 @@
       "threeQuarterBaths": 0,
       "totalBaths": 2,
       "unitNumber": "10B",
-      "viewCount": 15,
+      "viewCount": 16,
       "vtCount": 0,
       "yearBuilt": 2025,
       "zipcode": "98146",
@@ -26662,7 +26662,7 @@
       "threeQuarterBaths": 2,
       "totalBaths": 4,
       "unitNumber": "A-2",
-      "viewCount": 10,
+      "viewCount": 11,
       "vtCount": 0,
       "yearBuilt": 2024,
       "zipcode": "98108",
@@ -29017,7 +29017,7 @@
       "streetNumber": "6755",
       "subdivision": "Ballard",
       "totalBaths": 0,
-      "viewCount": 9,
+      "viewCount": 10,
       "vtCount": 0,
       "yearBuilt": 1903,
       "zipcode": "98117",
