@@ -9,3 +9,8 @@
 # Services page retired; its content now lives on Sell, Team and Home (2026-11-06)
 /services/*  /sell/  301!
 /services    /sell/  301!
+# Old broken social links Google found in Oct 2026 (fixed at the source Nov 20); send them to the real profiles
+/Facebook   https://www.facebook.com/jack.macdonald.31521301/   301!
+/Instagram  https://www.instagram.com/jackmacdonaldre/   301!
+/LinkedIn   https://www.linkedin.com/in/jackmacdonaldrealestate/   301!
+/Compass    https://www.compass.com/agents/jack-macdonald/   301!
