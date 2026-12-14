@@ -29,7 +29,7 @@ Area guide: https://jackmacdonaldre.com/areas/bellevue/
 
 * * *
 
-# Bellevue Home Values & Market Report | Updated December 2026
+# Bellevue Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/bellevue/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
@@ -1720,7 +1720,7 @@ Area guide: https://jackmacdonaldre.com/areas/redmond/
 
 * * *
 
-# Redmond Home Values & Market Report | Updated December 2026
+# Redmond Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/redmond/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
@@ -2620,7 +2620,7 @@ Area guide: https://jackmacdonaldre.com/areas/kirkland/
 
 * * *
 
-# Kirkland Home Values & Market Report | Updated December 2026
+# Kirkland Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/kirkland/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
@@ -3722,7 +3722,7 @@ Area guide: https://jackmacdonaldre.com/areas/issaquah/
 
 * * *
 
-# Issaquah Home Values & Market Report | Updated December 2026
+# Issaquah Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/issaquah/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
@@ -4197,7 +4197,7 @@ Area guide: https://jackmacdonaldre.com/areas/sammamish/
 
 * * *
 
-# Sammamish Home Values & Market Report | Updated December 2026
+# Sammamish Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/sammamish/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
@@ -4702,7 +4702,7 @@ Area guide: https://jackmacdonaldre.com/areas/woodinville/
 
 * * *
 
-# Woodinville Home Values & Market Report | Updated December 2026
+# Woodinville Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/woodinville/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
@@ -4825,7 +4825,7 @@ Area guide: https://jackmacdonaldre.com/areas/bothell/
 
 * * *
 
-# Bothell Home Values & Market Report | Updated December 2026
+# Bothell Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/bothell/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
@@ -4964,7 +4964,7 @@ Area guide: https://jackmacdonaldre.com/areas/kenmore/
 
 * * *
 
-# Kenmore Home Values & Market Report | Updated December 2026
+# Kenmore Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/kenmore/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
@@ -5083,7 +5083,7 @@ Area guide: https://jackmacdonaldre.com/areas/newcastle/
 
 * * *
 
-# Newcastle Home Values & Market Report | Updated December 2026
+# Newcastle Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/newcastle/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
@@ -5289,7 +5289,7 @@ Area guide: https://jackmacdonaldre.com/areas/renton/
 
 * * *
 
-# Renton Home Values & Market Report | Updated December 2026
+# Renton Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/renton/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
@@ -5406,7 +5406,7 @@ Area guide: https://jackmacdonaldre.com/areas/north-bend/
 
 * * *
 
-# North Bend Home Values & Market Report | Updated December 2026
+# North Bend Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/north-bend/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
@@ -5628,7 +5628,7 @@ Area guide: https://jackmacdonaldre.com/areas/fall-city/
 
 * * *
 
-# Fall City Home Values & Market Report | Updated December 2026
+# Fall City Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/fall-city/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
@@ -5761,7 +5761,7 @@ Area guide: https://jackmacdonaldre.com/areas/carnation/
 
 * * *
 
-# Carnation Home Values & Market Report | Updated December 2026
+# Carnation Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/carnation/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
@@ -5797,7 +5797,7 @@ Area guide: https://jackmacdonaldre.com/areas/shoreline/
 
 * * *
 
-# Shoreline Home Values & Market Report | Updated December 2026
+# Shoreline Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/shoreline/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
@@ -7285,9 +7285,9 @@ About the author: Jack Macdonald grew up in Bellevue and helps buyers and seller
 
 * * *
 
-# Selling a House in Probate in Washington: How the Timeline Works
+# Selling a House in Probate in Washington State: How the Timeline Works
 
-> The order of events when selling a house in probate in Washington: letters, nonintervention powers, court approval, the creditor window, and listing vs closing.
+> How selling a house in probate works in Washington State, step by step: letters, nonintervention powers, court approval, the creditor window, and listing vs closing.
 
 Author: Jack Macdonald, REALTOR, Macdonald Group of Compass, Bellevue WA
 Published: October 20, 2026

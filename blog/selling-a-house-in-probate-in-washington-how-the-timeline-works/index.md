@@ -1,6 +1,6 @@
-# Selling a House in Probate in Washington: How the Timeline Works
+# Selling a House in Probate in Washington State: How the Timeline Works
 
-> The order of events when selling a house in probate in Washington: letters, nonintervention powers, court approval, the creditor window, and listing vs closing.
+> How selling a house in probate works in Washington State, step by step: letters, nonintervention powers, court approval, the creditor window, and listing vs closing.
 
 Author: Jack Macdonald, REALTOR, Macdonald Group of Compass, Bellevue WA
 Published: October 20, 2026
