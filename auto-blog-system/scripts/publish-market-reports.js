@@ -160,7 +160,7 @@ async function main() {
     const commentary = await commentaryFor(s);
     checks.push(`${area.name}: ${commentary.numbersChecked} numbers verified (${commentary.method === "ai" ? "AI copy" : "template copy"})`);
     state.areas[area.slug] = {
-      title: `${area.name} Home Values & Market Report | Updated ${monthLabel}`,
+      title: `${area.name} Median Home Price & Market Report | ${monthLabel}`,
       updatedDate: today,
       updatedMonth: monthLabel,
       dataEnd: s.cur.end,

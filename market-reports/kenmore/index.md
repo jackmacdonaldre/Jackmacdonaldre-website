@@ -1,4 +1,4 @@
-# Kenmore Home Values & Market Report | Updated December 2026
+# Kenmore Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/kenmore/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.

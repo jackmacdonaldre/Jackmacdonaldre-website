@@ -430,7 +430,7 @@ function buildReportPage(rep, allPosts) {
   const body = `<main class="page"><div class="narrow">
 ${breadcrumbHtml(crumbs)}
 <div class="kicker" style="margin-top: var(--space-6);">Market report &middot; Updated ${escapeHtml(info.updatedMonth)}</div>
-<h1 style="margin: var(--space-2) 0 var(--space-4); font-size: clamp(32px, 4.4vw, 50px); line-height: 1.12;">${escapeHtml(area.name)} Home Values &amp; Market Report</h1>
+<h1 style="margin: var(--space-2) 0 var(--space-4); font-size: clamp(32px, 4.4vw, 50px); line-height: 1.12;">${escapeHtml(area.name)} Median Home Price &amp; Market Report</h1>
 <p style="font-size: 19px; line-height: 1.7;">${escapeHtml(c.summary)}</p>
 <h2 style="margin-top: var(--space-8);">${escapeHtml(M.windowLabel(stats.cur))} at a glance</h2>
 ${reportTable(stats)}

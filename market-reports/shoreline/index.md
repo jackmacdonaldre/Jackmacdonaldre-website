@@ -1,4 +1,4 @@
-# Shoreline Home Values & Market Report | Updated December 2026
+# Shoreline Median Home Price & Market Report | December 2026
 
 Web page: https://jackmacdonaldre.com/market-reports/shoreline/
 Updated: December 2026. Data window: September to November 2026 (rolling 3 months, single family homes). Source: Redfin Data Center.
