@@ -962,8 +962,10 @@
       "topic": "Issaquah Home Values: How Location Inside Issaquah Changes Price",
       "city": "Issaquah",
       "type": "seller_guide",
-      "status": "queued",
-      "added": "2026-11-20"
+      "status": "published",
+      "added": "2026-11-20",
+      "published_slug": "issaquah-home-values-how-location-inside-issaquah-changes-price",
+      "published_date": "2026-12-15"
     },
     {
       "topic": "Selling Your Home in Winter on the Eastside: What Actually Works",
