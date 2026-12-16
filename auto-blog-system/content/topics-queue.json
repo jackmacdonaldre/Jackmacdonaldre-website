@@ -971,11 +971,13 @@
       "topic": "Selling Your Home in Winter on the Eastside: What Actually Works",
       "city": "Bellevue",
       "type": "seller_guide",
-      "status": "queued",
+      "status": "published",
       "added": "2026-11-20",
       "areas": [
         "eastside"
-      ]
+      ],
+      "published_slug": "selling-your-home-in-winter-on-the-eastside-what-actually-works",
+      "published_date": "2026-12-16"
     },
     {
       "topic": "Bothell Home Values: Why Two Similar Houses Sell for Different Prices",
