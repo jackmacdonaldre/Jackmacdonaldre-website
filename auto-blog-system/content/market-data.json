@@ -3,7 +3,7 @@
  "sourceUrl": "https://www.redfin.com/news/data-center/",
  "downloadUrl": "https://redfin-public-data.s3.us-west-2.amazonaws.com/redfin_data_center/property_types/monthly/all_cities.csv",
  "redfinLastUpdated": "2026-12-03",
- "fetchedAt": "2026-12-11T07:33:08.947Z",
+ "fetchedAt": "2026-12-17T19:27:29.304Z",
  "areas": {
   "bellevue": {
    "name": "Bellevue",
