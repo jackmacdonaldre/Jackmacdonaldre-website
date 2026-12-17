@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:38:49.261Z",
+  "generatedAt": "2026-12-17T16:44:26.637Z",
   "count": 120,
   "listings": [
     {
@@ -3010,7 +3010,7 @@
       "countyID": 406,
       "countyName": "King",
       "dateAdded": "2026-06-25T19:58:42+00:00",
-      "dateModified": "2026-09-17T23:50:11+00:00",
+      "dateModified": "2026-12-17T12:03:24+00:00",
       "detailsURL": "b045/2535319",
       "detailsUrlSlug": "14009-145th-Avenue-SE-Renton-98059",
       "displayAddress": "y",
@@ -21837,7 +21837,7 @@
       "threeQuarterBaths": 0,
       "totalBaths": 1,
       "unitNumber": "B",
-      "viewCount": 42,
+      "viewCount": 43,
       "vtCount": 0,
       "yearBuilt": 1926,
       "zipcode": "98199",
