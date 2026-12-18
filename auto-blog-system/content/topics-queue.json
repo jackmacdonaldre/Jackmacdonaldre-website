@@ -983,8 +983,10 @@
       "topic": "Bothell Home Values: Why Two Similar Houses Sell for Different Prices",
       "city": "Bothell",
       "type": "seller_guide",
-      "status": "queued",
-      "added": "2026-11-20"
+      "status": "published",
+      "added": "2026-11-20",
+      "published_slug": "bothell-home-values-why-two-similar-houses-sell-for-different-prices",
+      "published_date": "2026-12-18"
     },
     {
       "topic": "When Siblings Inherit a House Together: How to Decide What to Do With It",
