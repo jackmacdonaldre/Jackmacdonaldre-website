@@ -992,11 +992,13 @@
       "topic": "When Siblings Inherit a House Together: How to Decide What to Do With It",
       "city": "Bellevue",
       "type": "seller_guide",
-      "status": "queued",
+      "status": "published",
       "added": "2026-11-20",
       "areas": [
         "eastside"
-      ]
+      ],
+      "published_slug": "when-siblings-inherit-a-house-together-how-to-decide-what-to-do-with-it",
+      "published_date": "2026-12-21"
     },
     {
       "topic": "Selling an Older Eastside Home As Is or Updating First: How to Decide",
