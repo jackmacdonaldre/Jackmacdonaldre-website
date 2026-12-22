@@ -4,6 +4,7 @@ const { cleanText, cleanHtml } = require("./no-dashes");
 const { factCheckArticle } = require("./fact-check");
 const { classifyTopic } = require("./taxonomy");
 const { loadPosts } = require("./posts-data");
+const { skipReason } = require("./publish-limits");
 
 const ANTHROPIC_API_KEY = process.env.ANTHROPIC_API_KEY;
 if (!ANTHROPIC_API_KEY) {
@@ -35,15 +36,12 @@ if (!fs.existsSync(POSTS_DATA_PATH)) {
 }
 const existingFileText = fs.readFileSync(POSTS_DATA_PATH, "utf8");
 
-// Backup run (a few hours after the main run): only publish if today's post
-// is missing, e.g. because the Anthropic API was down during the main run.
-const today = new Date().toISOString().split("T")[0];
-// Monthly market update posts don't count: they publish on their own schedule.
-const regularPostToday = loadPosts().some((p) => p.publishedDate === today && p.topic !== "market-reports");
-if ((process.env.CATCHUP_RUN === "true" || process.env.GITHUB_EVENT_NAME === "schedule") && regularPostToday) {
-  // Scheduled runs never publish twice in one day (GitHub often starts them hours late,
-  // after a manual run already published). Manual runs always publish.
-  console.log("Scheduled run: today's post is already live, nothing to do.");
+// Scheduled runs publish at most 3 posts a week and never two back to back
+// (see publish-limits.js). Manual runs always publish.
+const scheduledRun = process.env.CATCHUP_RUN === "true" || process.env.GITHUB_EVENT_NAME === "schedule";
+const skip = scheduledRun ? skipReason(loadPosts()) : null;
+if (skip) {
+  console.log(`Scheduled run: ${skip}, nothing to do.`);
   process.exit(0);
 }
 const slug = slugify(nextTopic.topic);
