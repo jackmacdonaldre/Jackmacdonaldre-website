@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:40:24.253Z",
+  "generatedAt": "2026-12-23T19:10:39.592Z",
   "count": 3,
   "listings": [
     {
@@ -283,7 +283,7 @@
       "threeQuarterBaths": 1,
       "totalBaths": 5,
       "unitNumber": "C",
-      "viewCount": 267,
+      "viewCount": 269,
       "vtCount": 0,
       "yearBuilt": 2026,
       "zipcode": "98027",
@@ -892,7 +892,7 @@
         ],
         "fireplacesMain": "1",
         "listAgentEmail": "stephen@stephenmacdonald.com",
-        "standardStatus": "Active",
+        "standardStatus": "Pending",
         "bathsFullGarage": "0",
         "bathsHalfGarage": "0",
         "excludedItemsYN": "no",
@@ -1008,7 +1008,7 @@
       "countyID": 406,
       "countyName": "King",
       "dateAdded": "2026-11-05T21:21:26+00:00",
-      "dateModified": "2026-12-17T16:58:11+00:00",
+      "dateModified": "2026-12-23T18:03:11+00:00",
       "detailsURL": "b045/2601370",
       "detailsUrlSlug": "10667-SE-170th-Place-Renton-98055",
       "displayAddress": "y",
@@ -1218,7 +1218,7 @@
         "label": "Price",
         "field": "listingPrice"
       },
-      "propStatus": "Active",
+      "propStatus": "Pending Inspection",
       "propSubType": "Single Family Residence",
       "propType": "Residential",
       "remarksConcat": "Welcome to this exceptional single-family home, thoughtfully designed for modern living. The first floor boasts a bright and airy great room, featuring a kitchen with island seating, a dining area, and a cozy family room with a fireplace, creating a perfect space for everyday living and entertaining. You’ll also find a convenient ¾ bathroom, a bedroom/office, a walk-in pantry, and a mudroom off the garage for added functionality. Upstairs, relax in the spacious primary en-suite, offering serene views of nature. The second floor also includes three additional bedrooms, a full bathroom, a bonus room, and a thoughtfully placed laundry room. The expansive backyard is ideal for outdoor games and gatherings, complemented by a charming, uncovered patio for relaxing outdoors. This home is equipped with A/C, a 2-car garage, and is located in a lovely community.",
