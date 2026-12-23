@@ -1016,8 +1016,10 @@
       "topic": "Bellevue Home Values: What Makes One Neighborhood Sell for More Than Another",
       "city": "Bellevue",
       "type": "seller_guide",
-      "status": "queued",
-      "added": "2026-11-20"
+      "status": "published",
+      "added": "2026-11-20",
+      "published_slug": "bellevue-home-values-what-makes-one-neighborhood-sell-for-more-than-another",
+      "published_date": "2026-12-23"
     },
     {
       "topic": "Kenmore WA Neighborhood Guide: An Honest Look for Buyers",
