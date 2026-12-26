@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:26:41.982Z",
+  "generatedAt": "2026-12-26T11:08:31.481Z",
   "count": 3,
   "listings": [
     {
@@ -283,7 +283,7 @@
       "threeQuarterBaths": 1,
       "totalBaths": 5,
       "unitNumber": "C",
-      "viewCount": 272,
+      "viewCount": 273,
       "vtCount": 0,
       "yearBuilt": 2026,
       "zipcode": "98027",
@@ -769,7 +769,7 @@
       "subdivision": "Benson Hill",
       "threeQuarterBaths": 1,
       "totalBaths": 3,
-      "viewCount": 25,
+      "viewCount": 26,
       "vtCount": 1,
       "yearBuilt": 2026,
       "zipcode": "98055",
@@ -1232,7 +1232,7 @@
       "subdivision": "Renton",
       "threeQuarterBaths": 2,
       "totalBaths": 3,
-      "viewCount": 27,
+      "viewCount": 28,
       "vtCount": 1,
       "yearBuilt": 2026,
       "zipcode": "98055",
