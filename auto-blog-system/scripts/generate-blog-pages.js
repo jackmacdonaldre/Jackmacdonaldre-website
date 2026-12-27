@@ -56,6 +56,50 @@ function loadJson(file, fallback) {
   try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch (e) { return fallback; }
 }
 
+// ---------- photos (Jack's own listing photos, house numbers blurred) ----------
+// content/photo-library.json: [{ pool, src, thumb, alt }]. A post uses photos from
+// its own city pool when one exists, otherwise the general pool. Photos carry no
+// captions and no "sold by me" claims; they are there so pages are not bare text.
+const PHOTOS = loadJson(path.join(__dirname, "..", "content", "photo-library.json"), []);
+function hashStr(s) { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; }
+function photoPool(areaSlug) {
+  const own = PHOTOS.filter((x) => x.pool === areaSlug);
+  if (own.length >= 2) return [...own, ...PHOTOS.filter((x) => x.pool === "general")];
+  return areaSlug === "eastside" ? PHOTOS : PHOTOS.filter((x) => x.pool === "general");
+}
+function pickPhotos(seed, areaSlug, n) {
+  const pool = photoPool(areaSlug);
+  if (!pool.length) return [];
+  const start = hashStr(seed) % pool.length;
+  const out = [];
+  for (let i = 0; i < Math.min(n, pool.length); i++) out.push(pool[(start + i * 7) % pool.length]);
+  return [...new Set(out)];
+}
+// Outside shots only, for market report and area page heroes (Jack wants a house on every page).
+const EXTERIOR_RE = /exterior|farmhouse|rambler|acreage|yard|deck|patio|windows-dusk/;
+function pickExterior(seed, areaSlug) {
+  const ext = PHOTOS.filter((x) => EXTERIOR_RE.test(x.src));
+  const own = ext.filter((x) => x.pool === areaSlug);
+  const pool = own.length ? own : ext.filter((x) => x.pool === "general" || x.pool === "sammamish");
+  return pool.length ? pool[hashStr(seed) % pool.length] : null;
+}
+function photoTag(ph, { eager = false, ratio = "3 / 2", radius = "4px", extra = "" } = {}) {
+  return `<img src="${ph.src}" srcset="${ph.thumb} 720w, ${ph.src} 1600w" sizes="(max-width: 760px) 100vw, 760px" alt="${escapeHtml(ph.alt)}" width="1600" height="1067" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" style="display: block; width: 100%; height: auto; aspect-ratio: ${ratio}; object-fit: cover; border-radius: ${radius};${extra}">`;
+}
+// Drops photos into the article body before the 3rd and 5th h2 so long posts are not a wall of text.
+function withInlinePhotos(html, photos) {
+  if (!photos.length) return html;
+  let count = 0, used = 0;
+  return html.replace(/<h2[\s>]/g, (m) => {
+    count++;
+    if ((count === 3 || count === 5) && used < photos.length) {
+      const ph = photos[used++];
+      return `<figure style="margin: var(--space-8) 0;">${photoTag(ph)}</figure>\n${m}`;
+    }
+    return m;
+  });
+}
+
 function tagChips(p) {
   const t = topicBySlug(p.topic);
   return `<div style="margin-bottom: var(--space-3);"><a class="chip topic" href="/blog/topic/${t.slug}/">${escapeHtml(t.name)}</a>${p.areas
@@ -63,11 +107,21 @@ function tagChips(p) {
     .join("")}</div>`;
 }
 
-function postCard(p) {
+function postCard(p, used) {
   const t = topicBySlug(p.topic);
   const areaNames = p.areas.map((a) => areaBySlug(a).name).join(", ");
   const text = `${p.title} ${p.metaDescription} ${areaNames} ${t.name}`.toLowerCase();
+  // Pick a photo from the post's own pool, skipping any already shown on this page.
+  const pool = photoPool(primaryArea(p).slug);
+  let ph = null;
+  if (pool.length) {
+    const start = hashStr(p.slug) % pool.length;
+    for (let i = 0; i < pool.length && !ph; i++) { const c = pool[(start + i) % pool.length]; if (!used || !used.has(c.src)) ph = c; }
+    ph = ph || pool[start];
+    if (used) used.add(ph.src);
+  }
   return `<article class="post-item j-post" data-topic="${t.slug}" data-areas="${p.areas.join(" ")}" data-text="${escapeHtml(text)}">
+${ph ? `<a class="j-photo" href="${postUrl(p)}" tabindex="-1" aria-hidden="true"><img src="${ph.thumb}" alt="" width="720" height="480" loading="lazy" decoding="async"></a>` : ""}
 <div class="j-meta">${formatDate(p.publishedDate)} &middot; ${escapeHtml(t.name)}</div>
 <h2><a class="title" href="${postUrl(p)}">${escapeHtml(p.title)}</a></h2>
 <p>${escapeHtml(p.metaDescription)}</p>
@@ -227,6 +281,8 @@ function buildPostHtml(post, all) {
   const crumbs = postCrumbs(post);
   const related = pickRelated(post, all);
   const area = primaryArea(post);
+  const [hero, ...inline] = pickPhotos(post.slug, area.slug, 3);
+  const shareImage = post.image || (hero ? hero.src : "/assets/nbhd-bellevue.jpg");
   const ld = [
     {
       "@context": "https://schema.org",
@@ -237,7 +293,7 @@ function buildPostHtml(post, all) {
       dateModified: lastmodOf(post),
       author: { "@type": "Person", name: "Jack Macdonald", jobTitle: "REALTOR", url: `${SITE_URL}/about/`, image: `${SITE_URL}/assets/jack-sunset.jpg`, worksFor: { "@type": "RealEstateOrganization", name: "Macdonald Group of Compass" }, sameAs: L.AGENT.sameAs },
       publisher: { "@type": "RealEstateOrganization", name: "Macdonald Group of Compass", url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/assets/MacdonaldGroup_Logo_RGB_MonogramandBrand_Black.png` }, address: L.AGENT.address, telephone: L.AGENT.telephone },
-      image: `${SITE_URL}${post.image || "/assets/nbhd-bellevue.jpg"}`,
+      image: `${SITE_URL}${shareImage}`,
       mainEntityOfPage: { "@type": "WebPage", "@id": SITE_URL + url },
       articleSection: topicBySlug(post.topic).name,
       keywords: post.areas.map((a) => areaBySlug(a).name).join(", "),
@@ -254,15 +310,16 @@ ${breadcrumbHtml(crumbs)}
 <div class="kicker" style="margin: var(--space-2) 0 var(--space-3);">${formatDate(post.publishedDate)}${post.updatedDate && post.updatedDate !== post.publishedDate ? ` &middot; Updated ${formatDate(post.updatedDate)}` : ""}</div>
 <h1 style="margin: 0 0 var(--space-4); font-size: clamp(34px, 4.6vw, 54px); line-height: 1.12;">${escapeHtml(post.title)}</h1>
 <div style="padding-bottom: var(--space-6); border-bottom: 1px solid var(--color-divider); font-size: 13px; line-height: 1.5;">By <a href="/about/">Jack Macdonald</a><br><span style="color: var(--color-neutral-600);">Macdonald Group of Compass</span></div>
+${hero ? `<figure style="margin: var(--space-6) 0 0;">${photoTag(hero, { eager: true })}</figure>` : ""}
 <div style="line-height: 1.75; margin-top: var(--space-6);">
-${stripReviewNote(post.bodyHtml)}
+${withInlinePhotos(stripReviewNote(post.bodyHtml), inline)}
 </div>
 ${buildFaqSection(post.faq)}
 ${moreAboutBox(post, all)}
 ${related.length ? `<h2 style="margin-top: calc(var(--space-8) * 1.1);">Related posts</h2>${smallPostList(related)}` : ""}
 ${nextStep(post)}
 ${partnerBox(post)}</article>`;
-  return L.page({ title: `${post.title} | Jack Macdonald, Macdonald Group`, description: post.metaDescription, path: url, ogType: "article", ld, body, image: post.image || "/assets/nbhd-bellevue.jpg", markdownAlt: true });
+  return L.page({ title: `${post.title} | Jack Macdonald, Macdonald Group`, description: post.metaDescription, path: url, ogType: "article", ld, body, image: shareImage, markdownAlt: true });
 }
 
 // ---------- blog home + filter pages ----------
@@ -351,6 +408,7 @@ const JOURNAL_CSS = `<style>
 .j-post h2{margin:0 0 12px;font-size:clamp(21px,2.1vw,26px);line-height:1.3;font-weight:300;text-wrap:balance}
 .j-post h2 a{color:var(--color-text)}
 .j-post p{margin:0 0 16px;line-height:1.75;font-size:15px;color:#3b3a37;text-wrap:pretty}
+.j-photo{display:block;margin-bottom:18px}.j-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .j-more{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#161616;border-bottom:1px solid #161616;padding-bottom:2px}
 @media(max-width:760px){.j-hero{padding:110px 20px 70px}#post-list{grid-template-columns:1fr}.j-wrap{padding:40px 20px 80px}.j-row{justify-content:flex-start}.j-search{justify-content:flex-start}.j-search input{text-align:left}}
 </style>`;
@@ -366,7 +424,7 @@ function buildListingPage({ posts, allPosts, fixed, area, topic, title, h1, intr
 <main class="j-wrap">
 ${filterBar(fixed ? posts : allPosts, { fixed, area, topic })}
 <section id="post-list" data-fixed="${fixed || ""}" data-area="${area || ""}" data-topic="${topic || ""}">
-${sorted.map(postCard).join("\n")}
+${(() => { const used = new Set(); return sorted.map((p) => postCard(p, used)).join("\n"); })()}
 </section>
 </main>
 ${FILTER_SCRIPT}`;
@@ -432,6 +490,7 @@ ${breadcrumbHtml(crumbs)}
 <div class="kicker" style="margin-top: var(--space-6);">Market report &middot; Updated ${escapeHtml(info.updatedMonth)}</div>
 <h1 style="margin: var(--space-2) 0 var(--space-4); font-size: clamp(32px, 4.4vw, 50px); line-height: 1.12;">${escapeHtml(area.name)} Median Home Price &amp; Market Report</h1>
 <p style="font-size: 19px; line-height: 1.7;">${escapeHtml(c.summary)}</p>
+${(() => { const ph = pickExterior(`report-${area.slug}`, area.slug); return ph ? `<figure style="margin: var(--space-6) 0 0;">${photoTag(ph, { eager: true, ratio: "16 / 9" })}</figure>` : ""; })()}
 <h2 style="margin-top: var(--space-8);">${escapeHtml(M.windowLabel(stats.cur))} at a glance</h2>
 ${reportTable(stats)}
 ${lineChart(stats.series, `${area.name} median single family sale price`)}
@@ -495,6 +554,7 @@ Curious what your home would sell for right now? ${SITE_URL}${VALUATION_URL}
 function buildReportsIndex(reports) {
   const crumbs = [{ name: "Home", path: "/" }, { name: "Market Reports", path: "/market-reports/" }];
   const cards = reports.map((r) => `<a href="${r.path}" class="card" style="display: block; padding: var(--space-6); color: inherit;">
+${(() => { const ph = pickExterior(`report-${r.area.slug}`, r.area.slug); return ph ? `<img src="${ph.thumb}" alt="" width="720" height="480" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: var(--space-4);">` : ""; })()}
 <div class="kicker">Updated ${escapeHtml(r.info.updatedMonth)}</div>
 <h2 style="margin: var(--space-2) 0; font-size: 26px;">${escapeHtml(r.area.name)}</h2>
 ${r.stats.cur.medianSalePrice != null ? `<div style="font-family: var(--font-heading); font-size: 24px;">${M.fmt.money(r.stats.cur.medianSalePrice)}</div><div style="font-size: 13px; color: var(--color-neutral-600);">Median single family sale price, ${escapeHtml(M.windowLabel(r.stats.cur))}</div>` : ""}
@@ -784,6 +844,7 @@ ${breadcrumbHtml(crumbs)}
 
 <div class="actions"><a href="#home-value" class="btn btn-primary">Get a price range from me</a><a href="tel:4259416998" class="btn btn-secondary">Call or text 425.941.6998</a></div>
 </header>
+${(() => { const ph = pickExterior(`hub-${area.slug}`, area.slug); return ph ? `<figure style="margin: var(--space-6) 0 0;">${photoTag(ph, { eager: true, ratio: "16 / 9" })}</figure>` : ""; })()}
 ${hubGlance(area)}
 ${hubWhy(area)}
 ${hubSelling(area)}
@@ -798,6 +859,7 @@ ${hubListings(area)}
 ${breadcrumbHtml(crumbs)}
 <h1 style="margin: var(--space-6) 0 var(--space-3); font-size: clamp(36px, 5vw, 56px);">${escapeHtml(area.name)} Real Estate</h1>
 <p style="font-size: 18px; line-height: 1.7;">${escapeHtml(AREA_INTROS[area.slug] || "")}</p>
+${(() => { const ph = pickExterior(`hub-${area.slug}`, area.slug); return ph ? `<figure style="margin: var(--space-6) 0;">${photoTag(ph, { eager: true, ratio: "16 / 9" })}</figure>` : ""; })()}
 <p style="font-size: 15px; margin-top: var(--space-3);"><a href="#home-value">Thinking about selling? Get a price range for your ${escapeHtml(area.name)} home</a> &middot; <a href="tel:4259416998">Call or text 425.941.6998</a></p>
 ${reportCard.replace("margin-top: var(--space-8)", "margin-top: var(--space-6)")}
 ${guidesHtml}
@@ -819,6 +881,7 @@ ${hubListings(area)}
 function buildAreasIndex(allPosts) {
   const crumbs = [{ name: "Home", path: "/" }, { name: "Areas", path: "/areas/" }];
   const cards = HUB_AREAS.map((a) => `<a href="/areas/${a.slug}/" class="card" style="display: block; padding: var(--space-6); color: inherit;">
+${(() => { const ph = pickExterior(`hub-${a.slug}`, a.slug); return ph ? `<img src="${ph.thumb}" alt="" width="720" height="480" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: var(--space-4);">` : ""; })()}
 <h2 style="margin: 0 0 var(--space-2); font-size: 26px;">${escapeHtml(a.name)}</h2>
 <p style="margin: 0; line-height: 1.6; font-size: 15px;">${escapeHtml(AREA_INTROS[a.slug] || "")}</p>
 </a>`).join("\n");
