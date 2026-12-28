@@ -1025,8 +1025,10 @@
       "topic": "Kenmore WA Neighborhood Guide: An Honest Look for Buyers",
       "city": "Kenmore",
       "type": "neighborhood_guide",
-      "status": "queued",
-      "added": "2026-11-20"
+      "status": "published",
+      "added": "2026-11-20",
+      "published_slug": "kenmore-wa-neighborhood-guide-an-honest-look-for-buyers",
+      "published_date": "2026-12-28"
     },
     {
       "topic": "Selling a Home in Newcastle WA: What Buyers Look For",
