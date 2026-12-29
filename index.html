@@ -224,14 +224,14 @@
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr));">
           <div class="stat-cell" style="padding: 0 var(--space-6); text-align: center;">
             <div style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(40px, 5vw, 56px); color: var(--color-accent-700); font-variant-numeric: tabular-nums; line-height: 1;">100+</div>
-            <div style="margin-top: var(--space-3); font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-neutral-700);">Transactions Closed</div>
+            <div style="margin-top: var(--space-3); font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-neutral-700);">Personal Transactions Closed</div>
           </div>
           <div class="stat-cell" style="padding: 0 var(--space-6); text-align: center;">
-            <div style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(40px, 5vw, 56px); color: var(--color-accent-700); font-variant-numeric: tabular-nums; line-height: 1;">$200M+</div>
+            <div style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(40px, 5vw, 56px); color: var(--color-accent-700); font-variant-numeric: tabular-nums; line-height: 1;">$1B+</div>
             <div style="margin-top: var(--space-3); font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-neutral-700);">Team Sales</div>
           </div>
           <div class="stat-cell" style="padding: 0 var(--space-6); text-align: center;">
-            <div style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(40px, 5vw, 56px); color: var(--color-accent-700); font-variant-numeric: tabular-nums; line-height: 1;">30+</div>
+            <div style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(40px, 5vw, 56px); color: var(--color-accent-700); font-variant-numeric: tabular-nums; line-height: 1;">9+</div>
             <div style="margin-top: var(--space-3); font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-neutral-700);">Years of Experience</div>
           </div>
       </div>
@@ -600,9 +600,9 @@ class Component extends DCLogic {
     ];
     const statsEase = 1 - Math.pow(1 - this.state.statsProgress, 3);
     const macdonaldStats = [
-      { target: 100, prefix: '', suffix: '+', label: 'Transactions Closed' },
-      { target: 200, prefix: '$', suffix: 'M+', label: 'Team Sales' },
-      { target: 30, prefix: '', suffix: '+', label: 'Years of Experience' }
+      { target: 100, prefix: '', suffix: '+', label: 'Personal Transactions Closed' },
+      { target: 1, prefix: '$', suffix: 'B+', label: 'Team Sales' },
+      { target: 9, prefix: '', suffix: '+', label: 'Years of Experience' }
     ].map(s => ({ ...s, display: s.prefix + Math.round(s.target * statsEase) + s.suffix }));
     const processSteps = [
       { num: '1', label: 'Consultation' },
