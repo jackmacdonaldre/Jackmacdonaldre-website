@@ -1034,8 +1034,10 @@
       "topic": "Selling a Home in Newcastle WA: What Buyers Look For",
       "city": "Newcastle",
       "type": "seller_guide",
-      "status": "queued",
-      "added": "2026-11-20"
+      "status": "published",
+      "added": "2026-11-20",
+      "published_slug": "selling-a-home-in-newcastle-wa-what-buyers-look-for",
+      "published_date": "2026-12-30"
     },
     {
       "topic": "Selling a Kirkland Home Before Retirement: Timing and Next Steps",
