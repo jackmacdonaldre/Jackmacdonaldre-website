@@ -1043,8 +1043,10 @@
       "topic": "Selling a Kirkland Home Before Retirement: Timing and Next Steps",
       "city": "Kirkland",
       "type": "seller_guide",
-      "status": "queued",
-      "added": "2026-11-20"
+      "status": "published",
+      "added": "2026-11-20",
+      "published_slug": "selling-a-kirkland-home-before-retirement-timing-and-next-steps",
+      "published_date": "2027-01-01"
     }
   ]
 }
